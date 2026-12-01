@@ -16,3 +16,5 @@
 ## 游戏开发 Agent Skills（按需）
 
 需要实现代码、玩法、资产导入或发布时，先检索 `python scripts/search.py --task game --query gamedev- --limit 15`，或用 `--show gamedev-agent-skills` 取得完整目录。针对具体能力可查 `--show gamedev-platformer` 等，确认适配后用 `python scripts/fetch.py get gamedev-platformer` 获取单项。其他引擎和玩法从上游完整目录按需定位。先用项目现有引擎和规范，不因技能迁移技术栈；不全量安装、不自动执行脚本、下载后核对依赖及版本。上游报告的测试不替代项目运行验收。
+
+完整源码级调研见 [79 项逐项报告](../research/resources/gamedev-agent-skills.md)。所有上游技能可用 `python scripts/search.py --research gamedev-技能原名` 精确查询；其中 15 项为已注册直接下载候选，其余从固定源码链接核验并按需选择，未注册项不直接传给 fetch.py。报告记录作者评测边界及静态核查，不代表已安装或实测。
