@@ -971,6 +971,53 @@
         "verification": "not_tested",
         "cost_band": "variable"
       }
+    },
+    {
+      "id": "scrolltide-ai-studio",
+      "name": "Scrolltide AI Studio",
+      "type": "skill",
+      "repository": "scrolltide/ai-studio-skill",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "path": "plugins/ai-studio/skills/scrolltide-ai-studio",
+      "ref": "main",
+      "stage": "motion",
+      "trigger": "电影感滚动叙事网页、帧序列滚动影片、分层视差、自绘路径、WebGL 与动态首屏；仅在需要此类视觉体验时选用；优先读取 house style 与相应 patterns，不必载入全部示例。桌面与手机在 0/25/50/75/100% 滚动位置检查，支持 reduced motion。",
+      "conditions": "官方 README 列出 9 个免费示例工程与从 317 个已发布案例提炼的设计规范；不等于 600+ 全部模板免费内置。指令、规范、模式及脚本 MIT；示例工程和素材另有版权限制，可用于自己或客户网站但不得作为模板再分发。下载器整目录超过限制时按需读取 SKILL.md 与必要文件。不要自动执行素材下载或截图脚本，先审核并按需授权。",
+      "source_check": "official_readme_path_and_license_summary_checked_2026-12-02",
+      "path_status": "upstream_documented_not_runtime_tested",
+      "related_to": "scrolltide",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "滚动叙事和电影感动态网页的优先候选；非通用页面必选，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "scrolltide",
+      "name": "Scrolltide",
+      "type": "inspiration",
+      "url": "https://www.scrolltide.co/",
+      "stage": "research",
+      "trigger": "电影感网页、3D 场景、滚动叙事、动态首屏、组件与着色器参考；与 MotionSites 共享调研预算，按任务选少量案例。",
+      "conditions": "免费案例 https://www.scrolltide.co/free；网站含付费模板，完整库及 MCP 权限受套餐限制。用户提供案例名称 Vesper、The Long Light、Odaline、Helix、Landside、Marline；Helix 官方页已确认是付费案例 https://www.scrolltide.co/templates/helix，其他名称仅作搜索关键词，未核验完整链接。不绕过付费限制，不自动购买或复制受限素材。",
+      "source_check": "official_website_and_pricing_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项动态视觉参考；存在付费访问限制，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     }
   ],
   "recent_design": {
@@ -1539,6 +1586,13 @@
         "spline"
       ],
       "notes": "Official landing pages checked; no full license audit or runtime test. Website resources are not downloadable skills."
+    },
+    "scrolltide_2026_12_02": {
+      "resource_ids": [
+        "scrolltide-ai-studio",
+        "scrolltide"
+      ],
+      "notes": "Official README and site checked; no runtime test. Source: https://github.com/scrolltide/ai-studio-skill; https://www.scrolltide.co/pricing"
     }
   }
 }
