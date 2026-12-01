@@ -78,3 +78,6 @@ python scripts/search.py --domains
 
 ## 设计预调研缓存
 [research/README.md](research/README.md) 指向网页、产品 UI、动效、编辑设计四份研究笔记。普通任务先复用适配原则，再决定是否联网；新风格和精确视觉匹配仍需看实际案例。首批 15 条均保留来源与证据边界，不复制素材、付费内容或完整第三方设计规范。未实测的资源评级不变。
+
+### 全库逐项预调研（2026-12-02）
+覆盖 99 个资源 ID 与独立 Recent.design 入口（共 100 条）。[research/resource-index.json](research/resource-index.json) 按 ID 定位笔记；运行 `python scripts/search.py --research typst` 仅返回对应条目。文字资料、官方目录、检索摘要和实际测试分别记录；不宣称已审阅全部案例、执行技能或读过付费课程。六个分组位于 [research/resources/](research/resources/)。
