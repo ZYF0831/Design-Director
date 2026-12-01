@@ -46,7 +46,9 @@ def main():
         return
     item = next((r for r in resources if r["id"] == args.id and r["type"] == "skill"), None)
     if not item:
-        parser.error("Unknown skill ID; libraries and tools are not downloaded by this script")
+        parser.error("Unknown downloadable skill ID; use scripts/search.py --show ID to inspect its entry")
+    if not item.get("path") or not item.get("repository"):
+        parser.error("No confirmed GitHub subdirectory configured; inspect entry_file, skill_url or upstream documentation instead")
     if not re.fullmatch(r"[a-z0-9-]+", item["id"]) or not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", item["repository"]):
         raise ValueError("Invalid registry entry")
     target = CACHE / item["id"]
