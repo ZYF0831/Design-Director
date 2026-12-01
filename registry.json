@@ -2436,6 +2436,454 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "gamedev-agent-skills",
+      "name": "Awesome Gamedev Agent Skills（完整游戏开发技能库）",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "type": "catalog",
+      "stage": "build",
+      "trigger": "按现有引擎、玩法及交付阶段选择游戏开发技能；完整目录包含 79 项和独立路由器。",
+      "conditions": "先核验目标引擎版本；仅加载匹配技能。Apache-2.0；不自动执行第三方脚本；未独立运行测试。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README、目录和路由入口",
+      "catalog_url": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills/",
+      "router_entry": "router/SKILL.md",
+      "auto_execute": false,
+      "rating": {
+        "tier": "B",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-create-game-assets",
+      "name": "create-game-assets",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/create-game-assets/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/create-game-assets",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "统一游戏资产风格、精灵、图块、图标和纹理，检查导入质量与许可。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-platformer",
+      "name": "platformer",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/genres/platformer/SKILL.md",
+      "type": "skill",
+      "path": "skills/genres/platformer",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "横版移动、跳跃缓冲、土狼时间、变高跳跃及墙跳。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-unity-animation",
+      "name": "unity-animation",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-animation/SKILL.md",
+      "type": "skill",
+      "path": "skills/unity/unity-animation",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "Unity Animator 状态及过渡、混合树和动画集成。",
+      "conditions": "仅 Unity；检查项目实际版本、包和渲染管线。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-level-design",
+      "name": "level-design",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/level-design/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/level-design",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "玩家移动尺度、能力门槛、白盒路径、节奏与软锁检查。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-shader-programming",
+      "name": "shader-programming",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/shader-programming/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/shader-programming",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "着色器效果、描边、溶解及后处理；按引擎渲染管线转换。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-game-feel",
+      "name": "game-feel",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-feel/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/game-feel",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "操作反馈、缓动、形变、震屏和停顿；按玩法选择。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-camera-systems",
+      "name": "camera-systems",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/camera-systems/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/camera-systems",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "二维跟随、死区、预瞄与相机运动。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-audio-design",
+      "name": "audio-design",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/audio-design/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/audio-design",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "音频总线、响度、自适应音乐、音效变化。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-unity-physics",
+      "name": "unity-physics",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-physics/SKILL.md",
+      "type": "skill",
+      "path": "skills/unity/unity-physics",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "Unity 2D/3D 刚体、碰撞层、射线与关节。",
+      "conditions": "仅 Unity；检查项目实际版本、包和渲染管线。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-game-ui-ux",
+      "name": "game-ui-ux",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-ui-ux/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/game-ui-ux",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "HUD、菜单、缩放、安全区、焦点与无障碍。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-game-docs",
+      "name": "game-docs",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/workflows/game-docs/SKILL.md",
+      "type": "skill",
+      "path": "skills/workflows/game-docs",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "简洁 GDD、功能索引以及文档与代码同步。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-puzzle",
+      "name": "puzzle",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/genres/puzzle/SKILL.md",
+      "type": "skill",
+      "path": "skills/genres/puzzle",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "解谜状态、撤销、解法验证及关卡约束。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-save-systems",
+      "name": "save-systems",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/save-systems/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/save-systems",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "存档、自动保存、版本迁移和原子写入。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-performance-optimization",
+      "name": "performance-optimization",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/performance-optimization/SKILL.md",
+      "type": "skill",
+      "path": "skills/disciplines/performance-optimization",
+      "ref": "main",
+      "stage": "verify",
+      "trigger": "先分析 CPU/GPU 瓶颈，再优化绘制、对象池与 GC。",
+      "conditions": "按实际任务与引擎选择；不要无条件替换项目规则。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gamedev-unity-build-pipeline",
+      "name": "unity-build-pipeline",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-build-pipeline/SKILL.md",
+      "type": "skill",
+      "path": "skills/unity/unity-build-pipeline",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "Unity 构建设置、打包、CI 和发布前验证。",
+      "conditions": "仅 Unity；检查项目实际版本、包和渲染管线。 入口来自上游目录，未独立下载或运行测试；禁止自动执行附带脚本。",
+      "domains": [
+        "game"
+      ],
+      "source": "user-curated-2026-12-02",
+      "source_check": "官方 README 技能目录",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "上游目录与专项用途初评；未独立运行验证",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
@@ -3085,6 +3533,28 @@
         "godot-sprite-animation"
       ],
       "notes": "21 game resources; source-level evidence only; no Unity execution or video playback. Generic workflows, no private project information."
+    },
+    "gamedev_agent_skills_2026_12_02": {
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "resource_ids": [
+        "gamedev-agent-skills",
+        "gamedev-create-game-assets",
+        "gamedev-platformer",
+        "gamedev-unity-animation",
+        "gamedev-level-design",
+        "gamedev-shader-programming",
+        "gamedev-game-feel",
+        "gamedev-camera-systems",
+        "gamedev-audio-design",
+        "gamedev-unity-physics",
+        "gamedev-game-ui-ux",
+        "gamedev-game-docs",
+        "gamedev-puzzle",
+        "gamedev-save-systems",
+        "gamedev-performance-optimization",
+        "gamedev-unity-build-pipeline"
+      ],
+      "notes": "完整上游 79 项目录及路由入口 + 15 项直接可检索的重点技能。未镜像代码、未全量安装、未实测；其余技能按需查上游目录。"
     }
   }
 }
