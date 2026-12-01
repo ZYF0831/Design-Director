@@ -149,6 +149,24 @@
       "stage": "research",
       "use": "优先按任务浏览 SCREENSHOTS 与具体技能说明；游戏任务从 game-development 分类找，不把网页着色器直接用于 Unity。",
       "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "id": "google-flow-video",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "已有 Flow 时以固定角色参考和动作节拍生成短视频，镜头锁定，生成完整多周期供筛选；先低成本动作测试，成功后做最终分辨率。",
+      "url": "https://support.google.com/flow/answer/16353334?hl=en-0"
+    },
+    {
+      "id": "ffmpeg-animation-frames",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "先选完整动作周期再按设计节奏抽帧；需要时做透明背景和去溢色，对照原参考修正边缘。",
+      "url": "https://www.ffmpeg.org/ffmpeg-filters.html"
     }
   ]
 }
