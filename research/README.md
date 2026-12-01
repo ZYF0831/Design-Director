@@ -34,3 +34,6 @@ ID / 关联资源 / 适用任务 / 来源 URL / 核查日期 / 证据类型 / �
 | 平面、编辑、字体与 PDF | resources/editorial-tools.md | 15 |
 
 优先使用 `python scripts/search.py --research <id>`，直接取得一条笔记。无终端时按分组读取标题，或查询 resource-index.json。原四份原则笔记保留；不为普通任务一次加载 100 条。Retouche 官方页无法访问，仅间接来源；Codrops、Behance 使用官方检索摘要；Fontshare 首页仅 JS，使用其官方 About 检索摘要；Drei 采用官方 GitHub 替代文档。具体入口未核实的技能仍不得直接安装。评级不变。
+
+## 游戏专项（2026-12-02）
+新增 21 项来源级研究，详见 resources/game.md；四份轻量游戏原则分别在 game/art-direction.md、game/level-design.md、game/animation-feel.md、game/production.md。按任务只读一个文件。原 100 条加本轮 21 条，共 121 条；视频仅核对简介，未运行或逐帧分析。
