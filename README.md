@@ -35,3 +35,12 @@ v0.3：并非自动执行系统服务；由 Agent 根据总控指令主动调用
 
 ## 评级系统 v1.0
 每项资源具有 S/A/B 推荐优先级、独立证据等级 E0–E3、实测质量分（当前均为空）、验证状态与成本记录。S 不是必须加载项；按任务匹配、可信证据、优先级、缓存与成本逐级筛选。D 为暂停使用。详见 [RATING.md](RATING.md)。
+
+
+## 人类可视化目录
+仓库根目录 index.html 是响应式中文资源目录，与 Agent 共用 registry.json。支持关键词搜索、工作阶段/评级/来源筛选、排序、展开详情、来源跳转和复制 Agent 指令；相同 ID 合并，同源专项命令单独显示。统计随索引更新，无需另维护一份数据。网站是只读浏览界面，修改资源仍需更新仓库文件。
+
+### GitHub Pages 首次启用
+打开本仓库 Settings → Pages，在 Build and deployment 中选择 Deploy from a branch，Branch 选择 main，目录选择 / (root)，保存。部署成功后，从 Pages 设置页提供的 Visit site 链接访问。预计地址：https://zyf0831.github.io/Design-Director/ （启用并部署成功后才可访问）。
+
+本地预览：在仓库根目录运行 python -m http.server 8000，然后打开 http://localhost:8000/ 。不要直接双击 HTML，因为浏览器可能禁止本地文件读取 JSON。
