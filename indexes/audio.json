@@ -19,6 +19,15 @@
       "stage": "audio",
       "use": "需要 Gemini API 生成或分析媒体；需独立检查 API 授权、费用及数据传输",
       "url": "https://github.com/google-gemini/gemini-api-cli"
+    },
+    {
+      "id": "unity-audio-mixer",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "build",
+      "use": "将音乐、环境音、动作反馈分组，借混音快照和过渡响应区域及状态变化；先做原生方案。",
+      "url": "https://docs.unity3d.com/cn/6000.0/ScriptReference/Audio.AudioMixerSnapshot.html"
     }
   ]
 }
