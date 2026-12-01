@@ -169,6 +169,270 @@
       "stage": "verify",
       "trigger": "浏览器验收与交互测试",
       "auto_execute": false
+    },
+    {
+      "id": "canvas-design",
+      "type": "skill",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "path": "skills/canvas-design",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "平面设计、原创视觉作品",
+      "auto_execute": false,
+      "source": "recent-design"
+    },
+    {
+      "id": "frontend-design",
+      "type": "skill",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "path": "skills/frontend-design",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "差异化前端视觉",
+      "auto_execute": false,
+      "source": "recent-design"
     }
-  ]
+  ],
+  "recent_design": {
+    "url": "https://recent.design/skills",
+    "snapshot": "2026-12-02",
+    "count": 25,
+    "notes": "网站精选第三方资源。目录条目不是全部已安装或测试。alias_of 指向既有技能，避免重复缓存；未确认目录的条目先查看上游 README 和 SKILL.md，禁止猜测路径。",
+    "skills": [
+      {
+        "id": "canvas-design",
+        "repository": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "stage": "plan",
+        "trigger": "平面设计、原创视觉作品",
+        "path": "skills/canvas-design",
+        "path_status": "known_convention_not_runtime_tested",
+        "auto_execute": false
+      },
+      {
+        "id": "quieter",
+        "repository": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "stage": "review",
+        "trigger": "降低视觉噪声",
+        "alias_of": "impeccable",
+        "path_status": "use_existing_entry_verify_command",
+        "auto_execute": false
+      },
+      {
+        "id": "distill",
+        "repository": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "stage": "review",
+        "trigger": "精简信息与布局",
+        "alias_of": "impeccable",
+        "path_status": "use_existing_entry_verify_command",
+        "auto_execute": false
+      },
+      {
+        "id": "critique",
+        "repository": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "stage": "review",
+        "trigger": "审美评审",
+        "alias_of": "impeccable",
+        "path_status": "use_existing_entry_verify_command",
+        "auto_execute": false
+      },
+      {
+        "id": "polish",
+        "repository": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "stage": "review",
+        "trigger": "交付前精修",
+        "alias_of": "impeccable",
+        "path_status": "use_existing_entry_verify_command",
+        "auto_execute": false
+      },
+      {
+        "id": "web-design-guidelines",
+        "repository": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "stage": "verify",
+        "trigger": "界面规范与无障碍",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "prototype",
+        "repository": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "stage": "prototype",
+        "trigger": "探索多种界面原型",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "ui-skills",
+        "repository": "ibelick/ui-skills",
+        "url": "https://github.com/ibelick/ui-skills",
+        "stage": "build",
+        "trigger": "按需检索界面工程技能",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "emil-design-eng",
+        "repository": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "stage": "motion",
+        "trigger": "界面细节与动效",
+        "alias_of": "emil",
+        "path_status": "use_existing_entry_verify_command",
+        "auto_execute": false
+      },
+      {
+        "id": "make-interfaces-feel-better",
+        "repository": "jakubkrehel/make-interfaces-feel-better",
+        "url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+        "stage": "review",
+        "trigger": "界面细节与操作体验",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "userinterface-wiki",
+        "repository": "raphaelsalaja/userinterface-wiki",
+        "url": "https://github.com/raphaelsalaja/userinterface-wiki",
+        "stage": "review",
+        "trigger": "界面检查规则",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "oklch-skill",
+        "repository": "jakubkrehel/oklch-skill",
+        "url": "https://github.com/jakubkrehel/oklch-skill",
+        "stage": "plan",
+        "trigger": "感知均匀的色彩体系",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "extract-design-system",
+        "repository": "arvindrk/extract-design-system",
+        "url": "https://github.com/arvindrk/extract-design-system",
+        "stage": "research",
+        "trigger": "提取公开网页的设计变量",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "grill-me",
+        "repository": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "stage": "research",
+        "trigger": "复杂设计需求与决策审查",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "frontend-design",
+        "repository": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "stage": "plan",
+        "trigger": "差异化前端视觉",
+        "path": "skills/frontend-design",
+        "path_status": "known_convention_not_runtime_tested",
+        "auto_execute": false
+      },
+      {
+        "id": "shadcn-skill",
+        "repository": "shadcn-ui/ui",
+        "url": "https://github.com/shadcn-ui/ui",
+        "stage": "build",
+        "trigger": "shadcn组件使用与调试",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "agent-browser",
+        "repository": "vercel-labs/agent-browser",
+        "url": "https://github.com/vercel-labs/agent-browser",
+        "stage": "verify",
+        "trigger": "浏览器自动化",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "typescript-advanced-types",
+        "repository": "wshobson/agents",
+        "url": "https://github.com/wshobson/agents",
+        "stage": "build",
+        "trigger": "复杂TypeScript类型",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "tailwind-design-system",
+        "repository": "wshobson/agents",
+        "url": "https://github.com/wshobson/agents",
+        "stage": "build",
+        "trigger": "Tailwind设计系统",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "vercel-react-best-practices",
+        "repository": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "stage": "build",
+        "trigger": "React与Next性能",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "vercel-react-native-skills",
+        "repository": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "stage": "build",
+        "trigger": "React Native与Expo",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "vercel-composition-patterns",
+        "repository": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills",
+        "stage": "build",
+        "trigger": "React组件组合",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "apple-design",
+        "repository": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "stage": "motion",
+        "trigger": "苹果式流畅交互",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "animation-vocabulary",
+        "repository": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "stage": "motion",
+        "trigger": "动效术语与表达",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      },
+      {
+        "id": "review-animations",
+        "repository": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "stage": "review",
+        "trigger": "动效代码审查",
+        "path_status": "resolve_upstream_before_download",
+        "auto_execute": false
+      }
+    ]
+  }
 }
