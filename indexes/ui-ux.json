@@ -1,0 +1,470 @@
+{
+  "domain": "ui-ux",
+  "label": "产品与 UI/UX",
+  "resources": [
+    {
+      "id": "ui-ux-pro-max",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "产品规范、配色、字体、设计系统",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "exclusive_group": "primary-visual-planning",
+      "entry": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "component-gallery",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "查阅真实设计系统中组件的结构、使用规范及状态，适合产品 UI 规划",
+      "url": "https://component.gallery/"
+    },
+    {
+      "id": "60fps-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实移动应用的微交互、转场与动画参考；设计交互前按需浏览",
+      "url": "https://60fps.design/"
+    },
+    {
+      "id": "penpot",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "prototype",
+      "use": "独立原型和设计协作",
+      "url": "https://github.com/penpot/penpot"
+    },
+    {
+      "id": "taste",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "创意网站、视觉差异化、反模板",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "exclusive_group": "primary-visual-planning",
+      "entry": "skills/taste-skill/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "frontend-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "差异化前端视觉",
+      "url": "https://github.com/anthropics/skills",
+      "exclusive_group": "primary-visual-planning",
+      "entry": "skills/frontend-design/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "recent-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "缺少匹配视觉参考时按需浏览",
+      "url": "https://recent.design"
+    },
+    {
+      "id": "curated-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实网页与分区案例，按行业和视觉风格做调研",
+      "url": "https://curated.design/"
+    },
+    {
+      "id": "web-design-guidelines",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "verify",
+      "use": "界面规范与无障碍",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "impeccable",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "成品审美审查与精修",
+      "url": "https://github.com/pbakaus/impeccable",
+      "entry": ".agents/skills/impeccable/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "critique",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "审美评审",
+      "url": "https://github.com/pbakaus/impeccable",
+      "alias_of": "impeccable"
+    },
+    {
+      "id": "polish",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "交付前精修",
+      "url": "https://github.com/pbakaus/impeccable",
+      "alias_of": "impeccable"
+    },
+    {
+      "id": "distill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "精简信息与布局",
+      "url": "https://github.com/pbakaus/impeccable",
+      "alias_of": "impeccable"
+    },
+    {
+      "id": "quieter",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "降低视觉噪声",
+      "url": "https://github.com/pbakaus/impeccable",
+      "alias_of": "impeccable"
+    },
+    {
+      "id": "ui-skills",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "按需检索界面工程技能",
+      "url": "https://github.com/ibelick/ui-skills"
+    },
+    {
+      "id": "prototype",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "prototype",
+      "use": "探索多种界面原型",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "id": "grill-me",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "复杂设计需求与决策审查",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "id": "extract-design-system",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "提取公开网页的设计变量",
+      "url": "https://github.com/arvindrk/extract-design-system"
+    },
+    {
+      "id": "userinterface-wiki",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "界面检查规则",
+      "url": "https://github.com/raphaelsalaja/userinterface-wiki"
+    },
+    {
+      "id": "make-interfaces-feel-better",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "界面细节与操作体验",
+      "url": "https://github.com/jakubkrehel/make-interfaces-feel-better"
+    },
+    {
+      "id": "oklch-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "感知均匀的色彩体系",
+      "url": "https://github.com/jakubkrehel/oklch-skill"
+    },
+    {
+      "id": "emil",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "微交互、过渡、动效",
+      "url": "https://github.com/emilkowalski/skills",
+      "exclusive_group": "motion-guidance",
+      "entry": "skills/emil-design-eng/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "emil-design-eng",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "界面细节与动效",
+      "url": "https://github.com/emilkowalski/skills",
+      "alias_of": "emil",
+      "exclusive_group": "motion-guidance"
+    },
+    {
+      "id": "apple-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "苹果式流畅交互",
+      "url": "https://github.com/emilkowalski/skills",
+      "exclusive_group": "motion-guidance"
+    },
+    {
+      "id": "animation-vocabulary",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "动效术语与表达",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "id": "review-animations",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "动效代码审查",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "id": "transitions-dev",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "界面转场、CSS 缓动与微交互",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "entry": "skills/transitions-dev/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "shadcn",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "React通用组件，适配现有架构",
+      "url": "https://github.com/shadcn-ui/ui"
+    },
+    {
+      "id": "shadcn-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "shadcn组件使用与调试",
+      "url": "https://github.com/shadcn-ui/ui"
+    },
+    {
+      "id": "tailwind",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "已有Tailwind项目的布局与样式",
+      "url": "https://github.com/tailwindlabs/tailwindcss"
+    },
+    {
+      "id": "radix",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "无样式可访问交互组件",
+      "url": "https://github.com/radix-ui/primitives"
+    },
+    {
+      "id": "lucide",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "统一线性图标",
+      "url": "https://github.com/lucide-icons/lucide"
+    },
+    {
+      "id": "floating-ui",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "浮层定位",
+      "url": "https://github.com/floating-ui/floating-ui"
+    },
+    {
+      "id": "sonner",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "轻提示",
+      "url": "https://github.com/emilkowalski/sonner"
+    },
+    {
+      "id": "dnd-kit",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "React拖拽排序",
+      "url": "https://github.com/clauderic/dnd-kit"
+    },
+    {
+      "id": "recharts",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "React数据图表",
+      "url": "https://github.com/recharts/recharts"
+    },
+    {
+      "id": "storybook",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "verify",
+      "use": "大型组件系统预览",
+      "url": "https://github.com/storybookjs/storybook"
+    },
+    {
+      "id": "playwright",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "verify",
+      "use": "浏览器验收与交互测试",
+      "url": "https://github.com/microsoft/playwright"
+    },
+    {
+      "id": "agent-browser",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "verify",
+      "use": "浏览器自动化",
+      "url": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "id": "react-bits",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "React 动画交互组件；仅适配已有前端技术栈时使用",
+      "url": "https://github.com/DavidHDev/react-bits"
+    },
+    {
+      "id": "motion",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "需要复杂Web动画",
+      "url": "https://github.com/motiondivision/motion"
+    },
+    {
+      "id": "affect-ui",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "AI 产品与 SaaS React UI、交互组件和插画",
+      "url": "https://www.affectui.com/"
+    },
+    {
+      "id": "21st-dev",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "build",
+      "use": "社区 React 与 Next.js UI 组件目录及市场",
+      "url": "https://21st.dev/"
+    },
+    {
+      "id": "retouche",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "review",
+      "use": "React 排版覆盖、嵌套圆角和组件渲染的开发期检查",
+      "url": "https://retouche.dev/"
+    },
+    {
+      "id": "vercel-react-native-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "React Native与Expo",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "vercel-react-best-practices",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "React与Next性能",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "vercel-composition-patterns",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "React组件组合",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "typescript-advanced-types",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "复杂TypeScript类型",
+      "url": "https://github.com/wshobson/agents"
+    },
+    {
+      "id": "tailwind-design-system",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "Tailwind设计系统",
+      "url": "https://github.com/wshobson/agents"
+    }
+  ]
+}
