@@ -14,12 +14,12 @@ TOOL：需关卡方法 -> level-design-book
 
 ## game-animation
 关键词：逐帧、精灵图、跑步动画、角色动画、sprite sheet
-DO：先关键姿势、重心与接触点，再补间和衣发随动；保持比例、画布、锚点一致。
-DON'T：禁脚底漂移、非预期体积变化、首尾跳变。
-硬检：qa png：帧尺寸/数量；引擎查 pivot 与切片。
-自检：循环实播，检查接触、轮廓、衣发随动和杂边。
-TOOL：需逐帧重绘或修边 -> krita-animation
-备选（非同时加载）：unity-2d-workflow
+DO：先定关键姿势、支撑/腾空、重心弧线与节拍；间距控制加减速；衣发分段延迟，保持比例与锚点。
+DON'T：禁双脚同相、支撑脚滑移、等速机械补间、衣发刚性摆动、重复终帧。
+硬检：qa png：帧尺寸/数量；引擎查 pivot、切片。
+自检：实播查接触/重心/随动/剪影；真实移速下查滑步，验证首尾相位。
+TOOL：需参考图生成连续动作视频 -> google-flow-video
+备选（非同时加载）：krita-animation
 深化：research/game/animation-feel.md
 
 ## game-environment
