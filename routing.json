@@ -208,7 +208,10 @@
         "fontshare",
         "noto-cjk",
         "oklch-skill",
-        "anatomy"
+        "anatomy",
+        "nomada-gris-art",
+        "krita-animation",
+        "lospec"
       ]
     },
     {
@@ -300,7 +303,10 @@
         "drei",
         "openmotion",
         "hyperframes",
-        "scroll-shaders"
+        "scroll-shaders",
+        "krita-animation",
+        "aseprite-animation",
+        "spine-animation"
       ]
     },
     {
@@ -356,7 +362,10 @@
         "manimgx",
         "raea",
         "scrolltide-ai-studio",
-        "scroll-shaders"
+        "scroll-shaders",
+        "unity-official-skills",
+        "modular-kit-design",
+        "unity-mcp-coplay"
       ]
     },
     {
@@ -371,6 +380,14 @@
         "精灵图"
       ],
       "resources": [
+        "level-design-book",
+        "nomada-gris-art",
+        "unity-2d-workflow",
+        "celeste-forgiveness",
+        "krita-animation",
+        "game-accessibility-guidelines",
+        "unity-official-skills",
+        "modular-kit-design",
         "canvas-design",
         "recent-design",
         "blender-skills",
@@ -382,7 +399,20 @@
         "its-nice-that",
         "raea",
         "tone-js",
-        "effectcraft"
+        "effectcraft",
+        "celeste-level-design-gdc",
+        "nomada-neva-production",
+        "aseprite-animation",
+        "spine-animation",
+        "unity-2d-techdemos",
+        "unity-spriteshape-samples",
+        "unity-2d-renderer-samples",
+        "unity-mcp-coplay",
+        "kenney-assets",
+        "lospec",
+        "ink-narrative",
+        "unity-audio-mixer",
+        "godot-sprite-animation"
       ]
     },
     {
@@ -398,7 +428,8 @@
       ],
       "resources": [
         "tone-js",
-        "gemini-api-cli"
+        "gemini-api-cli",
+        "unity-audio-mixer"
       ]
     },
     {
