@@ -11,13 +11,19 @@ ROOT = Path(__file__).resolve().parents[1]
 def norm(s):
     return re.sub(r"\s+", "", s.casefold())
 
+def matched(key, task):
+    # Short Latin aliases are whole terms; Chinese and mixed phrases ignore whitespace.
+    if re.fullmatch(r"[a-zA-Z0-9. -]+", key):
+        phrase = r"\s*".join(re.escape(w) for w in key.casefold().split())
+        return bool(re.search(r"(?<![a-z0-9])" + phrase + r"(?![a-z0-9])", task.casefold()))
+    return norm(key) in norm(task)
+
 def choose(cards, task, domain=None):
-    q = norm(task)
     ranked = []
     for order, c in enumerate(cards):
         if domain and c["domain"] != domain:
             continue
-        hits = [norm(k) for k in c["keys"] if norm(k) and norm(k) in q]
+        hits = [norm(k) for k in c["keys"] if norm(k) and matched(k, task)]
         if hits:
             score = 10 * max(map(len, hits)) + len(hits) + (30 if c["id"] != c["domain"] else 0)
             ranked.append((-score, order, c))
@@ -67,7 +73,7 @@ def main():
             assert "## " + c["id"] + "\n" in md
         for task, want in data["cases"]:
             c = choose(cards, task)
-            assert c and c["id"] == want, (task, want, c and c["id"])
+            assert (c and c["id"]) == want, (task, want, c and c["id"])
         assert choose(cards, "zzzz-no-known-task") is None
         assert choose(cards, "游戏配乐", "audio")["domain"] == "audio"
         print("OK: %d cards, %d routing cases; L1 <= 240 characters" % (len(cards), len(data["cases"])))
