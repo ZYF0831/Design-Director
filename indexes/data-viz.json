@@ -88,6 +88,24 @@
       "stage": "verify",
       "use": "界面规范与无障碍",
       "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "podo-design-agent-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "将其分类目录当候选发现层，用本库调度规则筛选，不递归调用另一套总控。",
+      "url": "https://github.com/podo/design-agent-skills"
+    },
+    {
+      "id": "owl-designer-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
+      "url": "https://github.com/Owl-Listener/designer-skills"
     }
   ]
 }
