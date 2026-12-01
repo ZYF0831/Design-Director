@@ -117,6 +117,33 @@
       "stage": "motion",
       "use": "明确需要 WebGL2 动态背景、流体、粒子、渐变、图像或文字着色器时选择；优先现有技术栈，检查性能、移动端和 reduced motion。",
       "url": "https://scrollshaders.com/"
+    },
+    {
+      "id": "unity-official-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "按 Unity 工程实际版本和任务选择官方技能，优先包管理、工程配置与验证，不全量安装。",
+      "url": "https://github.com/Unity-Technologies/skills"
+    },
+    {
+      "id": "modular-kit-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "先做核心模块、确定尺寸占地和拼接规则，测试环路、堆叠、缺口及碰撞，再制作美术变体。",
+      "url": "https://book.leveldesignbook.com/process/blockout/metrics/modular"
+    },
+    {
+      "id": "unity-mcp-coplay",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "在用户授权并备份后，通过连接的编辑器操作场景、对象、脚本、材质与测试；先做小范围验证。",
+      "url": "https://github.com/CoplayDev/unity-mcp"
     }
   ]
 }
