@@ -302,6 +302,55 @@
       "stage": "build",
       "use": "分件角色骨骼动画适合高复用动作、皮肤变体与局部随动；检查轮廓形变及运行时适配。",
       "url": "https://us.esotericsoftware.com/spine-getting-started"
+    },
+    {
+      "id": "gptnius-skills-library",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
+      "url": "https://github.com/gptnius/skills-library"
+    },
+    {
+      "id": "owl-designer-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
+      "url": "https://github.com/Owl-Listener/designer-skills"
+    },
+    {
+      "id": "mengto-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "优先按任务浏览 SCREENSHOTS 与具体技能说明；游戏任务从 game-development 分类找，不把网页着色器直接用于 Unity。",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "id": "lottiefiles-motion-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "在动画规划时先定义反馈与注意力、起止姿态、节奏和减少动效策略，再选引擎。",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "entry": "skills/motion-design/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "algorithmic-art",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "先定视觉概念、形状和分布规则，用可复现种子生成原创图案，按实际媒介检查输出。",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/algorithmic-art/SKILL.md",
+      "ref": "main"
     }
   ]
 }
