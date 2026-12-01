@@ -5,7 +5,7 @@
 ## 快速使用
 将下面这句话发给 Codex、Claude Code 或 Antigravity：
 
-> 从 https://github.com/ZYF0831/Design-Director 读取 SKILL.md、registry.json 和 preferences.md，按其中流程完成当前设计任务。只下载需要的技能；优先缓存，禁止自动运行第三方脚本。
+> 从 https://github.com/ZYF0831/Design-Director 读取 SKILL.md，按任务使用 scripts/search.py 或 indexes/ 分类索引，仅按需查看资源详情和 preferences.md，按其中流程完成当前设计任务。只下载需要的技能；优先缓存，禁止自动运行第三方脚本。
 
 具备 Git 与终端的 Agent 也可以克隆仓库，然后按其宿主的 Skill 安装方式将此目录注册为 design-director。宿主的自动发现路径与版本可能不同。仅粘贴链接不等同于永久安装。
 
@@ -28,7 +28,7 @@ Python 3.9+，仅标准库。按需下载指定 Skill 子目录至用户缓存�
 - scripts/fetch.py：按需缓存下载器
 - RATING.md：评级、验证、评分与冲突去重规则
 
-v0.5：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
+v0.6：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
 
 ## Recent.design
 已收录网站精选的 25 项技能目录。canvas-design 与 frontend-design 加入下载器索引；其余未确认实际入口的项目需先核对上游结构，同源技能复用现有条目。目录已收录不代表每项都完成端到端下载验证。
@@ -57,10 +57,21 @@ v0.5：并非自动执行系统服务；由 Agent 根据总控指令主动调用
 ## 版本与日常维护
 
 采用双层版本管理：
-- **总控版本**（当前 v0.5）：仅在调度架构、评级机制、下载器接口或核心工作流发生实质性变化时升级；普通资源收录、评级调整、链接修复和文档修订不升级总控版本。
+- **总控版本**（当前 v0.6）：仅在调度架构、评级机制、下载器接口或核心工作流发生实质性变化时升级；普通资源收录、评级调整、链接修复和文档修订不升级总控版本。
 - **资源快照日期**（YYYY-MM-DD）：以北京时间 UTC+8 为日界。首次有资源或维护变动时建立当天的 CHANGELOG.md 条目；同一天的后续修改合并到该日期下，不新建版本号。同一天允许多次 Git 提交，变更即时生效。
 - 无变化则不更新日期、不发布空版本。需要正式发版时由维护者集中审核；默认不创建每日 GitHub Release 或定时任务。
 - 每次维护先读取 CHANGELOG.md，保留历史，追加或合并当天记录。所有 Agent 维护此仓库时遵循此规则。同步 main 即可获取最新资源，不必等待正式版本。第三方 Skill 缓存升级仍需遵循各自的版本锁定规则。
 
 ## PDF / 编辑设计资源
-增加 8 个编辑设计参考站、5 个 PDF 排版工具与 Noto CJK 字体。总控依据交付物选择专项路由，优先宿主已有工具；逐页渲染检查，避免将网页 UI 模板套用到印刷设计。评级为初步候选，尚未实测。详见 SKILL.md 第 8 节。
+增加 8 个编辑设计参考站、5 个 PDF 排版工具与 Noto CJK 字体。总控依据交付物选择专项路由，优先宿主已有工具；逐页渲染检查，避免将网页 UI 模板套用到印刷设计。评级为初步候选，尚未实测。详见 [workflows/pdf.md](workflows/pdf.md)。
+
+## AI 渐进式检索（v0.6）
+默认只读 SKILL.md，不把整份 registry.json 交给模型。具备终端时在仓库根目录运行：
+```bash
+python scripts/search.py --task pdf --tier S --limit 5
+python scripts/search.py --task web --stage plan --limit 3
+python scripts/search.py --show typst
+python scripts/search.py --domains
+```
+无终端直接读 [indexes/pdf.json](indexes/pdf.json) 等分类文件。共 13 个领域索引；完整记录以 registry.json 为准，索引以 routing.json 的多标签映射生成。额外可检索 Recent.design 参考入口不计入原 95 个唯一资源统计。
+维护时使用 `python scripts/search.py --rebuild --check`，详见 [MAINTENANCE.md](MAINTENANCE.md)。专项说明已拆至 workflows/，避免每次加载所有设计领域。
