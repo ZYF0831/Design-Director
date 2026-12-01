@@ -5,7 +5,7 @@
 ## 快速使用
 将下面这句话发给 Codex、Claude Code 或 Antigravity：
 
-> 从 https://github.com/ZYF0831/Design-Director 读取 SKILL.md，按任务使用 scripts/search.py 或 indexes/ 分类索引，仅按需查看资源详情和 preferences.md，按其中流程完成当前设计任务。只下载需要的技能；优先缓存，禁止自动运行第三方脚本。
+> 从 https://github.com/ZYF0831/Design-Director 读取 SKILL.md，默认运行 scripts/task.py 返回一张浓缩卡，无终端读取 packets/ 对应领域；仅遇缺口使用 scripts/search.py 或 indexes/，按其中流程完成当前设计任务。只下载需要的技能；优先缓存，禁止自动运行第三方脚本。
 
 具备 Git 与终端的 Agent 也可以克隆仓库，然后按其宿主的 Skill 安装方式将此目录注册为 design-director。宿主的自动发现路径与版本可能不同。仅粘贴链接不等同于永久安装。
 
@@ -28,7 +28,7 @@ Python 3.9+，仅标准库。按需下载指定 Skill 子目录至用户缓存�
 - scripts/fetch.py：按需缓存下载器
 - RATING.md：评级、验证、评分与冲突去重规则
 
-v0.6：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
+v0.7：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
 
 ## Recent.design
 已收录网站精选的 25 项技能目录。canvas-design 与 frontend-design 加入下载器索引；其余未确认实际入口的项目需先核对上游结构，同源技能复用现有条目。目录已收录不代表每项都完成端到端下载验证。
@@ -57,7 +57,7 @@ v0.6：并非自动执行系统服务；由 Agent 根据总控指令主动调用
 ## 版本与日常维护
 
 采用双层版本管理：
-- **总控版本**（当前 v0.6）：仅在调度架构、评级机制、下载器接口或核心工作流发生实质性变化时升级；普通资源收录、评级调整、链接修复和文档修订不升级总控版本。
+- **总控版本**（当前 v0.7）：仅在调度架构、评级机制、下载器接口或核心工作流发生实质性变化时升级；普通资源收录、评级调整、链接修复和文档修订不升级总控版本。
 - **资源快照日期**（YYYY-MM-DD）：以北京时间 UTC+8 为日界。首次有资源或维护变动时建立当天的 CHANGELOG.md 条目；同一天的后续修改合并到该日期下，不新建版本号。同一天允许多次 Git 提交，变更即时生效。
 - 无变化则不更新日期、不发布空版本。需要正式发版时由维护者集中审核；默认不创建每日 GitHub Release 或定时任务。
 - 每次维护先读取 CHANGELOG.md，保留历史，追加或合并当天记录。所有 Agent 维护此仓库时遵循此规则。同步 main 即可获取最新资源，不必等待正式版本。第三方 Skill 缓存升级仍需遵循各自的版本锁定规则。
@@ -65,8 +65,8 @@ v0.6：并非自动执行系统服务；由 Agent 根据总控指令主动调用
 ## PDF / 编辑设计资源
 增加 8 个编辑设计参考站、5 个 PDF 排版工具与 Noto CJK 字体。总控依据交付物选择专项路由，优先宿主已有工具；逐页渲染检查，避免将网页 UI 模板套用到印刷设计。评级为初步候选，尚未实测。详见 [workflows/pdf.md](workflows/pdf.md)。
 
-## AI 渐进式检索（v0.6）
-默认只读 SKILL.md，不把整份 registry.json 交给模型。具备终端时在仓库根目录运行：
+## 完整资源检索（v0.6 兼容接口）
+v0.7 优先使用下文任务卡；完整索引作为缺口回退，不把整份 registry.json 交给模型。具备终端时在仓库根目录运行：
 ```bash
 python scripts/search.py --task pdf --tier S --limit 5
 python scripts/search.py --task web --stage plan --limit 3
@@ -87,3 +87,11 @@ python scripts/search.py --domains
 
 ## 同行成果复用
 通过 [同行研究报告](research/resources/peer-curation.md) 发现和借鉴上游技能与设计规范目录。优先本库已验证路径和原作者文档，按需探索外部目录；不递归启用多个总控、不全量安装、不以外部目录规模冒充本库独立资源。当前正式资源 154 项；研究索引 219 项（含外部游戏目录研究）。
+
+## v0.7 极低消耗任务卡（当前默认）
+```bash
+python scripts/task.py "二维手绘游戏角色跑步动画"
+python scripts/task.py "制作毕业答辩PPT" --level 2
+python scripts/task.py --check
+```
+默认一张卡：美学原则、验收、至多一个可选候选。13 领域共 23 张卡，L0 小改无需查询；L2/L3 才展开备选/深度资料；无终端读 packets/<domain>.md。旧检索和完整调研均保留。规则匹配不是语义模型，遇歧义显式指定领域，未命中回退检索。零新增依赖、零外部 API。90% 额外 Token 降耗、精准与审美提升需实际对照评测。
