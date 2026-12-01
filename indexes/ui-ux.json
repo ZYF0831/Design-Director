@@ -75,6 +75,15 @@
       "url": "https://recent.design"
     },
     {
+      "id": "refero-styles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实产品网站的 AI 可读设计系统参考；需要视觉方向、配色、字体、间距、组件规范或 DESIGN.md 时优先选用，择 1–2 个相关案例提炼原创规范。",
+      "url": "https://styles.refero.design/"
+    },
+    {
       "id": "curated-design",
       "tier": "S",
       "evidence": "E0",
@@ -465,6 +474,15 @@
       "stage": "build",
       "use": "Tailwind设计系统",
       "url": "https://github.com/wshobson/agents"
+    },
+    {
+      "id": "cta-gallery",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "需要注册、订阅、购买、下载等行动号召组件或转化区域的视觉参考时，选择相关行业案例。",
+      "url": "https://www.cta.gallery/"
     }
   ]
 }
