@@ -1,0 +1,125 @@
+{
+  "domain": "branding",
+  "label": "品牌视觉",
+  "resources": [
+    {
+      "id": "the-brand-identity",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "品牌视觉、出版物、品牌手册与提案视觉系统",
+      "url": "https://the-brandidentity.com/"
+    },
+    {
+      "id": "bpo",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "编辑设计和品牌印刷品案例与评论",
+      "url": "https://bpando.org/design-reviews-editorial-design/"
+    },
+    {
+      "id": "recent-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "缺少匹配视觉参考时按需浏览",
+      "url": "https://recent.design"
+    },
+    {
+      "id": "canvas-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "平面设计、原创视觉作品",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/canvas-design/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "fonts-in-use",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实书籍、杂志、海报和品牌字体应用；优先参考字体搭配与信息层级",
+      "url": "https://fontsinuse.com/"
+    },
+    {
+      "id": "design-reviewed",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "历史平面设计档案、瑞士风格、海报与出版物",
+      "url": "https://designreviewed.com/"
+    },
+    {
+      "id": "behance-editorial",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "作品集、书籍、杂志、报告版式案例",
+      "url": "https://www.behance.net/galleries/graphic-design/editorial"
+    },
+    {
+      "id": "pentagram-publications",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "专业书籍、杂志、机构出版物和编辑设计案例",
+      "url": "https://www.pentagram.com/publications"
+    },
+    {
+      "id": "fontshare",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "plan",
+      "use": "免费字体查找、字体搭配与排版；优先检查所需语言和字形覆盖",
+      "url": "https://www.fontshare.com/"
+    },
+    {
+      "id": "noto-cjk",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "plan",
+      "use": "简体中文、繁体中文、日语、韩语字体；正文和标题字形覆盖",
+      "url": "https://github.com/notofonts/noto-cjk"
+    },
+    {
+      "id": "oklch-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "感知均匀的色彩体系",
+      "url": "https://github.com/jakubkrehel/oklch-skill"
+    },
+    {
+      "id": "the-grid-system",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "网格、基线、版式组织的文章、教程与资料",
+      "url": "https://www.thegridsystem.org/archive/"
+    },
+    {
+      "id": "its-nice-that",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "创意平面、插画、书籍、出版物及视觉叙事",
+      "url": "https://www.itsnicethat.com/"
+    }
+  ]
+}
