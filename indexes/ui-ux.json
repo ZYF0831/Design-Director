@@ -483,6 +483,116 @@
       "stage": "research",
       "use": "需要注册、订阅、购买、下载等行动号召组件或转化区域的视觉参考时，选择相关行业案例。",
       "url": "https://www.cta.gallery/"
+    },
+    {
+      "id": "podo-design-agent-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "将其分类目录当候选发现层，用本库调度规则筛选，不递归调用另一套总控。",
+      "url": "https://github.com/podo/design-agent-skills"
+    },
+    {
+      "id": "gptnius-skills-library",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
+      "url": "https://github.com/gptnius/skills-library"
+    },
+    {
+      "id": "owl-designer-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
+      "url": "https://github.com/Owl-Listener/designer-skills"
+    },
+    {
+      "id": "oh-my-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "需要东亚产品视觉参考时按品牌/媒介查一个 DESIGN.md；已有项目规范优先。",
+      "url": "https://github.com/kwakseongjae/oh-my-design"
+    },
+    {
+      "id": "awesome-claude-design-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按功能检索候选，查看原作者实现及评估方法，再做本库独立验证。",
+      "url": "https://github.com/zhuyansen/awesome-claude-design-skills"
+    },
+    {
+      "id": "awesome-design-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按品牌和用途取一个参考，提取颜色语义、字体、比例和组件规则，再写原创规范。",
+      "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "id": "official-design-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "需要有明确出处的原始规范时优先检查对应官方项目及版本，记录原始 URL。",
+      "url": "https://github.com/VoltAgent/official-design-md"
+    },
+    {
+      "id": "skillrouter",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "research",
+      "use": "当本库规模或多库检索需求增长时，先做离线查询准确率和输出长度对照；现有 search.py 优先。",
+      "url": "https://github.com/mhingston/skillrouter"
+    },
+    {
+      "id": "mengto-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "优先按任务浏览 SCREENSHOTS 与具体技能说明；游戏任务从 game-development 分类找，不把网页着色器直接用于 Unity。",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "id": "owl-inclusive-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "在任务涉及复杂信息、错误反馈、辅助设置时选择具体主题；以真实用户任务和平台测试检验。",
+      "url": "https://github.com/Owl-Listener/inclusive-design-skills"
+    },
+    {
+      "id": "ko-design-md",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "面向东亚产品时对照文字密度、韩文排版和本地视觉表达；中文需重新测试字体与换行。",
+      "url": "https://github.com/CaesiumY/ko-design-md"
+    },
+    {
+      "id": "lottiefiles-motion-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "在动画规划时先定义反馈与注意力、起止姿态、节奏和减少动效策略，再选引擎。",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "entry": "skills/motion-design/SKILL.md",
+      "ref": "main"
     }
   ]
 }
