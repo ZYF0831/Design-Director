@@ -23,8 +23,11 @@ Python 3.9+，仅标准库。按需下载指定 Skill 子目录至用户缓存�
 
 ## 文件
 - SKILL.md：总控流程
-- registry.json：17 个资源与 Recent.design
+- registry.json：原始 17 个资源、Recent.design 的 25 项精选技能（含重叠项与目录型资源）
 - preferences.md：默认设计原则（待用户逐步修订）
 - scripts/fetch.py：按需缓存下载器
 
-初版 v0.1：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
+v0.2：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
+
+## Recent.design
+已收录网站精选的 25 项技能目录。canvas-design 与 frontend-design 加入下载器索引；其余未确认实际入口的项目需先核对上游结构，同源技能复用现有条目。目录已收录不代表每项都完成端到端下载验证。
