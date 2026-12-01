@@ -266,6 +266,15 @@
       "stage": "render",
       "use": "HTML 视频合成、可编辑工程与 MP4 渲染",
       "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "id": "scroll-shaders",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "motion",
+      "use": "明确需要 WebGL2 动态背景、流体、粒子、渐变、图像或文字着色器时选择；优先现有技术栈，检查性能、移动端和 reduced motion。",
+      "url": "https://scrollshaders.com/"
     }
   ]
 }
