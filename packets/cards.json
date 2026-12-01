@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "cards": [
     {
       "id": "web",
@@ -9,13 +9,19 @@
         "网站",
         "landing page",
         "前端",
-        "website"
+        "website",
+        "官网",
+        "官网页面"
       ],
       "primary": "frontend-design",
       "alternative": "refero-styles",
       "design": "先定视觉主张；用标题比例、留白、网格与一处主焦点建立识别；不要堆卡片和无意义渐变。",
-      "verify": "真实渲染桌面/窄屏；检查主行动、可读性与键盘。",
-      "detail": "research/web.md"
+      "detail": "research/web.md",
+      "anti": "禁无目的渐变、玻璃拟态、等宽卡片堆砌。",
+      "hard": "实测溢出、文字对比度（qa web）。",
+      "soft": "首屏主行动明确；手机与桌面各预览一次。",
+      "trigger": "新视觉方案缺口",
+      "checker": "web"
     },
     {
       "id": "ui-ux",
@@ -31,8 +37,12 @@
       "primary": "ui-ux-pro-max",
       "alternative": "component-gallery",
       "design": "先组织任务和信息层级；统一组件语义、状态及间距，保持主要操作明显。",
-      "verify": "检查空态、错误、加载、焦点和窄屏。",
-      "detail": "research/ui-ux.md"
+      "detail": "research/ui-ux.md",
+      "anti": "禁等权按钮、无状态控件、仅用颜色提示。",
+      "hard": "实测溢出、文字对比度（qa web，网页适用）。",
+      "soft": "空态/错误/加载/焦点/窄屏逐项查看。",
+      "trigger": "需界面方案或组件规则",
+      "checker": "web"
     },
     {
       "id": "pdf",
@@ -48,8 +58,12 @@
       "primary": "typst",
       "alternative": "the-grid-system",
       "design": "先定页边距、栏网格、正文与图注层级；用跨页节奏和视觉母题组织内容；避免网页卡片化。",
-      "verify": "逐页渲染，检查分页、字体嵌入、溢出与印刷规格。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁网页卡片化、孤行、贴边正文。",
+      "hard": "原生工具核对页数、缺字、溢出、字体嵌入。",
+      "soft": "逐页预览，检查栏网格、正文图注层级。",
+      "trigger": "缺少 PDF 排版引擎",
+      "checker": null
     },
     {
       "id": "presentation",
@@ -60,13 +74,19 @@
         "演示",
         "答辩",
         "slides",
-        "slide deck"
+        "slide deck",
+        "幻灯片",
+        "演示文稿"
       ],
       "primary": "anthropic-pptx",
       "alternative": "the-grid-system",
       "design": "每页一个观点；用大标题、内容图形、留白和节奏组织叙事；不塞满模板。",
-      "verify": "逐页看实际渲染；检查投影字号、对齐和可编辑性。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁段落墙、每页重复同一构图、装饰图标堆积。",
+      "hard": "qa pptx：按约定页数、字符/字体预算核对。",
+      "soft": "逐页渲染；一页一主旨，投影字号可读。",
+      "trigger": "缺少原生 PPTX 制作能力",
+      "checker": "pptx"
     },
     {
       "id": "graphic",
@@ -83,8 +103,12 @@
       "primary": "canvas-design",
       "alternative": "design-reviewed",
       "design": "用一个核心视觉母题组织比例、形状、负空间和字体；删无关装饰。",
-      "verify": "按最终尺寸检查层级、边缘、色彩和文字。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁无意义装饰、等权主体、低对比正文。",
+      "hard": "原生工具核对尺寸、出血、分辨率与色彩模式。",
+      "soft": "最终尺寸看主焦点、负空间和文字。",
+      "trigger": "需原创静态构图",
+      "checker": null
     },
     {
       "id": "branding",
@@ -99,8 +123,12 @@
       "primary": "the-brand-identity",
       "alternative": "canvas-design",
       "design": "从定位提炼独特的形状、字体与色彩语法；建立跨媒介可延展变体。",
-      "verify": "检查单色、小尺寸、反白、应用一致性与权利。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁拼贴符号、仅靠渐变识别、不可延展标志。",
+      "hard": "原生工具核对尺寸、矢量及色值。",
+      "soft": "单色、反白、小尺寸及跨媒介辨识。",
+      "trigger": "需品牌案例参考",
+      "checker": null
     },
     {
       "id": "typography",
@@ -115,8 +143,12 @@
       "primary": "fonts-in-use",
       "alternative": "noto-cjk",
       "design": "用实际内容选择字形与字号层级；控制字距、行距、行长和对齐。",
-      "verify": "按成品尺寸测试字形覆盖、嵌入及可读性。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁无目的混用字体、紧贴行距、假粗体。",
+      "hard": "原生工具检查字体、缺字、溢出。",
+      "soft": "最终尺寸检查字形、对齐和阅读节奏。",
+      "trigger": "需字体搭配参考",
+      "checker": null
     },
     {
       "id": "motion",
@@ -131,8 +163,12 @@
       "primary": "emil",
       "alternative": "lottiefiles-motion-design",
       "design": "先定起止状态与运动目的；用节奏、缓动、相位差表现关系；保留静止阅读区。",
-      "verify": "真实播放，测试打断、连续输入、性能和减少动效。",
-      "detail": "research/motion.md"
+      "detail": "research/motion.md",
+      "anti": "禁所有元素同速入场、无目的循环、阻断操作。",
+      "hard": "原生工具检查时长、掉帧及减少动效设置。",
+      "soft": "实播确认起止、打断、节奏与反馈。",
+      "trigger": "需 UI 动效方案",
+      "checker": null
     },
     {
       "id": "video",
@@ -143,13 +179,19 @@
         "分镜",
         "mp4",
         "video",
-        "film"
+        "film",
+        "预告片",
+        "宣传片"
       ],
       "primary": "video-shotcraft",
       "alternative": "hyperframes",
       "design": "每镜头承担一个叙事任务；组织构图、景别、停顿与声音；先做短预览。",
-      "verify": "检查实际帧率、音画同步、字幕和导出。",
-      "detail": "workflows/media.md"
+      "detail": "workflows/media.md",
+      "anti": "禁无叙事目的的快切、特效堆砌、遮挡字幕。",
+      "hard": "原生媒体工具检查帧率、时长、音轨。",
+      "soft": "播放检查音画、字幕、构图和节奏。",
+      "trigger": "需镜头规划",
+      "checker": null
     },
     {
       "id": "3d",
@@ -166,8 +208,12 @@
       "primary": "blender-skills",
       "alternative": "spline",
       "design": "先大形、比例与剪影，再结构、材质和照明；明确目标引擎与观察距离。",
-      "verify": "检查拓扑、法线、UV、比例、材质和实际导出。",
-      "detail": "workflows/media.md"
+      "detail": "workflows/media.md",
+      "anti": "禁过早雕细节、无目的高面数、忽略尺度。",
+      "hard": "原生工具查尺度、法线、拓扑、导出格式。",
+      "soft": "实际光照和观察距离检查剪影、材质。",
+      "trigger": "需 Blender 工作流",
+      "checker": null
     },
     {
       "id": "game",
@@ -183,8 +229,12 @@
       "primary": "level-design-book",
       "alternative": "unity-2d-workflow",
       "design": "先定义玩法和美术语言，测角色尺度与可达性；白盒纵切片通过后再量产。",
-      "verify": "实机检查碰撞、手感、镜头、视觉引导与性能。",
-      "detail": "workflows/game.md"
+      "detail": "workflows/game.md",
+      "anti": "禁美术先于白盒、不可达平台、无反馈操作。",
+      "hard": "引擎测试碰撞、可达性、帧率与输入。",
+      "soft": "实机验证手感、镜头和引导。",
+      "trigger": "需关卡方法",
+      "checker": null
     },
     {
       "id": "audio",
@@ -200,8 +250,12 @@
       "primary": null,
       "alternative": null,
       "design": "以情绪与功能定义声音层，控制动态、留白、音色和循环；已有引擎原生优先。",
-      "verify": "实际试听循环、响度、动态、空间与导出，不复制受保护音乐。",
-      "detail": "workflows/media.md"
+      "detail": "workflows/media.md",
+      "anti": "禁无动态满铺、突兀循环、掩盖反馈。",
+      "hard": "原生音频工具查削波、时长、格式。",
+      "soft": "实际试听循环、空间、响度与动态。",
+      "trigger": null,
+      "checker": null
     },
     {
       "id": "data-viz",
@@ -216,8 +270,12 @@
       "primary": "recharts",
       "alternative": "the-grid-system",
       "design": "按数据关系选择图形；单位和尺度一致，用位置与长度传达量值，强调真正重点。",
-      "verify": "核对原始数字、轴、标签、对比及阅读顺序。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁截断柱图零基线、无意义三维、双轴误导。",
+      "hard": "核对源数据、单位、量程、数值一致性。",
+      "soft": "图形关系和重点清晰，不只靠颜色编码。",
+      "trigger": "需 React 图表实现",
+      "checker": null
     },
     {
       "id": "game-animation",
@@ -229,13 +287,21 @@
         "角色动画",
         "sprite sheet",
         "frame-by-frame",
-        "run cycle"
+        "run cycle",
+        "待机循环",
+        "跑步循环",
+        "行走循环",
+        "帧动画"
       ],
       "primary": "krita-animation",
       "alternative": "unity-2d-workflow",
       "design": "先关键姿势、重心与接触点，再补间和衣发随动；保持比例、画布、锚点一致。",
-      "verify": "循环实播；检查脚底漂移、帧间轮廓、透明边缘与引擎切换。",
-      "detail": "research/game/animation-feel.md"
+      "detail": "research/game/animation-feel.md",
+      "anti": "禁脚底漂移、非预期体积变化、首尾跳变。",
+      "hard": "qa png：帧尺寸/数量；引擎查 pivot 与切片。",
+      "soft": "循环实播，检查接触、轮廓、衣发随动和杂边。",
+      "trigger": "需逐帧重绘或修边",
+      "checker": "png"
     },
     {
       "id": "game-environment",
@@ -248,13 +314,19 @@
         "关卡美术",
         "tileset",
         "modular kit",
-        "level art"
+        "level art",
+        "拼接地形",
+        "拆分场景"
       ],
       "primary": "modular-kit-design",
       "alternative": "unity-spriteshape-samples",
       "design": "先定可走层、背景层、遮挡层；统一尺寸、接缝、锚点和碰撞；用明度层级引导。",
-      "verify": "引擎中拼接、长链、多层和跳跃测试；避免把概念图当碰撞图。",
-      "detail": "research/game/level-design.md"
+      "detail": "research/game/level-design.md",
+      "anti": "禁背景冒充平台、悬空接缝、无可达路径。",
+      "hard": "qa png 核对同规格模块尺寸；引擎查碰撞/接缝。",
+      "soft": "镜头内可走层明确；实机走跳长链。",
+      "trigger": "需模块规划",
+      "checker": "png"
     },
     {
       "id": "game-feel",
@@ -272,8 +344,12 @@
       "primary": "celeste-forgiveness",
       "alternative": "unity-2d-techdemos",
       "design": "按玩家意图设计输入宽容度、重心、反馈与状态连续性；逐个调整参数。",
-      "verify": "测边缘、连按、落地、墙面和误操作，实机验证。",
-      "detail": "research/game/animation-feel.md"
+      "detail": "research/game/animation-feel.md",
+      "anti": "禁只改视觉不测输入、无约束吸附。",
+      "hard": "引擎记录输入、状态、碰撞和边界测试。",
+      "soft": "实机测边缘、连按、落地、墙面和反馈。",
+      "trigger": "需平台动作容错方法",
+      "checker": null
     },
     {
       "id": "game-art",
@@ -290,8 +366,12 @@
       "primary": "nomada-gris-art",
       "alternative": "canvas-design",
       "design": "用剪影、形状语法、色彩脚本、空间层次表达情绪；以实机画面而非大图判断。",
-      "verify": "实际镜头尺寸检查可走层辨识、主角轮廓和章节一致性。",
-      "detail": "research/game/art-direction.md"
+      "detail": "research/game/art-direction.md",
+      "anti": "禁交互层背景同明度、剪影混乱、堆细节。",
+      "hard": "原生工具核对分层、尺寸及色板约束。",
+      "soft": "实机镜头看可走层、主角轮廓、章节一致性。",
+      "trigger": "需手绘游戏艺术参考",
+      "checker": null
     },
     {
       "id": "game-unity",
@@ -308,8 +388,12 @@
       "primary": "unity-2d-workflow",
       "alternative": "unity-official-skills",
       "design": "保持现有引擎版本；统一 PPU、pivot、图层、纹理规格和碰撞规则。",
-      "verify": "先小场景验证导入、渲染、内存、碰撞与操作。",
-      "detail": "research/game/production.md"
+      "detail": "research/game/production.md",
+      "anti": "禁随意改 PPU/pivot、压缩导致杂边、层级混乱。",
+      "hard": "引擎查导入参数、碰撞、渲染顺序。",
+      "soft": "小场景验证导入、内存、操作。",
+      "trigger": "需 Unity 2D 导入规范",
+      "checker": null
     },
     {
       "id": "game-audio",
@@ -324,8 +408,12 @@
       "primary": "unity-audio-mixer",
       "alternative": null,
       "design": "音乐、环境和动作反馈分组；以情绪、节奏及空间组织混音与过渡。",
-      "verify": "实机试听循环点、场景切换、音量和静音。",
-      "detail": "research/game/production.md"
+      "detail": "research/game/production.md",
+      "anti": "禁循环爆音、效果遮盖交互、无音量选项。",
+      "hard": "引擎/音频工具查削波、分组、循环点。",
+      "soft": "实机试听转场、音量与静音。",
+      "trigger": "需 Unity 音频混音",
+      "checker": null
     },
     {
       "id": "logo",
@@ -340,8 +428,12 @@
       "primary": "logo-designer",
       "alternative": "canvas-design",
       "design": "围绕品牌定位探索少量本质不同的形状与字标；先单色和剪影，再细节。",
-      "verify": "小尺寸、反白、矢量边缘与商标近似检查。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁缩小不可辨、仅靠色彩、无关细节。",
+      "hard": "原生工具核对矢量路径、尺寸、色值。",
+      "soft": "单色、反白、小尺寸和商标近似检查。",
+      "trigger": "需 SVG 标志探索",
+      "checker": null
     },
     {
       "id": "web-scroll",
@@ -356,8 +448,12 @@
       "primary": "scrolltide-ai-studio",
       "alternative": "codrops",
       "design": "一条主叙事线；滚动只控制有意义的画面变量；保持静态内容可用。",
-      "verify": "检查关键滚动位置、手机、首屏、减少动效。",
-      "detail": "research/motion.md"
+      "detail": "research/motion.md",
+      "anti": "禁滚动劫持、长空白、动效遮挡主要信息。",
+      "hard": "实测溢出、对比度（qa web）；原生查性能。",
+      "soft": "首屏/手机/减少动效下内容完整。",
+      "trigger": "需滚动叙事实现",
+      "checker": "web"
     },
     {
       "id": "web-react",
@@ -371,8 +467,12 @@
       "primary": "shadcn",
       "alternative": "radix",
       "design": "沿用现有 token 和组件；先语义状态，再样式；不要叠加新库。",
-      "verify": "实际浏览器验证键盘、响应式、错误及焦点。",
-      "detail": "research/ui-ux.md"
+      "detail": "research/ui-ux.md",
+      "anti": "禁无理由叠加组件库、不可访问自制控件。",
+      "hard": "实测溢出、对比度（qa web）；运行项目测试。",
+      "soft": "键盘、响应式、错误和焦点逐项检查。",
+      "trigger": "需 React 组件",
+      "checker": "web"
     },
     {
       "id": "procedural-art",
@@ -387,8 +487,12 @@
       "primary": "algorithmic-art",
       "alternative": "canvas-design",
       "design": "先定原创概念和分布规则，固定种子；以比例、密度和留白形成变化。",
-      "verify": "检查不同种子、边界、分辨率与可复现性。",
-      "detail": "research/editorial.md"
+      "detail": "research/editorial.md",
+      "anti": "禁随机噪点代替构图、不可复现种子。",
+      "hard": "原生工具核对尺寸、边界与固定种子输出。",
+      "soft": "多种子预览，检查比例、密度、留白。",
+      "trigger": "需 p5.js 程序化艺术",
+      "checker": null
     }
   ],
   "cases": [
@@ -500,5 +604,91 @@
       "UI dashboard",
       "ui-ux"
     ]
+  ],
+  "composites": [
+    {
+      "primary": "web",
+      "secondary": "game",
+      "output": [
+        "官网",
+        "展示网站",
+        "游戏网站",
+        "游戏官网",
+        "website",
+        "landing page"
+      ],
+      "context": [
+        "游戏",
+        "game",
+        "unity",
+        "godot"
+      ]
+    },
+    {
+      "primary": "presentation",
+      "secondary": "branding",
+      "output": [
+        "ppt",
+        "pptx",
+        "答辩",
+        "幻灯片",
+        "演示文稿",
+        "slides"
+      ],
+      "context": [
+        "视觉规范",
+        "视觉识别",
+        "品牌规范",
+        "品牌",
+        "vi",
+        "brand identity"
+      ]
+    },
+    {
+      "primary": "presentation",
+      "secondary": "game",
+      "output": [
+        "ppt",
+        "pptx",
+        "答辩",
+        "幻灯片",
+        "slides"
+      ],
+      "context": [
+        "游戏",
+        "game",
+        "unity"
+      ]
+    },
+    {
+      "primary": "graphic",
+      "secondary": "branding",
+      "output": [
+        "海报",
+        "宣传册",
+        "poster"
+      ],
+      "context": [
+        "品牌",
+        "视觉识别",
+        "vi",
+        "branding"
+      ]
+    },
+    {
+      "primary": "video",
+      "secondary": "game",
+      "output": [
+        "宣传视频",
+        "预告片",
+        "宣传片",
+        "trailer",
+        "video"
+      ],
+      "context": [
+        "游戏",
+        "game"
+      ]
+    }
   ]
 }
