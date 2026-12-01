@@ -1278,6 +1278,436 @@
         "verification": "not_tested",
         "cost_band": "variable"
       }
+    },
+    {
+      "id": "fonts-in-use",
+      "name": "Fonts In Use",
+      "url": "https://fontsinuse.com/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "真实书籍、杂志、海报和品牌字体应用；优先参考字体搭配与信息层级",
+      "conditions": "已核对官网；案例图片仅作参考，字体另查许可",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "该专项工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "behance-editorial",
+      "name": "Behance Editorial",
+      "url": "https://www.behance.net/galleries/graphic-design/editorial",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "作品集、书籍、杂志、报告版式案例",
+      "conditions": "已核对编辑设计分类；作品质量不一，筛选专业案例，勿直接复制",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项备选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "the-brand-identity",
+      "name": "The Brand Identity",
+      "url": "https://the-brandidentity.com/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "品牌视觉、出版物、品牌手册与提案视觉系统",
+      "conditions": "已核对官网；付费模板与公开案例分开",
+      "domains": [
+        "editorial",
+        "graphic-design",
+        "branding"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "该专项工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "bpo",
+      "name": "BP&O",
+      "url": "https://bpando.org/design-reviews-editorial-design/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "编辑设计和品牌印刷品案例与评论",
+      "conditions": "已核对编辑设计专栏；尊重访问及作品许可",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项备选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "design-reviewed",
+      "name": "Design Reviewed",
+      "url": "https://designreviewed.com/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "历史平面设计档案、瑞士风格、海报与出版物",
+      "conditions": "已核对官网；优先参考历史构图和字体组织，不默认素材可复用",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项备选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "the-grid-system",
+      "name": "The Grid System",
+      "url": "https://www.thegridsystem.org/archive/",
+      "type": "inspiration",
+      "stage": "plan",
+      "trigger": "网格、基线、版式组织的文章、教程与资料",
+      "conditions": "已核对档案页；替代暂无法核实的 grids.systems",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "该专项工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "its-nice-that",
+      "name": "It's Nice That",
+      "url": "https://www.itsnicethat.com/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "创意平面、插画、书籍、出版物及视觉叙事",
+      "conditions": "已核对相关出版物文章；选择与交付物相关的案例",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项备选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "pentagram-publications",
+      "name": "Pentagram Publications",
+      "url": "https://www.pentagram.com/publications",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "专业书籍、杂志、机构出版物和编辑设计案例",
+      "conditions": "已核对出版物分类；提炼原则而非复刻",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "该专项工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "typst",
+      "name": "Typst",
+      "url": "https://typst.app/docs/",
+      "type": "tool",
+      "stage": "build",
+      "trigger": "长文档、论文、报告、书籍的自动分页、交叉引用及 PDF 导出",
+      "conditions": "已核对 PDF 文档；复杂印刷色彩与特殊字体须验证",
+      "repository": "typst/typst",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "该专项工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "pagedjs",
+      "name": "Paged.js",
+      "url": "https://pagedjs.org/",
+      "type": "library",
+      "stage": "render",
+      "trigger": "基于 HTML/CSS 分页媒体的编辑设计与印刷文档",
+      "conditions": "已核对官网；浏览器打印行为、分页和字体需验证",
+      "repository": "pagedjs/pagedjs",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项备选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "weasyprint",
+      "name": "WeasyPrint",
+      "url": "https://doc.courtbouillon.org/weasyprint/stable/",
+      "type": "library",
+      "stage": "render",
+      "trigger": "HTML/CSS 转多页 PDF，适合报告与版式设计",
+      "conditions": "已核对官方文档；并非完整浏览器引擎，不依赖 JavaScript，检查 CSS 和系统依赖兼容性",
+      "repository": "Kozea/WeasyPrint",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "该专项工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "reportlab",
+      "name": "ReportLab",
+      "url": "https://docs.reportlab.com/",
+      "type": "library",
+      "stage": "build",
+      "trigger": "Python 精确定位、绘图、表格及程序化 PDF",
+      "conditions": "已核对官方站点；注意中文字体、文本换行、自动分页；区分开源工具包与商业服务",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项备选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "react-pdf-renderer",
+      "name": "React PDF Renderer",
+      "url": "https://react-pdf.org/",
+      "type": "library",
+      "stage": "render",
+      "trigger": "React 项目中的组件化 PDF 生成与分页",
+      "conditions": "已核对官网；使用 @react-pdf/renderer，不与 PDF 查看器混淆；不是浏览器 CSS 的完整实现",
+      "domains": [
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项备选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "noto-cjk",
+      "name": "Noto CJK",
+      "url": "https://github.com/notofonts/noto-cjk",
+      "type": "asset",
+      "stage": "plan",
+      "trigger": "简体中文、繁体中文、日语、韩语字体；正文和标题字形覆盖",
+      "conditions": "已核对上游仓库；SIL OFL，按语言选择字形；检查嵌入、字重及字体格式兼容性",
+      "repository": "notofonts/noto-cjk",
+      "domains": [
+        "typography",
+        "editorial",
+        "graphic-design"
+      ],
+      "deliverables": [
+        "pdf",
+        "print",
+        "portfolio"
+      ],
+      "source": "editorial-pdf-2026-12-02",
+      "source_check": "official_site_or_related_documentation_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "该专项工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
@@ -1872,6 +2302,25 @@
         "magic-ui"
       ],
       "notes": "11 new entries, 3 existing entries enriched with website. Source official pages checked, no runtime or complete license test. The course is not an installable Skill."
+    },
+    "editorial_pdf_2026_12_02": {
+      "resource_ids": [
+        "fonts-in-use",
+        "behance-editorial",
+        "the-brand-identity",
+        "bpo",
+        "design-reviewed",
+        "the-grid-system",
+        "its-nice-that",
+        "pentagram-publications",
+        "typst",
+        "pagedjs",
+        "weasyprint",
+        "reportlab",
+        "react-pdf-renderer",
+        "noto-cjk"
+      ],
+      "notes": "Grids.systems could not be verified; use The Grid System archive instead. Issuu omitted because access could not be verified and existing editorial sources cover the need. Noto CJK added for Chinese typography. No runtime or complete license audit."
     }
   }
 }
