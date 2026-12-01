@@ -79,6 +79,7 @@ def main():
     p.add_argument("--query", help="Keyword in selected resource fields")
     p.add_argument("--limit", type=int, default=5)
     p.add_argument("--show", metavar="ID", help="Return a single full record")
+    p.add_argument("--research", metavar="ID", help="Return one source-level research note")
     p.add_argument("--domains", action="store_true")
     p.add_argument("--rebuild", action="store_true", help="Regenerate static category JSON")
     p.add_argument("--check", action="store_true", help="Validate routing and static indexes")
@@ -97,6 +98,22 @@ def main():
                 if load(folder / (g["id"] + ".json")) != category(g, items):
                     raise ValueError("Stale index: " + g["id"] + "; run --rebuild")
         print("OK: %d resources, %d domains" % (len(items), len(groups)))
+        return
+    if a.research:
+        notes = load(ROOT / "research" / "resource-index.json")["resources"]
+        if a.research not in notes:
+            p.error("No research note for ID: " + a.research)
+        note = notes[a.research]
+        path = (ROOT / note["file"]).resolve()
+        if not path.is_relative_to((ROOT / "research" / "resources").resolve()):
+            p.error("Invalid research note path")
+        lines = path.read_text(encoding="utf-8").splitlines()
+        heading = "## " + note["heading"]
+        if heading not in lines:
+            p.error("Research heading missing; check research index")
+        start = lines.index(heading)
+        end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith("## ")), len(lines))
+        print("\n".join(lines[start:end]).strip())
         return
     if a.show:
         if a.show not in items:
