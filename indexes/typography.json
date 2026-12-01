@@ -1,0 +1,80 @@
+{
+  "domain": "typography",
+  "label": "字体与排版",
+  "resources": [
+    {
+      "id": "fonts-in-use",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实书籍、杂志、海报和品牌字体应用；优先参考字体搭配与信息层级",
+      "url": "https://fontsinuse.com/"
+    },
+    {
+      "id": "fontshare",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "plan",
+      "use": "免费字体查找、字体搭配与排版；优先检查所需语言和字形覆盖",
+      "url": "https://www.fontshare.com/"
+    },
+    {
+      "id": "noto-cjk",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "plan",
+      "use": "简体中文、繁体中文、日语、韩语字体；正文和标题字形覆盖",
+      "url": "https://github.com/notofonts/noto-cjk"
+    },
+    {
+      "id": "the-grid-system",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "网格、基线、版式组织的文章、教程与资料",
+      "url": "https://www.thegridsystem.org/archive/"
+    },
+    {
+      "id": "design-reviewed",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "历史平面设计档案、瑞士风格、海报与出版物",
+      "url": "https://designreviewed.com/"
+    },
+    {
+      "id": "pentagram-publications",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "专业书籍、杂志、机构出版物和编辑设计案例",
+      "url": "https://www.pentagram.com/publications"
+    },
+    {
+      "id": "retouche",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "review",
+      "use": "React 排版覆盖、嵌套圆角和组件渲染的开发期检查",
+      "url": "https://retouche.dev/"
+    },
+    {
+      "id": "canvas-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "平面设计、原创视觉作品",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/canvas-design/SKILL.md",
+      "ref": "main"
+    }
+  ]
+}
