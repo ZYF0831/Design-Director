@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "inspiration": [
+    {
+      "id": "recent-design",
+      "url": "https://recent.design",
+      "skills_directory": "https://recent.design/skills",
+      "trigger": "缺少匹配视觉参考时按需浏览"
+    }
+  ],
+  "resources": [
+    {
+      "id": "ui-ux-pro-max",
+      "type": "skill",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "path": ".claude/skills/ui-ux-pro-max",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "产品规范、配色、字体、设计系统",
+      "auto_execute": false
+    },
+    {
+      "id": "taste",
+      "type": "skill",
+      "repository": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "path": "skills/taste-skill",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "创意网站、视觉差异化、反模板",
+      "auto_execute": false
+    },
+    {
+      "id": "impeccable",
+      "type": "skill",
+      "repository": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "path": ".agents/skills/impeccable",
+      "ref": "main",
+      "stage": "review",
+      "trigger": "成品审美审查与精修",
+      "auto_execute": false
+    },
+    {
+      "id": "emil",
+      "type": "skill",
+      "repository": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "path": "skills/emil-design-eng",
+      "ref": "main",
+      "stage": "motion",
+      "trigger": "微交互、过渡、动效",
+      "auto_execute": false
+    },
+    {
+      "id": "penpot",
+      "type": "tool",
+      "repository": "penpot/penpot",
+      "url": "https://github.com/penpot/penpot",
+      "stage": "prototype",
+      "trigger": "独立原型和设计协作",
+      "auto_execute": false
+    },
+    {
+      "id": "shadcn",
+      "type": "library",
+      "repository": "shadcn-ui/ui",
+      "url": "https://github.com/shadcn-ui/ui",
+      "stage": "build",
+      "trigger": "React通用组件，适配现有架构",
+      "auto_execute": false
+    },
+    {
+      "id": "tailwind",
+      "type": "library",
+      "repository": "tailwindlabs/tailwindcss",
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "stage": "build",
+      "trigger": "已有Tailwind项目的布局与样式",
+      "auto_execute": false
+    },
+    {
+      "id": "radix",
+      "type": "library",
+      "repository": "radix-ui/primitives",
+      "url": "https://github.com/radix-ui/primitives",
+      "stage": "build",
+      "trigger": "无样式可访问交互组件",
+      "auto_execute": false
+    },
+    {
+      "id": "lucide",
+      "type": "library",
+      "repository": "lucide-icons/lucide",
+      "url": "https://github.com/lucide-icons/lucide",
+      "stage": "build",
+      "trigger": "统一线性图标",
+      "auto_execute": false
+    },
+    {
+      "id": "motion",
+      "type": "library",
+      "repository": "motiondivision/motion",
+      "url": "https://github.com/motiondivision/motion",
+      "stage": "motion",
+      "trigger": "需要复杂Web动画",
+      "auto_execute": false
+    },
+    {
+      "id": "magic-ui",
+      "type": "library",
+      "repository": "magicuidesign/magicui",
+      "url": "https://github.com/magicuidesign/magicui",
+      "stage": "motion",
+      "trigger": "宣传页特效，谨慎使用",
+      "auto_execute": false
+    },
+    {
+      "id": "floating-ui",
+      "type": "library",
+      "repository": "floating-ui/floating-ui",
+      "url": "https://github.com/floating-ui/floating-ui",
+      "stage": "build",
+      "trigger": "浮层定位",
+      "auto_execute": false
+    },
+    {
+      "id": "sonner",
+      "type": "library",
+      "repository": "emilkowalski/sonner",
+      "url": "https://github.com/emilkowalski/sonner",
+      "stage": "build",
+      "trigger": "轻提示",
+      "auto_execute": false
+    },
+    {
+      "id": "dnd-kit",
+      "type": "library",
+      "repository": "clauderic/dnd-kit",
+      "url": "https://github.com/clauderic/dnd-kit",
+      "stage": "build",
+      "trigger": "React拖拽排序",
+      "auto_execute": false
+    },
+    {
+      "id": "recharts",
+      "type": "library",
+      "repository": "recharts/recharts",
+      "url": "https://github.com/recharts/recharts",
+      "stage": "build",
+      "trigger": "React数据图表",
+      "auto_execute": false
+    },
+    {
+      "id": "storybook",
+      "type": "tool",
+      "repository": "storybookjs/storybook",
+      "url": "https://github.com/storybookjs/storybook",
+      "stage": "verify",
+      "trigger": "大型组件系统预览",
+      "auto_execute": false
+    },
+    {
+      "id": "playwright",
+      "type": "tool",
+      "repository": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "stage": "verify",
+      "trigger": "浏览器验收与交互测试",
+      "auto_execute": false
+    }
+  ]
+}
