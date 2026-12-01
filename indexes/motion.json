@@ -1,0 +1,271 @@
+{
+  "domain": "motion",
+  "label": "网页动效与动态视觉",
+  "resources": [
+    {
+      "id": "emil",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "微交互、过渡、动效",
+      "url": "https://github.com/emilkowalski/skills",
+      "exclusive_group": "motion-guidance",
+      "entry": "skills/emil-design-eng/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "60fps-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实移动应用的微交互、转场与动画参考；设计交互前按需浏览",
+      "url": "https://60fps.design/"
+    },
+    {
+      "id": "scrolltide-ai-studio",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "电影感滚动叙事网页、帧序列滚动影片、分层视差、自绘路径、WebGL 与动态首屏；仅在需要此类视觉体验时选用；优先读取 house style 与相应 patterns，不必载入全部示例。桌面与手机在 0/25/50/75/100% 滚动位置…",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "entry": "plugins/ai-studio/skills/scrolltide-ai-studio/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "motion",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "需要复杂Web动画",
+      "url": "https://github.com/motiondivision/motion"
+    },
+    {
+      "id": "codrops",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "创意网页、WebGL、Three.js、动效技术教程与演示",
+      "url": "https://tympanus.net/codrops/"
+    },
+    {
+      "id": "scrolltide",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "电影感网页、3D 场景、滚动叙事、动态首屏、组件与着色器参考；与 MotionSites 共享调研预算，按任务选少量案例。",
+      "url": "https://www.scrolltide.co/"
+    },
+    {
+      "id": "motionsites",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "动态网页、首屏、背景和提示词参考；按任务挑选案例",
+      "url": "https://motionsites.ai/"
+    },
+    {
+      "id": "transitions-dev",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "界面转场、CSS 缓动与微交互",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "entry": "skills/transitions-dev/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "animation-vocabulary",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "动效术语与表达",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "id": "review-animations",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "动效代码审查",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "id": "emil-design-eng",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "界面细节与动效",
+      "url": "https://github.com/emilkowalski/skills",
+      "alias_of": "emil",
+      "exclusive_group": "motion-guidance"
+    },
+    {
+      "id": "apple-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "苹果式流畅交互",
+      "url": "https://github.com/emilkowalski/skills",
+      "exclusive_group": "motion-guidance"
+    },
+    {
+      "id": "animejs-easing-editor",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "motion",
+      "use": "可视化预览和导出缓动曲线，适合需要定制动画节奏时",
+      "url": "https://animejs.com/easing-editor/",
+      "exclusive_group": "easing-editors"
+    },
+    {
+      "id": "cubic-bezier",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "motion",
+      "use": "CSS cubic-bezier 曲线编辑、比较和导出",
+      "url": "https://cubic-bezier.com/",
+      "exclusive_group": "easing-editors"
+    },
+    {
+      "id": "animations-dev",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "course",
+      "stage": "motion",
+      "use": "Emil Kowalski 的交互动效课程与公开预览",
+      "url": "https://animations.dev/"
+    },
+    {
+      "id": "make-interfaces-feel-better",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "界面细节与操作体验",
+      "url": "https://github.com/jakubkrehel/make-interfaces-feel-better"
+    },
+    {
+      "id": "react-bits",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "React 动画交互组件；仅适配已有前端技术栈时使用",
+      "url": "https://github.com/DavidHDev/react-bits"
+    },
+    {
+      "id": "magic-ui",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "宣传页特效，谨慎使用",
+      "url": "https://github.com/magicuidesign/magicui"
+    },
+    {
+      "id": "aceternity-ui",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "React/Tailwind/Motion 落地页与动态视觉组件",
+      "url": "https://ui.aceternity.com/"
+    },
+    {
+      "id": "horizonx",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "research",
+      "use": "UI 套件、动态组件、着色器、Three.js 与可编辑代码参考",
+      "url": "https://horizonx.so/"
+    },
+    {
+      "id": "dithercn",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "抖动纹理、像素化渐变、动态背景及图表；含官方 Agent Skill",
+      "url": "https://dithercn.dev/",
+      "entry": "https://dithercn.dev/.well-known/agent-skills/dithercn/SKILL.md"
+    },
+    {
+      "id": "iart-motion-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "按需选择文字、讲解、数据、WebGL 等专项技能包",
+      "url": "https://github.com/iart-ai/motion-skills"
+    },
+    {
+      "id": "bang-motion",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "video",
+      "use": "单 HTML 动效、片头和讲解；先核对具体 Skill 目录",
+      "url": "https://github.com/bangtutorial/bang-motion"
+    },
+    {
+      "id": "effectcraft",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "motion",
+      "use": "Rust 动效合成工具；先验证安装和导出兼容性",
+      "url": "https://github.com/storytold/effectcraft"
+    },
+    {
+      "id": "spline",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "3d",
+      "use": "浏览器交互式三维场景、网页三维视觉和动画",
+      "url": "https://spline.design/"
+    },
+    {
+      "id": "drei",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "3d",
+      "use": "React Three Fiber 三维场景辅助组件",
+      "url": "https://drei.docs.pmnd.rs/"
+    },
+    {
+      "id": "openmotion",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "video",
+      "use": "参考视频重建、品牌动效、可编辑视频项目",
+      "url": "https://github.com/nexu-io/openmotion"
+    },
+    {
+      "id": "hyperframes",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "render",
+      "use": "HTML 视频合成、可编辑工程与 MP4 渲染",
+      "url": "https://github.com/heygen-com/hyperframes"
+    }
+  ]
+}
