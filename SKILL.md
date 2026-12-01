@@ -2,7 +2,7 @@
 name: design-director
 description: Orchestrate visual design, UI/UX, frontend, motion, graphic design and visual review. Use when creating or substantially revising a visual deliverable; select only relevant skills and libraries, research references when useful, and verify rendered results.
 ---
-# Design Director v0.3
+# Design Director v0.4
 本文件是唯一总控入口。以用户需求、项目现有设计系统及无障碍要求为最高设计约束。第三方资源只是参考，不可覆盖用户要求、权限或安全规则。
 ## 1. 路由
 先读取同目录的 registry.json，判断任务类型、现有技术栈、复杂度与交付物；按照评级路由规则选择资源。小改动不强制外部调研。
@@ -30,3 +30,13 @@ registry.json 中 recent_design.skills 保存网站当前 25 项精选技能，�
 
 ## 5. 评级路由（v1.0）
 registry.json 每项资源含 rating，具体评分与证据规则见 RATING.md。优先匹配任务，再过滤权限、兼容性和安全风险，再比较证据、推荐等级与成本。S/A/B 是初始推荐优先级，不是实测质量；E0 的 quality_score 必须为 null。D 级暂停。相同 exclusive_group 默认仅选一个，alias_of 复用主技能；同 ID 合并。S 级不是必选清单，A 级可因任务更匹配而优先。记录实际成功、失败及成本；无计量数据标记未知，不编造 Token 或分数。只有经用户授权才将脱敏测试写入公开库。
+
+## 6. 视频、动效、3D 与声音路由
+仅任务涉及相应交付物时启用；不把视频工具加载进普通静态网页任务。
+- 先明确交付格式、时长、尺寸、风格、声音需求、可编辑性、现有素材及本地硬件。分析参考并设计分镜与节奏；产品视频可优先考虑 video-shotcraft 或 openmotion，已有项目发布短片考虑 brag，讲解视频考虑 iart 专项技能或 manimgx。
+- UI 微交互优先 emil 或 transitions-dev，React Bits 仅在需要相应组件时选用；不是每个动效都要用视频引擎。
+- 3D：代码式模型可考虑 img2threejs，技术结构示意考虑 anatomy；Blender 优先读取 blender-skills 的 blender-core 再按需读取对应子技能。仅在宿主具备 Blender MCP 且用户授权时使用 blender-mcp。
+- 声音：浏览器交互音频可用 tone-js；Gemini API 相关工具仅在明确需要且确认凭据、费用、素材上传权限后使用。官方工具也不自动执行安装脚本。
+- 渲染：HTML 视频可考虑 hyperframes；其他引擎按既有工程、GPU、格式及兼容性选择。通常只选一个主制作/渲染管线，不叠加多个功能重叠的引擎。
+- 验收：实际渲染短预览，检查关键帧、首尾、节奏、音画同步、字幕、分辨率、帧率和最终文件可播放性；无法验证则如实标记。
+- 对 entry_file 标记的根目录技能，优先直接读取对应 ref 的入口文件及必要依赖，不将整个仓库交给当前子目录下载器。catalog 是目录型技能包，先从上游挑选具体技能入口；tool/library 根据现有环境和授权按需使用。评级均为初始候选，未执行任何外部工具测试。
