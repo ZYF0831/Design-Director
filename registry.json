@@ -215,7 +215,11 @@
         "verified_runs": 0,
         "verification": "not_tested",
         "cost_band": "variable"
-      }
+      },
+      "website": "https://motion.dev/",
+      "additional_sources": [
+        "user-design-engineering-2026-12-02"
+      ]
     },
     {
       "id": "magic-ui",
@@ -234,7 +238,11 @@
         "verified_runs": 0,
         "verification": "not_tested",
         "cost_band": "variable"
-      }
+      },
+      "website": "https://magicui.design/",
+      "additional_sources": [
+        "user-design-engineering-2026-12-02"
+      ]
     },
     {
       "id": "floating-ui",
@@ -571,7 +579,11 @@
         "verified_runs": 0,
         "verification": "not_tested",
         "cost_band": "unknown"
-      }
+      },
+      "website": "https://reactbits.dev/",
+      "additional_sources": [
+        "user-design-engineering-2026-12-02"
+      ]
     },
     {
       "id": "transitions-dev",
@@ -1012,6 +1024,254 @@
         "tier": "A",
         "status": "provisional",
         "reason": "专项动态视觉参考；存在付费访问限制，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "horizonx",
+      "name": "HorizonX",
+      "url": "https://horizonx.so/",
+      "type": "asset",
+      "stage": "research",
+      "trigger": "UI 套件、动态组件、着色器、Three.js 与可编辑代码参考",
+      "conditions": "部分资源或导出可能收费；检查具体许可与框架。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "animejs-easing-editor",
+      "name": "Anime.js Easing Editor",
+      "url": "https://animejs.com/easing-editor/",
+      "type": "web-tool",
+      "stage": "motion",
+      "trigger": "可视化预览和导出缓动曲线，适合需要定制动画节奏时",
+      "conditions": "优先使用已有动画库；不为调曲线额外安装引擎。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      },
+      "exclusive_group": "easing-editors"
+    },
+    {
+      "id": "drei",
+      "name": "Drei",
+      "url": "https://drei.docs.pmnd.rs/",
+      "type": "library",
+      "stage": "3d",
+      "trigger": "React Three Fiber 三维场景辅助组件",
+      "conditions": "仅在 R3F 项目需要时调用，确认版本与依赖。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "dithercn",
+      "name": "dithercn",
+      "url": "https://dithercn.dev/",
+      "type": "library",
+      "stage": "motion",
+      "trigger": "抖动纹理、像素化渐变、动态背景及图表；含官方 Agent Skill",
+      "conditions": "官方安装文档要求 shadcn/ui、Tailwind CSS v4、React 19；先核对兼容性，安装须获授权。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      },
+      "skill_url": "https://dithercn.dev/.well-known/agent-skills/dithercn/SKILL.md",
+      "skill_loading": "read official skill URL directly; not supported by GitHub subdirectory downloader",
+      "docs_url": "https://dithercn.dev/docs/installation"
+    },
+    {
+      "id": "component-gallery",
+      "name": "The Component Gallery",
+      "url": "https://component.gallery/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "查阅真实设计系统中组件的结构、使用规范及状态，适合产品 UI 规划",
+      "conditions": "查阅与任务相符的组件，不全量遍历；逐项核对原设计系统许可。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "设计调研的通用优先候选，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "animations-dev",
+      "name": "animations.dev",
+      "url": "https://animations.dev/",
+      "type": "course",
+      "stage": "motion",
+      "trigger": "Emil Kowalski 的交互动效课程与公开预览",
+      "conditions": "官网当前显示报名关闭，下次预计 2027；不绕过付费或登录；优先已有 emil Skill。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      },
+      "related_to": "emil"
+    },
+    {
+      "id": "aceternity-ui",
+      "name": "Aceternity UI",
+      "url": "https://ui.aceternity.com/",
+      "type": "library",
+      "stage": "build",
+      "trigger": "React/Tailwind/Motion 落地页与动态视觉组件",
+      "conditions": "免费与付费内容并存；检查单项许可，避免堆叠装饰。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "codrops",
+      "name": "Codrops",
+      "url": "https://tympanus.net/codrops/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "创意网页、WebGL、Three.js、动效技术教程与演示",
+      "conditions": "按任务读取公开教程和相关源码，逐项核对示例许可。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "设计调研的通用优先候选，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "21st-dev",
+      "name": "21st.dev",
+      "url": "https://21st.dev/",
+      "type": "asset",
+      "stage": "build",
+      "trigger": "社区 React 与 Next.js UI 组件目录及市场",
+      "conditions": "检查组件作者、许可证、依赖、付费及 MCP 授权；审查代码。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "cubic-bezier",
+      "name": "Cubic Bézier",
+      "url": "https://cubic-bezier.com/",
+      "type": "web-tool",
+      "stage": "motion",
+      "trigger": "CSS cubic-bezier 曲线编辑、比较和导出",
+      "conditions": "仅需要定制 CSS 缓动时调用；与 Anime.js 编辑器按需求择一。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      },
+      "exclusive_group": "easing-editors"
+    },
+    {
+      "id": "affect-ui",
+      "name": "affectUI",
+      "url": "https://www.affectui.com/",
+      "type": "library",
+      "stage": "build",
+      "trigger": "AI 产品与 SaaS React UI、交互组件和插画",
+      "conditions": "按具体组件核验授权、费用和项目兼容性。",
+      "source": "user-design-engineering-2026-12-02",
+      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "有明确专项需求时考虑，尚未实测",
         "quality_score": null,
         "evidence_level": "E0",
         "verified_runs": 0,
@@ -1593,6 +1853,25 @@
         "scrolltide"
       ],
       "notes": "Official README and site checked; no runtime test. Source: https://github.com/scrolltide/ai-studio-skill; https://www.scrolltide.co/pricing"
+    },
+    "design_engineering_2026_12_02": {
+      "resource_ids": [
+        "horizonx",
+        "animejs-easing-editor",
+        "drei",
+        "dithercn",
+        "component-gallery",
+        "animations-dev",
+        "aceternity-ui",
+        "codrops",
+        "21st-dev",
+        "cubic-bezier",
+        "affect-ui",
+        "motion",
+        "react-bits",
+        "magic-ui"
+      ],
+      "notes": "11 new entries, 3 existing entries enriched with website. Source official pages checked, no runtime or complete license test. The course is not an installable Skill."
     }
   }
 }
