@@ -1,0 +1,93 @@
+{
+  "domain": "data-viz",
+  "label": "数据可视化",
+  "resources": [
+    {
+      "id": "recharts",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "React数据图表",
+      "url": "https://github.com/recharts/recharts"
+    },
+    {
+      "id": "canvas-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "平面设计、原创视觉作品",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/canvas-design/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "产品规范、配色、字体、设计系统",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "exclusive_group": "primary-visual-planning",
+      "entry": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "the-grid-system",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "网格、基线、版式组织的文章、教程与资料",
+      "url": "https://www.thegridsystem.org/archive/"
+    },
+    {
+      "id": "component-gallery",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "查阅真实设计系统中组件的结构、使用规范及状态，适合产品 UI 规划",
+      "url": "https://component.gallery/"
+    },
+    {
+      "id": "iart-motion-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "按需选择文字、讲解、数据、WebGL 等专项技能包",
+      "url": "https://github.com/iart-ai/motion-skills"
+    },
+    {
+      "id": "manimgx",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "video",
+      "use": "数学、科学和 3D 讲解动画",
+      "url": "https://github.com/academa-labs/manimgx"
+    },
+    {
+      "id": "dithercn",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "抖动纹理、像素化渐变、动态背景及图表；含官方 Agent Skill",
+      "url": "https://dithercn.dev/",
+      "entry": "https://dithercn.dev/.well-known/agent-skills/dithercn/SKILL.md"
+    },
+    {
+      "id": "web-design-guidelines",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "verify",
+      "use": "界面规范与无障碍",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    }
+  ]
+}
