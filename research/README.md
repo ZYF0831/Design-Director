@@ -20,3 +20,17 @@
 ## 新增研究笔记格式
 ID / 关联资源 / 适用任务 / 来源 URL / 核查日期 / 证据类型 / 来源事实 / 设计推论 / 不适用与待核验。
 按领域补充，不为每次任务重新调研整库。项目私密内容或用户审美反馈未经授权不得写入公开仓库。
+
+## 第二轮：全库逐项来源核查（2026-12-02）
+覆盖 99 个注册资源和独立 Recent.design 入口，共 100 条。别名复用同一上游证据；若具体子技能尚未确认则标注。此轮 Fonts In Use 首页已取得，早期 ED-03 的访问限制为第一轮历史记录。没有逐个查看每站所有设计、试听、播放、安装或实测，未读付费内容。
+
+| 分组 | 文件 | 数量 |
+|---|---|---:|
+| 设计 Skill、审查、工程规则 | resources/design-skills.md | 28 |
+| 前端组件、开发与测试 | resources/frontend-tools.md | 18 |
+| 灵感库与在线工具 | resources/references.md | 13 |
+| 动效、视频、音频、模型 API | resources/motion-media.md | 20 |
+| 三维与空间表达 | resources/spatial.md | 6 |
+| 平面、编辑、字体与 PDF | resources/editorial-tools.md | 15 |
+
+优先使用 `python scripts/search.py --research <id>`，直接取得一条笔记。无终端时按分组读取标题，或查询 resource-index.json。原四份原则笔记保留；不为普通任务一次加载 100 条。Retouche 官方页无法访问，仅间接来源；Codrops、Behance 使用官方检索摘要；Fontshare 首页仅 JS，使用其官方 About 检索摘要；Drei 采用官方 GitHub 替代文档。具体入口未核实的技能仍不得直接安装。评级不变。
