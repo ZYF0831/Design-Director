@@ -108,6 +108,15 @@
       "url": "https://github.com/scrolltide/ai-studio-skill",
       "entry": "plugins/ai-studio/skills/scrolltide-ai-studio/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "scroll-shaders",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "motion",
+      "use": "明确需要 WebGL2 动态背景、流体、粒子、渐变、图像或文字着色器时选择；优先现有技术栈，检查性能、移动端和 reduced motion。",
+      "url": "https://scrollshaders.com/"
     }
   ]
 }
