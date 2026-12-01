@@ -602,6 +602,132 @@
       "heading": "noto-cjk",
       "evidence": "官方仓库",
       "source": "https://github.com/notofonts/noto-cjk"
+    },
+    "unity-official-skills": {
+      "file": "research/resources/game.md",
+      "heading": "unity-official-skills",
+      "evidence": "官方仓库页面",
+      "source": "https://github.com/Unity-Technologies/skills"
+    },
+    "unity-2d-workflow": {
+      "file": "research/resources/game.md",
+      "heading": "unity-2d-workflow",
+      "evidence": "Unity 6.1 官方手册正文",
+      "source": "https://docs.unity3d.com/6000.1/Documentation/Manual/2d-game-creation-wokflow.html"
+    },
+    "level-design-book": {
+      "file": "research/resources/game.md",
+      "heading": "level-design-book",
+      "evidence": "公开专业教材及章节",
+      "source": "https://book.leveldesignbook.com/process/overview"
+    },
+    "modular-kit-design": {
+      "file": "research/resources/game.md",
+      "heading": "modular-kit-design",
+      "evidence": "教材章节正文",
+      "source": "https://book.leveldesignbook.com/process/blockout/metrics/modular"
+    },
+    "celeste-forgiveness": {
+      "file": "research/resources/game.md",
+      "heading": "celeste-forgiveness",
+      "evidence": "开发者原文",
+      "source": "https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html"
+    },
+    "celeste-level-design-gdc": {
+      "file": "research/resources/game.md",
+      "heading": "celeste-level-design-gdc",
+      "evidence": "GDC 官方演讲摘要",
+      "source": "https://gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste"
+    },
+    "nomada-gris-art": {
+      "file": "research/resources/game.md",
+      "heading": "nomada-gris-art",
+      "evidence": "开发团队采访报道",
+      "source": "https://www.gamereactor.eu/news/715353/What%2Bdoes%2BGRIS%2Bmean%2BWe%2Btalk%2Bto%2BNomada%2BStudio/"
+    },
+    "nomada-neva-production": {
+      "file": "research/resources/game.md",
+      "heading": "nomada-neva-production",
+      "evidence": "Unity 官方视频简介",
+      "source": "https://www.youtube.com/watch?v=UZKYALXHNkg"
+    },
+    "krita-animation": {
+      "file": "research/resources/game.md",
+      "heading": "krita-animation",
+      "evidence": "官方动画文档",
+      "source": "https://docs.krita.org/en/user_manual/animation.html"
+    },
+    "aseprite-animation": {
+      "file": "research/resources/game.md",
+      "heading": "aseprite-animation",
+      "evidence": "官方动画、标签和精灵图文档",
+      "source": "https://aseprite.org/docs/animation/"
+    },
+    "spine-animation": {
+      "file": "research/resources/game.md",
+      "heading": "spine-animation",
+      "evidence": "官方指南及许可页",
+      "source": "https://us.esotericsoftware.com/spine-getting-started"
+    },
+    "unity-2d-techdemos": {
+      "file": "research/resources/game.md",
+      "heading": "unity-2d-techdemos",
+      "evidence": "Unity 官方示例仓库",
+      "source": "https://github.com/Unity-Technologies/2d-techdemos"
+    },
+    "unity-spriteshape-samples": {
+      "file": "research/resources/game.md",
+      "heading": "unity-spriteshape-samples",
+      "evidence": "Unity 官方示例及文档",
+      "source": "https://github.com/Unity-Technologies/2d-spriteshape-samples"
+    },
+    "unity-2d-renderer-samples": {
+      "file": "research/resources/game.md",
+      "heading": "unity-2d-renderer-samples",
+      "evidence": "Unity 官方示例仓库",
+      "source": "https://github.com/Unity-Technologies/2d-renderer-samples"
+    },
+    "unity-mcp-coplay": {
+      "file": "research/resources/game.md",
+      "heading": "unity-mcp-coplay",
+      "evidence": "社区官方仓库",
+      "source": "https://github.com/CoplayDev/unity-mcp"
+    },
+    "kenney-assets": {
+      "file": "research/resources/game.md",
+      "heading": "kenney-assets",
+      "evidence": "官方搜索摘要及作者 itch.io 页面",
+      "source": "https://kenney.nl/assets/development-essentials"
+    },
+    "lospec": {
+      "file": "research/resources/game.md",
+      "heading": "lospec",
+      "evidence": "教程目录检索摘要",
+      "source": "https://lospec.com/pixel-art-tutorials"
+    },
+    "ink-narrative": {
+      "file": "research/resources/game.md",
+      "heading": "ink-narrative",
+      "evidence": "inkle 官方首页",
+      "source": "https://www.inklestudios.com/ink/"
+    },
+    "unity-audio-mixer": {
+      "file": "research/resources/game.md",
+      "heading": "unity-audio-mixer",
+      "evidence": "Unity 官方 API 文档及 mixer 文档摘要",
+      "source": "https://docs.unity3d.com/cn/6000.0/ScriptReference/Audio.AudioMixerSnapshot.html"
+    },
+    "game-accessibility-guidelines": {
+      "file": "research/resources/game.md",
+      "heading": "game-accessibility-guidelines",
+      "evidence": "公开行业指南",
+      "source": "https://gameaccessibilityguidelines.com/basic/"
+    },
+    "godot-sprite-animation": {
+      "file": "research/resources/game.md",
+      "heading": "godot-sprite-animation",
+      "evidence": "Godot 官方文档",
+      "source": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html"
     }
   }
 }
