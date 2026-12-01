@@ -19,7 +19,7 @@ python scripts/fetch.py get taste
 Python 3.9+，仅标准库。按需下载指定 Skill 子目录至用户缓存；首次锁定上游提交，后续离线读取；显式 --refresh 才更新。公共 GitHub API 有频率限制，下载异常会报错。下载不执行、不注册第三方代码。外部路径或运行时依赖可能需要按需另行获取。
 
 ## 扩展
-在 registry.json 的 resources 添加条目即可。Skill 填 id、type=skill、repository、path、ref、stage、trigger，库与工具仅作为索引。可将 ref 固定到经过审查的提交 SHA。新资源需确认许可证、来源与权限。所有第三方版权归其作者，本仓库仅保存索引与原创总控逻辑。
+新增资源须遵循 [MAINTENANCE.md](MAINTENANCE.md) 的强制“丢垃圾”入库规则：收录、去重后逐项调研，按 [报告模板](research/README.md) 写入每个独立资源的研究记录，再同步研究与分类索引及当日更新日志。Skill 填 id、type=skill、repository、path、ref、stage、trigger，库与工具仅作为索引。可将 ref 固定到经过审查的提交 SHA。新资源需确认许可证、来源与权限。所有第三方版权归其作者，本仓库仅保存索引与原创总控逻辑。
 
 ## 文件
 - SKILL.md：总控流程
