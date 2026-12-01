@@ -37,7 +37,10 @@ def route(data, task, domain=None):
     if domain is None:
         for pair in data.get("composites", []):
             if any(matched(k, task) for k in pair["output"]) and any(matched(k, task) for k in pair["context"]):
-                return [choose(cards, task, pair["primary"]), choose(cards, task, pair["secondary"])]
+                primary = choose(cards, task, pair["primary"])
+                context = choose(cards, task, pair["secondary"])
+                # Reuse context ID, but apply deliverable-specific visual constraints only.
+                return [primary, dict(context, design=pair["context_do"], anti=pair["context_anti"])]
     c = choose(cards, task, domain)
     return [c] if c else []
 
