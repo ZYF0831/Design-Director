@@ -1,0 +1,136 @@
+{
+  "domain": "video",
+  "label": "视频与影视",
+  "resources": [
+    {
+      "id": "video-shotcraft",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "video",
+      "use": "产品宣传片、分镜、Remotion 镜头配方与节奏",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "openmotion",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "video",
+      "use": "参考视频重建、品牌动效、可编辑视频项目",
+      "url": "https://github.com/nexu-io/openmotion"
+    },
+    {
+      "id": "hyperframes",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "render",
+      "use": "HTML 视频合成、可编辑工程与 MP4 渲染",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "id": "iart-motion-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "motion",
+      "use": "按需选择文字、讲解、数据、WebGL 等专项技能包",
+      "url": "https://github.com/iart-ai/motion-skills"
+    },
+    {
+      "id": "bang-motion",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "video",
+      "use": "单 HTML 动效、片头和讲解；先核对具体 Skill 目录",
+      "url": "https://github.com/bangtutorial/bang-motion"
+    },
+    {
+      "id": "brag",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "video",
+      "use": "将已有项目制作成发布短片；挑选 brag 或 brag-slim",
+      "url": "https://github.com/latent-spaces/brag"
+    },
+    {
+      "id": "manimgx",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "video",
+      "use": "数学、科学和 3D 讲解动画",
+      "url": "https://github.com/academa-labs/manimgx"
+    },
+    {
+      "id": "effectcraft",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "motion",
+      "use": "Rust 动效合成工具；先验证安装和导出兼容性",
+      "url": "https://github.com/storytold/effectcraft"
+    },
+    {
+      "id": "raea",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "render",
+      "use": "本地 GPU 渲染视频、动效与 3D；先核验硬件支持",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "id": "gemini-demolab",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "官方演示的技能、提示词和脚本；按演示类型挑选",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "id": "gemini-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "Gemini API、SDK、Agent 技能；仅在使用 Gemini 服务时选择",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "id": "gemini-api-cli",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "audio",
+      "use": "需要 Gemini API 生成或分析媒体；需独立检查 API 授权、费用及数据传输",
+      "url": "https://github.com/google-gemini/gemini-api-cli"
+    },
+    {
+      "id": "tone-js",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "audio",
+      "use": "Web Audio 原创音乐、合成器和交互音效",
+      "url": "https://github.com/Tonejs/Tone.js"
+    },
+    {
+      "id": "blender-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "3d",
+      "use": "Blender 建模、材质、骨骼、动画、导出；从 blender-core 路由",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "entry": "skills/blender-core/SKILL.md",
+      "ref": "main"
+    }
+  ]
+}
