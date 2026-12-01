@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "inspiration": [
     {
       "id": "recent-design",
@@ -18,7 +18,19 @@
       "ref": "main",
       "stage": "plan",
       "trigger": "产品规范、配色、字体、设计系统",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "对应通用设计阶段的优先候选；并非实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "exclusive_group": "primary-visual-planning",
+      "capability": "product-design"
     },
     {
       "id": "taste",
@@ -29,7 +41,19 @@
       "ref": "main",
       "stage": "plan",
       "trigger": "创意网站、视觉差异化、反模板",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "对应通用设计阶段的优先候选；并非实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "exclusive_group": "primary-visual-planning",
+      "capability": "creative-web"
     },
     {
       "id": "impeccable",
@@ -40,7 +64,18 @@
       "ref": "main",
       "stage": "review",
       "trigger": "成品审美审查与精修",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "对应通用设计阶段的优先候选；并非实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "capability": "visual-review"
     },
     {
       "id": "emil",
@@ -51,7 +86,19 @@
       "ref": "main",
       "stage": "motion",
       "trigger": "微交互、过渡、动效",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "对应通用设计阶段的优先候选；并非实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "exclusive_group": "motion-guidance",
+      "capability": "motion-design"
     },
     {
       "id": "penpot",
@@ -60,7 +107,17 @@
       "url": "https://github.com/penpot/penpot",
       "stage": "prototype",
       "trigger": "独立原型和设计协作",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "shadcn",
@@ -69,7 +126,17 @@
       "url": "https://github.com/shadcn-ui/ui",
       "stage": "build",
       "trigger": "React通用组件，适配现有架构",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "tailwind",
@@ -78,7 +145,17 @@
       "url": "https://github.com/tailwindlabs/tailwindcss",
       "stage": "build",
       "trigger": "已有Tailwind项目的布局与样式",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "radix",
@@ -87,7 +164,17 @@
       "url": "https://github.com/radix-ui/primitives",
       "stage": "build",
       "trigger": "无样式可访问交互组件",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "lucide",
@@ -96,7 +183,17 @@
       "url": "https://github.com/lucide-icons/lucide",
       "stage": "build",
       "trigger": "统一线性图标",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "motion",
@@ -105,7 +202,17 @@
       "url": "https://github.com/motiondivision/motion",
       "stage": "motion",
       "trigger": "需要复杂Web动画",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "magic-ui",
@@ -114,7 +221,17 @@
       "url": "https://github.com/magicuidesign/magicui",
       "stage": "motion",
       "trigger": "宣传页特效，谨慎使用",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "B",
+        "status": "provisional",
+        "reason": "扩展或目录型资源，先验证适用性",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "floating-ui",
@@ -123,7 +240,17 @@
       "url": "https://github.com/floating-ui/floating-ui",
       "stage": "build",
       "trigger": "浮层定位",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "sonner",
@@ -132,7 +259,17 @@
       "url": "https://github.com/emilkowalski/sonner",
       "stage": "build",
       "trigger": "轻提示",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "dnd-kit",
@@ -141,7 +278,17 @@
       "url": "https://github.com/clauderic/dnd-kit",
       "stage": "build",
       "trigger": "React拖拽排序",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "recharts",
@@ -150,7 +297,17 @@
       "url": "https://github.com/recharts/recharts",
       "stage": "build",
       "trigger": "React数据图表",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "storybook",
@@ -159,7 +316,17 @@
       "url": "https://github.com/storybookjs/storybook",
       "stage": "verify",
       "trigger": "大型组件系统预览",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项需求时调用",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     },
     {
       "id": "playwright",
@@ -168,7 +335,18 @@
       "url": "https://github.com/microsoft/playwright",
       "stage": "verify",
       "trigger": "浏览器验收与交互测试",
-      "auto_execute": false
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "对应通用设计阶段的优先候选；并非实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      },
+      "capability": "browser-verification"
     },
     {
       "id": "canvas-design",
@@ -180,7 +358,18 @@
       "stage": "plan",
       "trigger": "平面设计、原创视觉作品",
       "auto_execute": false,
-      "source": "recent-design"
+      "source": "recent-design",
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "对应通用设计阶段的优先候选；并非实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "capability": "graphic-design"
     },
     {
       "id": "frontend-design",
@@ -192,7 +381,19 @@
       "stage": "plan",
       "trigger": "差异化前端视觉",
       "auto_execute": false,
-      "source": "recent-design"
+      "source": "recent-design",
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "对应通用设计阶段的优先候选；并非实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "exclusive_group": "primary-visual-planning",
+      "capability": "creative-web"
     }
   ],
   "recent_design": {
@@ -209,7 +410,18 @@
         "trigger": "平面设计、原创视觉作品",
         "path": "skills/canvas-design",
         "path_status": "known_convention_not_runtime_tested",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "S",
+          "status": "provisional",
+          "reason": "对应通用设计阶段的优先候选；并非实测结论",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        },
+        "capability": "graphic-design"
       },
       {
         "id": "quieter",
@@ -219,7 +431,19 @@
         "trigger": "降低视觉噪声",
         "alias_of": "impeccable",
         "path_status": "use_existing_entry_verify_command",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "同源专项命令，按具体问题调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown",
+          "shared_evaluation_with": "impeccable"
+        },
+        "capability": "visual-review"
       },
       {
         "id": "distill",
@@ -229,7 +453,19 @@
         "trigger": "精简信息与布局",
         "alias_of": "impeccable",
         "path_status": "use_existing_entry_verify_command",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "同源专项命令，按具体问题调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown",
+          "shared_evaluation_with": "impeccable"
+        },
+        "capability": "visual-review"
       },
       {
         "id": "critique",
@@ -239,7 +475,19 @@
         "trigger": "审美评审",
         "alias_of": "impeccable",
         "path_status": "use_existing_entry_verify_command",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "同源专项命令，按具体问题调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown",
+          "shared_evaluation_with": "impeccable"
+        },
+        "capability": "visual-review"
       },
       {
         "id": "polish",
@@ -249,7 +497,19 @@
         "trigger": "交付前精修",
         "alias_of": "impeccable",
         "path_status": "use_existing_entry_verify_command",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "同源专项命令，按具体问题调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown",
+          "shared_evaluation_with": "impeccable"
+        },
+        "capability": "visual-review"
       },
       {
         "id": "web-design-guidelines",
@@ -258,7 +518,18 @@
         "stage": "verify",
         "trigger": "界面规范与无障碍",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "S",
+          "status": "provisional",
+          "reason": "对应通用设计阶段的优先候选；并非实测结论",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        },
+        "capability": "accessibility-review"
       },
       {
         "id": "prototype",
@@ -267,7 +538,17 @@
         "stage": "prototype",
         "trigger": "探索多种界面原型",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "ui-skills",
@@ -276,7 +557,17 @@
         "stage": "build",
         "trigger": "按需检索界面工程技能",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "B",
+          "status": "provisional",
+          "reason": "扩展或目录型资源，先验证适用性",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "emil-design-eng",
@@ -286,7 +577,20 @@
         "trigger": "界面细节与动效",
         "alias_of": "emil",
         "path_status": "use_existing_entry_verify_command",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "同源专项命令，按具体问题调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown",
+          "shared_evaluation_with": "emil"
+        },
+        "exclusive_group": "motion-guidance",
+        "capability": "motion-design"
       },
       {
         "id": "make-interfaces-feel-better",
@@ -295,7 +599,17 @@
         "stage": "review",
         "trigger": "界面细节与操作体验",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "userinterface-wiki",
@@ -304,7 +618,17 @@
         "stage": "review",
         "trigger": "界面检查规则",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "oklch-skill",
@@ -313,7 +637,17 @@
         "stage": "plan",
         "trigger": "感知均匀的色彩体系",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "extract-design-system",
@@ -322,7 +656,17 @@
         "stage": "research",
         "trigger": "提取公开网页的设计变量",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "grill-me",
@@ -331,7 +675,17 @@
         "stage": "research",
         "trigger": "复杂设计需求与决策审查",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "frontend-design",
@@ -341,7 +695,19 @@
         "trigger": "差异化前端视觉",
         "path": "skills/frontend-design",
         "path_status": "known_convention_not_runtime_tested",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "S",
+          "status": "provisional",
+          "reason": "对应通用设计阶段的优先候选；并非实测结论",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        },
+        "exclusive_group": "primary-visual-planning",
+        "capability": "creative-web"
       },
       {
         "id": "shadcn-skill",
@@ -350,7 +716,17 @@
         "stage": "build",
         "trigger": "shadcn组件使用与调试",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "agent-browser",
@@ -359,7 +735,18 @@
         "stage": "verify",
         "trigger": "浏览器自动化",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        },
+        "capability": "browser-verification"
       },
       {
         "id": "typescript-advanced-types",
@@ -368,7 +755,17 @@
         "stage": "build",
         "trigger": "复杂TypeScript类型",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "tailwind-design-system",
@@ -377,7 +774,17 @@
         "stage": "build",
         "trigger": "Tailwind设计系统",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "vercel-react-best-practices",
@@ -386,7 +793,17 @@
         "stage": "build",
         "trigger": "React与Next性能",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "vercel-react-native-skills",
@@ -395,7 +812,17 @@
         "stage": "build",
         "trigger": "React Native与Expo",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "vercel-composition-patterns",
@@ -404,7 +831,17 @@
         "stage": "build",
         "trigger": "React组件组合",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "apple-design",
@@ -413,7 +850,18 @@
         "stage": "motion",
         "trigger": "苹果式流畅交互",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        },
+        "exclusive_group": "motion-guidance"
       },
       {
         "id": "animation-vocabulary",
@@ -422,7 +870,17 @@
         "stage": "motion",
         "trigger": "动效术语与表达",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       },
       {
         "id": "review-animations",
@@ -431,8 +889,39 @@
         "stage": "review",
         "trigger": "动效代码审查",
         "path_status": "resolve_upstream_before_download",
-        "auto_execute": false
+        "auto_execute": false,
+        "rating": {
+          "tier": "A",
+          "status": "provisional",
+          "reason": "明确专项需求时调用",
+          "quality_score": null,
+          "evidence_level": "E0",
+          "verified_runs": 0,
+          "verification": "not_tested",
+          "cost_band": "unknown"
+        }
       }
     ]
+  },
+  "rating_policy": {
+    "version": "1.0",
+    "file": "RATING.md",
+    "tier_semantics": "Provisional routing priority, not measured quality",
+    "weights": {
+      "visual_quality": 35,
+      "task_fit": 20,
+      "usability_accessibility": 15,
+      "reliability": 15,
+      "cost_efficiency": 15
+    },
+    "selection_order": [
+      "task_match",
+      "compatibility_and_safety",
+      "evidence_and_reliability",
+      "tier",
+      "cache_and_cost"
+    ],
+    "unknown_score": null,
+    "default_max_primary_skills": 1
   }
 }
