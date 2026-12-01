@@ -254,6 +254,15 @@
       "url": "https://github.com/anthropics/skills",
       "entry": "skills/theme-factory/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "animation-mentor-principles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "先解决剪影、表演目标、重量和关键姿势，次要运动支持主动作；夸张服从画风。",
+      "url": "https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/"
     }
   ]
 }
