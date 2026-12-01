@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-02",
+  "scope": "source-level text research; not installation or visual testing",
+  "resources": {
+    "ui-ux-pro-max": {
+      "file": "research/resources/design-skills.md",
+      "heading": "ui-ux-pro-max",
+      "evidence": "官方仓库",
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "taste": {
+      "file": "research/resources/design-skills.md",
+      "heading": "taste",
+      "evidence": "官方仓库",
+      "source": "https://github.com/Leonxlnx/taste-skill"
+    },
+    "impeccable": {
+      "file": "research/resources/design-skills.md",
+      "heading": "impeccable",
+      "evidence": "官方仓库命令说明",
+      "source": "https://github.com/pbakaus/impeccable"
+    },
+    "emil": {
+      "file": "research/resources/design-skills.md",
+      "heading": "emil",
+      "evidence": "官方仓库目录",
+      "source": "https://github.com/emilkowalski/skills"
+    },
+    "canvas-design": {
+      "file": "research/resources/design-skills.md",
+      "heading": "canvas-design",
+      "evidence": "具体 SKILL 文本",
+      "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md"
+    },
+    "frontend-design": {
+      "file": "research/resources/design-skills.md",
+      "heading": "frontend-design",
+      "evidence": "具体 SKILL 文本",
+      "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md"
+    },
+    "quieter": {
+      "file": "research/resources/design-skills.md",
+      "heading": "quieter",
+      "evidence": "官方命令说明",
+      "source": "https://github.com/pbakaus/impeccable"
+    },
+    "distill": {
+      "file": "research/resources/design-skills.md",
+      "heading": "distill",
+      "evidence": "官方命令说明",
+      "source": "https://github.com/pbakaus/impeccable"
+    },
+    "critique": {
+      "file": "research/resources/design-skills.md",
+      "heading": "critique",
+      "evidence": "官方命令说明",
+      "source": "https://github.com/pbakaus/impeccable"
+    },
+    "polish": {
+      "file": "research/resources/design-skills.md",
+      "heading": "polish",
+      "evidence": "官方命令说明",
+      "source": "https://github.com/pbakaus/impeccable"
+    },
+    "web-design-guidelines": {
+      "file": "research/resources/design-skills.md",
+      "heading": "web-design-guidelines",
+      "evidence": "官方技能集合及精选目录",
+      "source": "https://github.com/vercel-labs/agent-skills"
+    },
+    "prototype": {
+      "file": "research/resources/design-skills.md",
+      "heading": "prototype",
+      "evidence": "官方仓库目录",
+      "source": "https://github.com/emilkowalski/skills"
+    },
+    "ui-skills": {
+      "file": "research/resources/design-skills.md",
+      "heading": "ui-skills",
+      "evidence": "官方仓库",
+      "source": "https://github.com/ibelick/ui-skills"
+    },
+    "emil-design-eng": {
+      "file": "research/resources/design-skills.md",
+      "heading": "emil-design-eng",
+      "evidence": "同源仓库+精选目录",
+      "source": "https://github.com/emilkowalski/skills"
+    },
+    "make-interfaces-feel-better": {
+      "file": "research/resources/design-skills.md",
+      "heading": "make-interfaces-feel-better",
+      "evidence": "官方仓库",
+      "source": "https://github.com/jakubkrehel/make-interfaces-feel-better"
+    },
+    "userinterface-wiki": {
+      "file": "research/resources/design-skills.md",
+      "heading": "userinterface-wiki",
+      "evidence": "官方仓库",
+      "source": "https://github.com/raphaelsalaja/userinterface-wiki"
+    },
+    "oklch-skill": {
+      "file": "research/resources/design-skills.md",
+      "heading": "oklch-skill",
+      "evidence": "官方仓库",
+      "source": "https://github.com/jakubkrehel/oklch-skill"
+    },
+    "extract-design-system": {
+      "file": "research/resources/design-skills.md",
+      "heading": "extract-design-system",
+      "evidence": "官方仓库",
+      "source": "https://github.com/arvindrk/extract-design-system"
+    },
+    "grill-me": {
+      "file": "research/resources/design-skills.md",
+      "heading": "grill-me",
+      "evidence": "官方仓库命令说明",
+      "source": "https://github.com/mattpocock/skills"
+    },
+    "shadcn-skill": {
+      "file": "research/resources/design-skills.md",
+      "heading": "shadcn-skill",
+      "evidence": "官方具体技能文档",
+      "source": "https://ui.shadcn.com/docs/skills"
+    },
+    "typescript-advanced-types": {
+      "file": "research/resources/design-skills.md",
+      "heading": "typescript-advanced-types",
+      "evidence": "上游仓库级/子项未核",
+      "source": "https://github.com/wshobson/agents"
+    },
+    "tailwind-design-system": {
+      "file": "research/resources/design-skills.md",
+      "heading": "tailwind-design-system",
+      "evidence": "上游仓库级/子项未核",
+      "source": "https://github.com/wshobson/agents"
+    },
+    "vercel-react-best-practices": {
+      "file": "research/resources/design-skills.md",
+      "heading": "vercel-react-best-practices",
+      "evidence": "官方技能集合",
+      "source": "https://github.com/vercel-labs/agent-skills"
+    },
+    "vercel-react-native-skills": {
+      "file": "research/resources/design-skills.md",
+      "heading": "vercel-react-native-skills",
+      "evidence": "官方集合现行名称",
+      "source": "https://github.com/vercel-labs/agent-skills"
+    },
+    "vercel-composition-patterns": {
+      "file": "research/resources/design-skills.md",
+      "heading": "vercel-composition-patterns",
+      "evidence": "上游仓库级/子项未核",
+      "source": "https://github.com/vercel-labs/agent-skills"
+    },
+    "apple-design": {
+      "file": "research/resources/design-skills.md",
+      "heading": "apple-design",
+      "evidence": "官方仓库目录",
+      "source": "https://github.com/emilkowalski/skills"
+    },
+    "animation-vocabulary": {
+      "file": "research/resources/design-skills.md",
+      "heading": "animation-vocabulary",
+      "evidence": "官方仓库目录",
+      "source": "https://github.com/emilkowalski/skills"
+    },
+    "review-animations": {
+      "file": "research/resources/design-skills.md",
+      "heading": "review-animations",
+      "evidence": "上游仓库+精选目录",
+      "source": "https://github.com/emilkowalski/skills"
+    },
+    "penpot": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "penpot",
+      "evidence": "官方仓库",
+      "source": "https://github.com/penpot/penpot"
+    },
+    "shadcn": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "shadcn",
+      "evidence": "官方文档",
+      "source": "https://ui.shadcn.com/docs"
+    },
+    "tailwind": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "tailwind",
+      "evidence": "官方文档",
+      "source": "https://tailwindcss.com/docs"
+    },
+    "radix": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "radix",
+      "evidence": "官方文档",
+      "source": "https://www.radix-ui.com/primitives/docs/overview/introduction"
+    },
+    "lucide": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "lucide",
+      "evidence": "官方文档",
+      "source": "https://lucide.dev/guide/"
+    },
+    "floating-ui": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "floating-ui",
+      "evidence": "官方文档",
+      "source": "https://floating-ui.com/docs/getting-started"
+    },
+    "sonner": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "sonner",
+      "evidence": "官方文档",
+      "source": "https://sonner.emilkowal.ski/"
+    },
+    "dnd-kit": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "dnd-kit",
+      "evidence": "官方文档",
+      "source": "https://dndkit.com/"
+    },
+    "recharts": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "recharts",
+      "evidence": "官方文档",
+      "source": "https://recharts.github.io/"
+    },
+    "storybook": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "storybook",
+      "evidence": "官方文档",
+      "source": "https://storybook.js.org/docs"
+    },
+    "playwright": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "playwright",
+      "evidence": "官方文档",
+      "source": "https://playwright.dev/docs/intro"
+    },
+    "agent-browser": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "agent-browser",
+      "evidence": "官方仓库",
+      "source": "https://github.com/vercel-labs/agent-browser"
+    },
+    "retouche": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "retouche",
+      "evidence": "间接来源/官方无法访问",
+      "source": "https://creatorstoolbox.com/products/retouche"
+    },
+    "affect-ui": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "affect-ui",
+      "evidence": "官方首页",
+      "source": "https://www.affectui.com/"
+    },
+    "21st-dev": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "21st-dev",
+      "evidence": "官方首页",
+      "source": "https://21st.dev/"
+    },
+    "aceternity-ui": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "aceternity-ui",
+      "evidence": "官方首页",
+      "source": "https://ui.aceternity.com/"
+    },
+    "magic-ui": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "magic-ui",
+      "evidence": "官方首页",
+      "source": "https://magicui.design/"
+    },
+    "react-bits": {
+      "file": "research/resources/frontend-tools.md",
+      "heading": "react-bits",
+      "evidence": "官方首页",
+      "source": "https://reactbits.dev/"
+    },
+    "recent-design": {
+      "file": "research/resources/references.md",
+      "heading": "recent-design",
+      "evidence": "官方首页及技能目录",
+      "source": "https://recent.design/"
+    },
+    "refero-styles": {
+      "file": "research/resources/references.md",
+      "heading": "refero-styles",
+      "evidence": "官方首页",
+      "source": "https://styles.refero.design/"
+    },
+    "curated-design": {
+      "file": "research/resources/references.md",
+      "heading": "curated-design",
+      "evidence": "官方首页",
+      "source": "https://curated.design/"
+    },
+    "component-gallery": {
+      "file": "research/resources/references.md",
+      "heading": "component-gallery",
+      "evidence": "官方首页",
+      "source": "https://component.gallery/"
+    },
+    "cta-gallery": {
+      "file": "research/resources/references.md",
+      "heading": "cta-gallery",
+      "evidence": "官方首页",
+      "source": "https://www.cta.gallery/"
+    },
+    "footer-design": {
+      "file": "research/resources/references.md",
+      "heading": "footer-design",
+      "evidence": "官方首页",
+      "source": "https://www.footer.design/"
+    },
+    "motionsites": {
+      "file": "research/resources/references.md",
+      "heading": "motionsites",
+      "evidence": "官方首页",
+      "source": "https://motionsites.ai/"
+    },
+    "motionsites-studio": {
+      "file": "research/resources/references.md",
+      "heading": "motionsites-studio",
+      "evidence": "官方首页",
+      "source": "https://studio.motionsites.ai/"
+    },
+    "scrolltide": {
+      "file": "research/resources/references.md",
+      "heading": "scrolltide",
+      "evidence": "官方首页",
+      "source": "https://www.scrolltide.co/"
+    },
+    "horizonx": {
+      "file": "research/resources/references.md",
+      "heading": "horizonx",
+      "evidence": "官方首页",
+      "source": "https://horizonx.so/"
+    },
+    "60fps-design": {
+      "file": "research/resources/references.md",
+      "heading": "60fps-design",
+      "evidence": "官方首页",
+      "source": "https://60fps.design/"
+    },
+    "codrops": {
+      "file": "research/resources/references.md",
+      "heading": "codrops",
+      "evidence": "官方检索摘要/正文受限",
+      "source": "https://tympanus.net/codrops/category/tutorials/"
+    },
+    "animations-dev": {
+      "file": "research/resources/references.md",
+      "heading": "animations-dev",
+      "evidence": "官方首页",
+      "source": "https://animations.dev/"
+    },
+    "motion": {
+      "file": "research/resources/motion-media.md",
+      "heading": "motion",
+      "evidence": "官方文档",
+      "source": "https://motion.dev/docs/react"
+    },
+    "transitions-dev": {
+      "file": "research/resources/motion-media.md",
+      "heading": "transitions-dev",
+      "evidence": "官方仓库",
+      "source": "https://github.com/Jakubantalik/transitions.dev"
+    },
+    "scrolltide-ai-studio": {
+      "file": "research/resources/motion-media.md",
+      "heading": "scrolltide-ai-studio",
+      "evidence": "官方仓库",
+      "source": "https://github.com/scrolltide/ai-studio-skill"
+    },
+    "animejs-easing-editor": {
+      "file": "research/resources/motion-media.md",
+      "heading": "animejs-easing-editor",
+      "evidence": "官方编辑器文本",
+      "source": "https://animejs.com/easing-editor/"
+    },
+    "cubic-bezier": {
+      "file": "research/resources/motion-media.md",
+      "heading": "cubic-bezier",
+      "evidence": "官方编辑器文本",
+      "source": "https://cubic-bezier.com/"
+    },
+    "dithercn": {
+      "file": "research/resources/motion-media.md",
+      "heading": "dithercn",
+      "evidence": "具体 SKILL 文本",
+      "source": "https://dithercn.dev/.well-known/agent-skills/dithercn/SKILL.md"
+    },
+    "scroll-shaders": {
+      "file": "research/resources/motion-media.md",
+      "heading": "scroll-shaders",
+      "evidence": "官方首页",
+      "source": "https://scrollshaders.com/"
+    },
+    "openmotion": {
+      "file": "research/resources/motion-media.md",
+      "heading": "openmotion",
+      "evidence": "官方仓库",
+      "source": "https://github.com/nexu-io/openmotion"
+    },
+    "video-shotcraft": {
+      "file": "research/resources/motion-media.md",
+      "heading": "video-shotcraft",
+      "evidence": "官方仓库",
+      "source": "https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    "iart-motion-skills": {
+      "file": "research/resources/motion-media.md",
+      "heading": "iart-motion-skills",
+      "evidence": "官方仓库",
+      "source": "https://github.com/iart-ai/motion-skills"
+    },
+    "bang-motion": {
+      "file": "research/resources/motion-media.md",
+      "heading": "bang-motion",
+      "evidence": "官方仓库",
+      "source": "https://github.com/bangtutorial/bang-motion"
+    },
+    "brag": {
+      "file": "research/resources/motion-media.md",
+      "heading": "brag",
+      "evidence": "官方仓库",
+      "source": "https://github.com/latent-spaces/brag"
+    },
+    "manimgx": {
+      "file": "research/resources/motion-media.md",
+      "heading": "manimgx",
+      "evidence": "官方仓库",
+      "source": "https://github.com/academa-labs/manimgx"
+    },
+    "effectcraft": {
+      "file": "research/resources/motion-media.md",
+      "heading": "effectcraft",
+      "evidence": "官方仓库",
+      "source": "https://github.com/storytold/effectcraft"
+    },
+    "hyperframes": {
+      "file": "research/resources/motion-media.md",
+      "heading": "hyperframes",
+      "evidence": "官方仓库",
+      "source": "https://github.com/heygen-com/hyperframes"
+    },
+    "raea": {
+      "file": "research/resources/motion-media.md",
+      "heading": "raea",
+      "evidence": "官方仓库",
+      "source": "https://github.com/shinyobjectz/raea"
+    },
+    "gemini-demolab": {
+      "file": "research/resources/motion-media.md",
+      "heading": "gemini-demolab",
+      "evidence": "官方仓库",
+      "source": "https://github.com/google-gemini/demolab"
+    },
+    "gemini-skills": {
+      "file": "research/resources/motion-media.md",
+      "heading": "gemini-skills",
+      "evidence": "官方仓库",
+      "source": "https://github.com/google-gemini/gemini-skills"
+    },
+    "gemini-api-cli": {
+      "file": "research/resources/motion-media.md",
+      "heading": "gemini-api-cli",
+      "evidence": "官方仓库",
+      "source": "https://github.com/google-gemini/gemini-api-cli"
+    },
+    "tone-js": {
+      "file": "research/resources/motion-media.md",
+      "heading": "tone-js",
+      "evidence": "官方首页",
+      "source": "https://tonejs.github.io/"
+    },
+    "img2threejs": {
+      "file": "research/resources/spatial.md",
+      "heading": "img2threejs",
+      "evidence": "官方仓库",
+      "source": "https://github.com/img2threejs/img2threejs"
+    },
+    "blender-mcp": {
+      "file": "research/resources/spatial.md",
+      "heading": "blender-mcp",
+      "evidence": "官方仓库",
+      "source": "https://github.com/ahujasid/mcp-for-blender"
+    },
+    "blender-skills": {
+      "file": "research/resources/spatial.md",
+      "heading": "blender-skills",
+      "evidence": "官方仓库",
+      "source": "https://github.com/EL4CTEO/blender-skills"
+    },
+    "anatomy": {
+      "file": "research/resources/spatial.md",
+      "heading": "anatomy",
+      "evidence": "官方仓库",
+      "source": "https://github.com/wheresryan22/anatomy"
+    },
+    "spline": {
+      "file": "research/resources/spatial.md",
+      "heading": "spline",
+      "evidence": "官方首页",
+      "source": "https://spline.design/"
+    },
+    "drei": {
+      "file": "research/resources/spatial.md",
+      "heading": "drei",
+      "evidence": "官方替代仓库",
+      "source": "https://github.com/pmndrs/drei"
+    },
+    "fontshare": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "fontshare",
+      "evidence": "官方检索摘要/首页仅 JS",
+      "source": "https://www.fontshare.com/about"
+    },
+    "fonts-in-use": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "fonts-in-use",
+      "evidence": "官方首页",
+      "source": "https://fontsinuse.com/"
+    },
+    "behance-editorial": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "behance-editorial",
+      "evidence": "官方检索摘要/正文受限",
+      "source": "https://www.behance.net/galleries/graphic-design/editorial"
+    },
+    "the-brand-identity": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "the-brand-identity",
+      "evidence": "官方首页",
+      "source": "https://the-brandidentity.com/"
+    },
+    "bpo": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "bpo",
+      "evidence": "官方分类页",
+      "source": "https://bpando.org/design-reviews-editorial-design/"
+    },
+    "design-reviewed": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "design-reviewed",
+      "evidence": "官方首页",
+      "source": "https://designreviewed.com/"
+    },
+    "the-grid-system": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "the-grid-system",
+      "evidence": "官方档案页",
+      "source": "https://www.thegridsystem.org/archive/"
+    },
+    "its-nice-that": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "its-nice-that",
+      "evidence": "官方首页",
+      "source": "https://www.itsnicethat.com/"
+    },
+    "pentagram-publications": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "pentagram-publications",
+      "evidence": "官方分类页",
+      "source": "https://www.pentagram.com/publications"
+    },
+    "typst": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "typst",
+      "evidence": "官方文档",
+      "source": "https://typst.app/docs/"
+    },
+    "pagedjs": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "pagedjs",
+      "evidence": "官方首页",
+      "source": "https://pagedjs.org/"
+    },
+    "weasyprint": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "weasyprint",
+      "evidence": "官方文档",
+      "source": "https://doc.courtbouillon.org/weasyprint/stable/"
+    },
+    "reportlab": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "reportlab",
+      "evidence": "官方文档",
+      "source": "https://docs.reportlab.com/"
+    },
+    "react-pdf-renderer": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "react-pdf-renderer",
+      "evidence": "官方首页",
+      "source": "https://react-pdf.org/"
+    },
+    "noto-cjk": {
+      "file": "research/resources/editorial-tools.md",
+      "heading": "noto-cjk",
+      "evidence": "官方仓库",
+      "source": "https://github.com/notofonts/noto-cjk"
+    }
+  }
+}
