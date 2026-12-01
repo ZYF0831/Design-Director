@@ -156,6 +156,35 @@
       "stage": "research",
       "use": "创意平面、插画、书籍、出版物及视觉叙事",
       "url": "https://www.itsnicethat.com/"
+    },
+    {
+      "id": "podo-design-agent-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "将其分类目录当候选发现层，用本库调度规则筛选，不递归调用另一套总控。",
+      "url": "https://github.com/podo/design-agent-skills"
+    },
+    {
+      "id": "owl-inclusive-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "在任务涉及复杂信息、错误反馈、辅助设置时选择具体主题；以真实用户任务和平台测试检验。",
+      "url": "https://github.com/Owl-Listener/inclusive-design-skills"
+    },
+    {
+      "id": "theme-factory",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "在需要多个同系列交付物时，先统一色彩、字体和视觉语言，再应用于具体媒介。",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/theme-factory/SKILL.md",
+      "ref": "main"
     }
   ]
 }
