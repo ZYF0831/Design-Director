@@ -732,98 +732,482 @@
     "gamedev-agent-skills": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-agent-skills",
-      "evidence": "官方 README、目录及路由入口",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+      "evidence": "固定提交的 README、router、版本、兼容和作者评测源码级摘要；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/README.md"
     },
     "gamedev-create-game-assets": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-create-game-assets",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/create-game-assets/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/create-game-assets/SKILL.md"
     },
     "gamedev-platformer": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-platformer",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/genres/platformer/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/platformer/SKILL.md"
     },
     "gamedev-unity-animation": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-unity-animation",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-animation/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-animation/SKILL.md"
     },
     "gamedev-level-design": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-level-design",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/level-design/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/level-design/SKILL.md"
     },
     "gamedev-shader-programming": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-shader-programming",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/shader-programming/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/shader-programming/SKILL.md"
     },
     "gamedev-game-feel": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-game-feel",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-feel/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/game-feel/SKILL.md"
     },
     "gamedev-camera-systems": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-camera-systems",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/camera-systems/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/camera-systems/SKILL.md"
     },
     "gamedev-audio-design": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-audio-design",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/audio-design/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/audio-design/SKILL.md"
     },
     "gamedev-unity-physics": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-unity-physics",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-physics/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-physics/SKILL.md"
     },
     "gamedev-game-ui-ux": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-game-ui-ux",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-ui-ux/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/game-ui-ux/SKILL.md"
     },
     "gamedev-game-docs": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-game-docs",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/workflows/game-docs/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/workflows/game-docs/SKILL.md"
     },
     "gamedev-puzzle": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-puzzle",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/genres/puzzle/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/puzzle/SKILL.md"
     },
     "gamedev-save-systems": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-save-systems",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/save-systems/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/save-systems/SKILL.md"
     },
     "gamedev-performance-optimization": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-performance-optimization",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/performance-optimization/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/performance-optimization/SKILL.md"
     },
     "gamedev-unity-build-pipeline": {
       "file": "research/resources/gamedev-agent-skills.md",
       "heading": "gamedev-unity-build-pipeline",
-      "evidence": "官方目录条目；未独立实测",
-      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-build-pipeline/SKILL.md"
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-build-pipeline/SKILL.md"
+    },
+    "gamedev-godot-gdscript": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-gdscript",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-gdscript/SKILL.md"
+    },
+    "gamedev-godot-nodes-scenes": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-nodes-scenes",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-nodes-scenes/SKILL.md"
+    },
+    "gamedev-godot-signals-groups": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-signals-groups",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-signals-groups/SKILL.md"
+    },
+    "gamedev-godot-2d-movement": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-2d-movement",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-2d-movement/SKILL.md"
+    },
+    "gamedev-godot-tilemap": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-tilemap",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-tilemap/SKILL.md"
+    },
+    "gamedev-godot-physics": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-physics",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-physics/SKILL.md"
+    },
+    "gamedev-godot-ui-control": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-ui-control",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-ui-control/SKILL.md"
+    },
+    "gamedev-godot-animation": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-animation",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-animation/SKILL.md"
+    },
+    "gamedev-godot-shaders": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-shaders",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-shaders/SKILL.md"
+    },
+    "gamedev-godot-3d-essentials": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-3d-essentials",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-3d-essentials/SKILL.md"
+    },
+    "gamedev-godot-resources": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-resources",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-resources/SKILL.md"
+    },
+    "gamedev-godot-audio": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-audio",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-audio/SKILL.md"
+    },
+    "gamedev-godot-multiplayer": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-multiplayer",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-multiplayer/SKILL.md"
+    },
+    "gamedev-godot-export": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-export",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-export/SKILL.md"
+    },
+    "gamedev-godot-csharp": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-csharp",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-csharp/SKILL.md"
+    },
+    "gamedev-godot-gdscript-headless-testing": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-godot-gdscript-headless-testing",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/godot/godot-gdscript-headless-testing/SKILL.md"
+    },
+    "gamedev-unity-csharp-scripting": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unity-csharp-scripting",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-csharp-scripting/SKILL.md"
+    },
+    "gamedev-unity-input-system": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unity-input-system",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-input-system/SKILL.md"
+    },
+    "gamedev-unity-scriptableobjects": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unity-scriptableobjects",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-scriptableobjects/SKILL.md"
+    },
+    "gamedev-unity-tilemap-2d": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unity-tilemap-2d",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-tilemap-2d/SKILL.md"
+    },
+    "gamedev-unity-navmesh": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unity-navmesh",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-navmesh/SKILL.md"
+    },
+    "gamedev-unity-build-size": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unity-build-size",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unity/unity-build-size/SKILL.md"
+    },
+    "gamedev-unreal-blueprints": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unreal-blueprints",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unreal/unreal-blueprints/SKILL.md"
+    },
+    "gamedev-unreal-cpp-gameplay": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unreal-cpp-gameplay",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unreal/unreal-cpp-gameplay/SKILL.md"
+    },
+    "gamedev-unreal-enhanced-input": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unreal-enhanced-input",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unreal/unreal-enhanced-input/SKILL.md"
+    },
+    "gamedev-unreal-behavior-trees": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unreal-behavior-trees",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unreal/unreal-behavior-trees/SKILL.md"
+    },
+    "gamedev-unreal-niagara": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unreal-niagara",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unreal/unreal-niagara/SKILL.md"
+    },
+    "gamedev-unreal-packaging": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-unreal-packaging",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/unreal/unreal-packaging/SKILL.md"
+    },
+    "gamedev-ebitengine-game": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-ebitengine-game",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/ebitengine/ebitengine-game/SKILL.md"
+    },
+    "gamedev-phaser-core": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-phaser-core",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/web-engines/phaser-core/SKILL.md"
+    },
+    "gamedev-phaser-arcade-physics": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-phaser-arcade-physics",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/web-engines/phaser-arcade-physics/SKILL.md"
+    },
+    "gamedev-pixijs-rendering": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-pixijs-rendering",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/web-engines/pixijs-rendering/SKILL.md"
+    },
+    "gamedev-threejs-scene-setup": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-threejs-scene-setup",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/web-engines/threejs-scene-setup/SKILL.md"
+    },
+    "gamedev-threejs-gltf-loading": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-threejs-gltf-loading",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/web-engines/threejs-gltf-loading/SKILL.md"
+    },
+    "gamedev-threejs-materials-lighting": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-threejs-materials-lighting",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/web-engines/threejs-materials-lighting/SKILL.md"
+    },
+    "gamedev-bevy-ecs": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-bevy-ecs",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/bevy-ecs/SKILL.md"
+    },
+    "gamedev-pygame-core": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-pygame-core",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/pygame-core/SKILL.md"
+    },
+    "gamedev-love2d-core": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-love2d-core",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/love2d-core/SKILL.md"
+    },
+    "gamedev-defold-core": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-defold-core",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/defold-core/SKILL.md"
+    },
+    "gamedev-roblox-luau": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-luau",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-luau/SKILL.md"
+    },
+    "gamedev-roblox-datastores": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-datastores",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-datastores/SKILL.md"
+    },
+    "gamedev-roblox-ui": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-ui",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-ui/SKILL.md"
+    },
+    "gamedev-roblox-networking": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-networking",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-networking/SKILL.md"
+    },
+    "gamedev-roblox-characters": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-characters",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-characters/SKILL.md"
+    },
+    "gamedev-roblox-physics": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-physics",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-physics/SKILL.md"
+    },
+    "gamedev-roblox-studio-workflow": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-studio-workflow",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-studio-workflow/SKILL.md"
+    },
+    "gamedev-roblox-simulator-economy": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roblox-simulator-economy",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/other-engines/roblox-simulator-economy/SKILL.md"
+    },
+    "gamedev-game-ai": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-game-ai",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/game-ai/SKILL.md"
+    },
+    "gamedev-ai-behavior-trees-utility-ai": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-ai-behavior-trees-utility-ai",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md"
+    },
+    "gamedev-procedural-gen": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-procedural-gen",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/procedural-gen/SKILL.md"
+    },
+    "gamedev-dialogue-systems": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-dialogue-systems",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/dialogue-systems/SKILL.md"
+    },
+    "gamedev-physics-tuning": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-physics-tuning",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/physics-tuning/SKILL.md"
+    },
+    "gamedev-input-systems": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-input-systems",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/disciplines/input-systems/SKILL.md"
+    },
+    "gamedev-roguelike": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-roguelike",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/roguelike/SKILL.md"
+    },
+    "gamedev-rpg": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-rpg",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/rpg/SKILL.md"
+    },
+    "gamedev-fps-shooter": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-fps-shooter",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/fps-shooter/SKILL.md"
+    },
+    "gamedev-tower-defense": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-tower-defense",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/tower-defense/SKILL.md"
+    },
+    "gamedev-card-game": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-card-game",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/card-game/SKILL.md"
+    },
+    "gamedev-visual-novel": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-visual-novel",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/visual-novel/SKILL.md"
+    },
+    "gamedev-survival-crafting": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-survival-crafting",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/genres/survival-crafting/SKILL.md"
+    },
+    "gamedev-game-jam": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-game-jam",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/workflows/game-jam/SKILL.md"
+    },
+    "gamedev-prototype-fast": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-prototype-fast",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/workflows/prototype-fast/SKILL.md"
+    },
+    "gamedev-steam-publish": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-steam-publish",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/workflows/steam-publish/SKILL.md"
+    },
+    "gamedev-itch-publish": {
+      "file": "research/resources/gamedev-agent-skills.md",
+      "heading": "gamedev-itch-publish",
+      "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
+      "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/workflows/itch-publish/SKILL.md"
     }
   }
 }
