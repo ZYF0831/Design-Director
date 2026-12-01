@@ -1208,6 +1208,114 @@
       "heading": "gamedev-itch-publish",
       "evidence": "固定提交 SKILL.md 全文获取，关键章节与故障/验收静态分析；未执行",
       "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/93d39af1870675611f2542b4aa417cd42b2314a0/skills/workflows/itch-publish/SKILL.md"
+    },
+    "podo-design-agent-skills": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "podo-design-agent-skills",
+      "evidence": "官方设计目录 SKILL 文本",
+      "source": "https://github.com/podo/design-agent-skills/blob/main/skills/design-catalogue/SKILL.md"
+    },
+    "gptnius-skills-library": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "gptnius-skills-library",
+      "evidence": "官方 README 正文",
+      "source": "https://github.com/gptnius/skills-library"
+    },
+    "owl-designer-skills": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "owl-designer-skills",
+      "evidence": "官方 INDEX 正文",
+      "source": "https://github.com/Owl-Listener/designer-skills/blob/main/INDEX.md"
+    },
+    "oh-my-design": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "oh-my-design",
+      "evidence": "官方 README 与 CLI 文档摘要",
+      "source": "https://github.com/kwakseongjae/oh-my-design"
+    },
+    "awesome-claude-design-skills": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "awesome-claude-design-skills",
+      "evidence": "官方 README 检索摘要",
+      "source": "https://github.com/zhuyansen/awesome-claude-design-skills"
+    },
+    "awesome-design-md": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "awesome-design-md",
+      "evidence": "官方 README 检索摘要",
+      "source": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    "official-design-md": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "official-design-md",
+      "evidence": "官方 README 检索摘要",
+      "source": "https://github.com/VoltAgent/official-design-md"
+    },
+    "skillrouter": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "skillrouter",
+      "evidence": "官方 README 检索摘要",
+      "source": "https://github.com/mhingston/skillrouter"
+    },
+    "mengto-skills": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "mengto-skills",
+      "evidence": "官方 README、游戏目录与截图索引摘要",
+      "source": "https://github.com/MengTo/Skills"
+    },
+    "owl-inclusive-design": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "owl-inclusive-design",
+      "evidence": "官方 README 摘要",
+      "source": "https://github.com/Owl-Listener/inclusive-design-skills"
+    },
+    "ko-design-md": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "ko-design-md",
+      "evidence": "官方 README 与 PRD 摘要",
+      "source": "https://github.com/CaesiumY/ko-design-md"
+    },
+    "ai-graphic-design": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "ai-graphic-design",
+      "evidence": "官方 README 摘要",
+      "source": "https://github.com/designrique/ai-graphic-design-skill"
+    },
+    "logo-designer": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "logo-designer",
+      "evidence": "具体 SKILL 页面摘要及 README",
+      "source": "https://github.com/neonwatty/logo-designer-skill/blob/main/skills/logo-designer/SKILL.md"
+    },
+    "lottiefiles-motion-design": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "lottiefiles-motion-design",
+      "evidence": "具体 SKILL 页面及 README 摘要",
+      "source": "https://github.com/LottieFiles/motion-design-skill/blob/main/skills/motion-design/SKILL.md"
+    },
+    "algorithmic-art": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "algorithmic-art",
+      "evidence": "具体 SKILL 文本检索摘要",
+      "source": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md"
+    },
+    "theme-factory": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "theme-factory",
+      "evidence": "具体 SKILL 页面及官方清单摘要",
+      "source": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md"
+    },
+    "anthropic-pptx": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "anthropic-pptx",
+      "evidence": "具体 SKILL 文本检索摘要",
+      "source": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md"
+    },
+    "slidev-skill": {
+      "file": "research/resources/peer-curation.md",
+      "heading": "slidev-skill",
+      "evidence": "具体 SKILL 页面检索摘要",
+      "source": "https://github.com/slidevjs/slidev/blob/main/skills/slidev/SKILL.md"
     }
   }
 }
