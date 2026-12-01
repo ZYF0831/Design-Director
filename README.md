@@ -1,2 +1,30 @@
-# Design-Director
-Universal AI Design Knowledge Base &amp; Skill Orchestrator
+# Design Director / 设计总控
+
+跨 Agent 的公开设计知识库与按需技能调度器。不是模型训练，不需要预装所有第三方技能。
+
+## 快速使用
+将下面这句话发给 Codex、Claude Code 或 Antigravity：
+
+> 从 https://github.com/ZYF0831/Design-Director 读取 SKILL.md、registry.json 和 preferences.md，按其中流程完成当前设计任务。只下载需要的技能；优先缓存，禁止自动运行第三方脚本。
+
+具备 Git 与终端的 Agent 也可以克隆仓库，然后按其宿主的 Skill 安装方式将此目录注册为 design-director。宿主的自动发现路径与版本可能不同。仅粘贴链接不等同于永久安装。
+
+```bash
+git clone https://github.com/ZYF0831/Design-Director.git
+cd Design-Director
+python scripts/fetch.py list
+python scripts/fetch.py get taste
+```
+
+Python 3.9+，仅标准库。按需下载指定 Skill 子目录至用户缓存；首次锁定上游提交，后续离线读取；显式 --refresh 才更新。公共 GitHub API 有频率限制，下载异常会报错。下载不执行、不注册第三方代码。外部路径或运行时依赖可能需要按需另行获取。
+
+## 扩展
+在 registry.json 的 resources 添加条目即可。Skill 填 id、type=skill、repository、path、ref、stage、trigger，库与工具仅作为索引。可将 ref 固定到经过审查的提交 SHA。新资源需确认许可证、来源与权限。所有第三方版权归其作者，本仓库仅保存索引与原创总控逻辑。
+
+## 文件
+- SKILL.md：总控流程
+- registry.json：17 个资源与 Recent.design
+- preferences.md：默认设计原则（待用户逐步修订）
+- scripts/fetch.py：按需缓存下载器
+
+初版 v0.1：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
