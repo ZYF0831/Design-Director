@@ -28,7 +28,7 @@ Python 3.9+，仅标准库。按需下载指定 Skill 子目录至用户缓存�
 - scripts/fetch.py：按需缓存下载器
 - RATING.md：评级、验证、评分与冲突去重规则
 
-v0.3：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
+v0.4：并非自动执行系统服务；由 Agent 根据总控指令主动调用。不同宿主的联网、终端和浏览器权限决定实际能力。
 
 ## Recent.design
 已收录网站精选的 25 项技能目录。canvas-design 与 frontend-design 加入下载器索引；其余未确认实际入口的项目需先核对上游结构，同源技能复用现有条目。目录已收录不代表每项都完成端到端下载验证。
@@ -44,3 +44,7 @@ v0.3：并非自动执行系统服务；由 Agent 根据总控指令主动调用
 打开本仓库 Settings → Pages，在 Build and deployment 中选择 Deploy from a branch，Branch 选择 main，目录选择 / (root)，保存。部署成功后，从 Pages 设置页提供的 Visit site 链接访问。预计地址：https://zyf0831.github.io/Design-Director/ （启用并部署成功后才可访问）。
 
 本地预览：在仓库根目录运行 python -m http.server 8000，然后打开 http://localhost:8000/ 。不要直接双击 HTML，因为浏览器可能禁止本地文件读取 JSON。
+
+
+## 视频、动效、3D、音频（v0.4）
+新增 19 个资源，Emil Skills 复用已有条目。支持视频分镜与制作、网页动效、Blender/Three.js、声音和渲染管线；仍按需加载。根目录技能先直接读取 entry_file，目录型技能先选具体子技能。第三方工具运行、API费用、许可证与兼容性尚需按任务核验。
