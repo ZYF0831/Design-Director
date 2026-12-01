@@ -54,7 +54,21 @@
         "gemini-skills",
         "scroll-shaders",
         "cta-gallery",
-        "footer-design"
+        "footer-design",
+        "podo-design-agent-skills",
+        "gptnius-skills-library",
+        "oh-my-design",
+        "awesome-claude-design-skills",
+        "awesome-design-md",
+        "official-design-md",
+        "skillrouter",
+        "mengto-skills",
+        "owl-inclusive-design",
+        "ko-design-md",
+        "lottiefiles-motion-design",
+        "algorithmic-art",
+        "theme-factory",
+        "slidev-skill"
       ]
     },
     {
@@ -120,7 +134,19 @@
         "vercel-composition-patterns",
         "typescript-advanced-types",
         "tailwind-design-system",
-        "cta-gallery"
+        "cta-gallery",
+        "podo-design-agent-skills",
+        "gptnius-skills-library",
+        "owl-designer-skills",
+        "oh-my-design",
+        "awesome-claude-design-skills",
+        "awesome-design-md",
+        "official-design-md",
+        "skillrouter",
+        "mengto-skills",
+        "owl-inclusive-design",
+        "ko-design-md",
+        "lottiefiles-motion-design"
       ]
     },
     {
@@ -153,7 +179,10 @@
         "behance-editorial",
         "bpo",
         "design-reviewed",
-        "its-nice-that"
+        "its-nice-that",
+        "podo-design-agent-skills",
+        "owl-inclusive-design",
+        "theme-factory"
       ]
     },
     {
@@ -178,7 +207,13 @@
         "the-brand-identity",
         "recent-design",
         "typst",
-        "weasyprint"
+        "weasyprint",
+        "podo-design-agent-skills",
+        "owl-designer-skills",
+        "owl-inclusive-design",
+        "theme-factory",
+        "anthropic-pptx",
+        "slidev-skill"
       ]
     },
     {
@@ -211,7 +246,17 @@
         "anatomy",
         "nomada-gris-art",
         "krita-animation",
-        "lospec"
+        "lospec",
+        "podo-design-agent-skills",
+        "gptnius-skills-library",
+        "owl-designer-skills",
+        "awesome-claude-design-skills",
+        "skillrouter",
+        "mengto-skills",
+        "ai-graphic-design",
+        "logo-designer",
+        "algorithmic-art",
+        "theme-factory"
       ]
     },
     {
@@ -239,7 +284,18 @@
         "noto-cjk",
         "oklch-skill",
         "the-grid-system",
-        "its-nice-that"
+        "its-nice-that",
+        "podo-design-agent-skills",
+        "gptnius-skills-library",
+        "owl-designer-skills",
+        "oh-my-design",
+        "awesome-claude-design-skills",
+        "awesome-design-md",
+        "official-design-md",
+        "ko-design-md",
+        "ai-graphic-design",
+        "logo-designer",
+        "theme-factory"
       ]
     },
     {
@@ -260,7 +316,11 @@
         "design-reviewed",
         "pentagram-publications",
         "retouche",
-        "canvas-design"
+        "canvas-design",
+        "owl-designer-skills",
+        "oh-my-design",
+        "awesome-design-md",
+        "ko-design-md"
       ]
     },
     {
@@ -306,7 +366,12 @@
         "scroll-shaders",
         "krita-animation",
         "aseprite-animation",
-        "spine-animation"
+        "spine-animation",
+        "gptnius-skills-library",
+        "owl-designer-skills",
+        "mengto-skills",
+        "lottiefiles-motion-design",
+        "algorithmic-art"
       ]
     },
     {
@@ -334,7 +399,9 @@
         "gemini-skills",
         "gemini-api-cli",
         "tone-js",
-        "blender-skills"
+        "blender-skills",
+        "gptnius-skills-library",
+        "mengto-skills"
       ]
     },
     {
@@ -365,7 +432,9 @@
         "scroll-shaders",
         "unity-official-skills",
         "modular-kit-design",
-        "unity-mcp-coplay"
+        "unity-mcp-coplay",
+        "gptnius-skills-library",
+        "mengto-skills"
       ]
     },
     {
@@ -428,7 +497,13 @@
         "gamedev-puzzle",
         "gamedev-save-systems",
         "gamedev-performance-optimization",
-        "gamedev-unity-build-pipeline"
+        "gamedev-unity-build-pipeline",
+        "gptnius-skills-library",
+        "skillrouter",
+        "mengto-skills",
+        "owl-inclusive-design",
+        "lottiefiles-motion-design",
+        "algorithmic-art"
       ]
     },
     {
@@ -445,7 +520,8 @@
       "resources": [
         "tone-js",
         "gemini-api-cli",
-        "unity-audio-mixer"
+        "unity-audio-mixer",
+        "gptnius-skills-library"
       ]
     },
     {
@@ -468,7 +544,9 @@
         "iart-motion-skills",
         "manimgx",
         "dithercn",
-        "web-design-guidelines"
+        "web-design-guidelines",
+        "podo-design-agent-skills",
+        "owl-designer-skills"
       ]
     }
   ]
