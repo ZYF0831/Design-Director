@@ -102,6 +102,66 @@
       "stage": "render",
       "use": "HTML/CSS 转多页 PDF，适合报告与版式设计",
       "url": "https://doc.courtbouillon.org/weasyprint/stable/"
+    },
+    {
+      "id": "podo-design-agent-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "将其分类目录当候选发现层，用本库调度规则筛选，不递归调用另一套总控。",
+      "url": "https://github.com/podo/design-agent-skills"
+    },
+    {
+      "id": "owl-designer-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
+      "url": "https://github.com/Owl-Listener/designer-skills"
+    },
+    {
+      "id": "owl-inclusive-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "在任务涉及复杂信息、错误反馈、辅助设置时选择具体主题；以真实用户任务和平台测试检验。",
+      "url": "https://github.com/Owl-Listener/inclusive-design-skills"
+    },
+    {
+      "id": "theme-factory",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "在需要多个同系列交付物时，先统一色彩、字体和视觉语言，再应用于具体媒介。",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/theme-factory/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "anthropic-pptx",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "宿主原生演示技能优先；其他 Agent 按需求查阅上游，检查模板、字体替换、可编辑图表及逐页渲染。",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/pptx/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "slidev-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "适用于技术分享、代码展示与交互演示；先确认输出 HTML/PDF 还是原生可编辑 PPTX。",
+      "url": "https://github.com/slidevjs/slidev",
+      "entry": "skills/slidev/SKILL.md",
+      "ref": "main"
     }
   ]
 }
