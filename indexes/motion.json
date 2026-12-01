@@ -351,6 +351,105 @@
       "url": "https://github.com/anthropics/skills",
       "entry": "skills/algorithmic-art/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "williams-survival-kit",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "动作先用极值姿态与节拍构建，再增加 breakdown；用逐帧位移与弧线控制重量。",
+      "url": "https://books.google.com/books/about/The_Animator_s_Survival_Kit.html?id=w1ADDQAAQBAJ"
+    },
+    {
+      "id": "animation-mentor-principles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "先解决剪影、表演目标、重量和关键姿势，次要运动支持主动作；夸张服从画风。",
+      "url": "https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/"
+    },
+    {
+      "id": "animation-mentor-spacing",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "先锁定动作时长及关键事件，再以不同位移分布表达加速、减速、停顿、撞击和回弹；不要把均匀插帧当自然。",
+      "url": "https://www.animationmentor.com/blog/Slow-in-and-slow-out-the-12-basic-principles-of-animation/"
+    },
+    {
+      "id": "animation-mentor-run",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "画两次对侧接触及中间压低、经过、蹬离、腾空；轻盈来自适当的步频、压力变化和相位差，而非锁死躯干。",
+      "url": "https://www.animationmentor.com/blog/animating-dynamic-run-cycles/"
+    },
+    {
+      "id": "animation-mentor-overlap",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "把发根、发梢、围巾根部、末端和披风的响应错开，按材质重量调整振幅、延迟与衰减；先主动作后附属物。",
+      "url": "https://www.animationmentor.com/blog/tutorial-animate-overlap-and-follow-through/"
+    },
+    {
+      "id": "uci-animation-principles",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "AI 生成前确定动作极值及路径；让关键动作有前因后果，避免机械直线及同相运动。",
+      "url": "https://ics.uci.edu/~fowlkes/class/ics162/exercises/animation_principles.html"
+    },
+    {
+      "id": "monmouth-walk-cycle",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "统一根点，左右脚交替；输出周期采用半开区间，避免重复首尾造成卡顿。",
+      "url": "https://animation.monmouth.edu/instruct/animation/walk-cycle/"
+    },
+    {
+      "id": "running-biomechanics",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "用支撑压缩与蹬离回弹的逻辑安排重心；以足部接触和质心趋势判断步态，风格化角色无需严格复制人体数值。",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14763141.2021.1873411"
+    },
+    {
+      "id": "prok-sprite-animation",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "只在需要动作模板或导出细节时读取；游戏输入及时响应，动画可随后完成，不用冗长预备阻断控制。",
+      "url": "https://github.com/ProkStudio/skills/blob/main/skills/game/2d/sprite-animation/SKILL.md"
+    },
+    {
+      "id": "google-flow-video",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "已有 Flow 时以固定角色参考和动作节拍生成短视频，镜头锁定，生成完整多周期供筛选；先低成本动作测试，成功后做最终分辨率。",
+      "url": "https://support.google.com/flow/answer/16353334?hl=en-0"
+    },
+    {
+      "id": "ffmpeg-animation-frames",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "先选完整动作周期再按设计节奏抽帧；需要时做透明背景和去溢色，对照原参考修正边缘。",
+      "url": "https://www.ffmpeg.org/ffmpeg-filters.html"
     }
   ]
 }
