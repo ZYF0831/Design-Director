@@ -816,6 +816,161 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "motionsites",
+      "name": "MotionSites",
+      "url": "https://motionsites.ai/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "动态网页、首屏、背景和提示词参考；按任务挑选案例",
+      "conditions": "部分资源收费；核验素材和模板许可；不绕过订阅。",
+      "source": "user-web-resources-2026-12-02",
+      "source_check": "official_landing_page_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "按当前工作流中的用途分配，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "60fps-design",
+      "name": "60fps",
+      "url": "https://60fps.design/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "真实移动应用的微交互、转场与动画参考；设计交互前按需浏览",
+      "conditions": "官方目录提供 MCP 入口；仅经授权连接，案例仅供分析。",
+      "source": "user-web-resources-2026-12-02",
+      "source_check": "official_landing_page_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "按当前工作流中的用途分配，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "motionsites-studio",
+      "name": "MotionSites Studio",
+      "url": "https://studio.motionsites.ai/",
+      "type": "web-tool",
+      "stage": "build",
+      "trigger": "浏览器内生成、改造和编辑动态网站；与 MotionSites 同属一个服务",
+      "conditions": "可能需要账号、付费和素材上传；先确认授权与费用。",
+      "source": "user-web-resources-2026-12-02",
+      "source_check": "official_landing_page_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "按当前工作流中的用途分配，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      },
+      "related_to": "motionsites"
+    },
+    {
+      "id": "retouche",
+      "name": "Retouche",
+      "url": "https://retouche.dev/",
+      "type": "web-tool",
+      "stage": "review",
+      "trigger": "React 排版覆盖、嵌套圆角和组件渲染的开发期检查",
+      "conditions": "npm 包 retouche-dev；官网注明 React 19 + Vite 或 Next.js 16 App Router + Turbopack；仅开发期，安装前核验兼容性。",
+      "source": "user-web-resources-2026-12-02",
+      "source_check": "official_landing_page_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "按当前工作流中的用途分配，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "curated-design",
+      "name": "Curated",
+      "url": "https://curated.design/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "真实网页与分区案例，按行业和视觉风格做调研",
+      "conditions": "高级筛选等功能可能收费；官方提供 MCP 入口，不自动配置。",
+      "source": "user-web-resources-2026-12-02",
+      "source_check": "official_landing_page_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "按当前工作流中的用途分配，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "fontshare",
+      "name": "Fontshare",
+      "url": "https://www.fontshare.com/",
+      "type": "asset",
+      "stage": "plan",
+      "trigger": "免费字体查找、字体搭配与排版；优先检查所需语言和字形覆盖",
+      "conditions": "逐款核查许可、网页嵌入及再分发条款；不要默认支持中文。",
+      "source": "user-web-resources-2026-12-02",
+      "source_check": "official_landing_page_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "按当前工作流中的用途分配，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "spline",
+      "name": "Spline",
+      "url": "https://spline.design/",
+      "type": "web-tool",
+      "stage": "3d",
+      "trigger": "浏览器交互式三维场景、网页三维视觉和动画",
+      "conditions": "支持 Agent MCP；账号、导出、商业使用及付费能力需确认。",
+      "source": "user-web-resources-2026-12-02",
+      "source_check": "official_landing_page_checked_2026-12-02",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "按当前工作流中的用途分配，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     }
   ],
   "recent_design": {
@@ -1372,6 +1527,18 @@
         "emil"
       ],
       "notes": "19 new resources; Emil reused. Repository sources located, no runtime or license audit; no star counts copied."
+    },
+    "web_design_resources_2026_12_02": {
+      "resource_ids": [
+        "motionsites",
+        "60fps-design",
+        "motionsites-studio",
+        "retouche",
+        "curated-design",
+        "fontshare",
+        "spline"
+      ],
+      "notes": "Official landing pages checked; no full license audit or runtime test. Website resources are not downloadable skills."
     }
   }
 }
