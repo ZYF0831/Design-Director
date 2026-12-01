@@ -129,6 +129,109 @@
       "stage": "research",
       "use": "创意平面、插画、书籍、出版物及视觉叙事",
       "url": "https://www.itsnicethat.com/"
+    },
+    {
+      "id": "podo-design-agent-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "将其分类目录当候选发现层，用本库调度规则筛选，不递归调用另一套总控。",
+      "url": "https://github.com/podo/design-agent-skills"
+    },
+    {
+      "id": "gptnius-skills-library",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
+      "url": "https://github.com/gptnius/skills-library"
+    },
+    {
+      "id": "owl-designer-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
+      "url": "https://github.com/Owl-Listener/designer-skills"
+    },
+    {
+      "id": "oh-my-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "需要东亚产品视觉参考时按品牌/媒介查一个 DESIGN.md；已有项目规范优先。",
+      "url": "https://github.com/kwakseongjae/oh-my-design"
+    },
+    {
+      "id": "awesome-claude-design-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按功能检索候选，查看原作者实现及评估方法，再做本库独立验证。",
+      "url": "https://github.com/zhuyansen/awesome-claude-design-skills"
+    },
+    {
+      "id": "awesome-design-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按品牌和用途取一个参考，提取颜色语义、字体、比例和组件规则，再写原创规范。",
+      "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "id": "official-design-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "需要有明确出处的原始规范时优先检查对应官方项目及版本，记录原始 URL。",
+      "url": "https://github.com/VoltAgent/official-design-md"
+    },
+    {
+      "id": "ko-design-md",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "面向东亚产品时对照文字密度、韩文排版和本地视觉表达；中文需重新测试字体与换行。",
+      "url": "https://github.com/CaesiumY/ko-design-md"
+    },
+    {
+      "id": "ai-graphic-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "将品牌简报转成工具和资产路径，明确需要矢量还是位图，保留可编辑源稿。",
+      "url": "https://github.com/designrique/ai-graphic-design-skill"
+    },
+    {
+      "id": "logo-designer",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "先定义品牌、用途及识别约束，比较少量有差异的形状/字标方案，再测试单色、小尺寸及导出。",
+      "url": "https://github.com/neonwatty/logo-designer-skill",
+      "entry": "skills/logo-designer/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "theme-factory",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "在需要多个同系列交付物时，先统一色彩、字体和视觉语言，再应用于具体媒介。",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/theme-factory/SKILL.md",
+      "ref": "main"
     }
   ]
 }
