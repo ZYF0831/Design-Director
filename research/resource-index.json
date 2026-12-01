@@ -1316,6 +1316,72 @@
       "heading": "slidev-skill",
       "evidence": "具体 SKILL 页面检索摘要",
       "source": "https://github.com/slidevjs/slidev/blob/main/skills/slidev/SKILL.md"
+    },
+    "williams-survival-kit": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "williams-survival-kit",
+      "evidence": "教材目录/馆藏目录；未读全书",
+      "source": "https://books.google.com/books/about/The_Animator_s_Survival_Kit.html?id=w1ADDQAAQBAJ"
+    },
+    "animation-mentor-principles": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "animation-mentor-principles",
+      "evidence": "专业动画教学文章正文；未看完整视频",
+      "source": "https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/"
+    },
+    "animation-mentor-spacing": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "animation-mentor-spacing",
+      "evidence": "专业动画教学文章正文",
+      "source": "https://www.animationmentor.com/blog/Slow-in-and-slow-out-the-12-basic-principles-of-animation/"
+    },
+    "animation-mentor-run": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "animation-mentor-run",
+      "evidence": "专业动画教学文章正文；未看完整视频",
+      "source": "https://www.animationmentor.com/blog/animating-dynamic-run-cycles/"
+    },
+    "animation-mentor-overlap": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "animation-mentor-overlap",
+      "evidence": "专业动画教学文章正文；未看完整视频",
+      "source": "https://www.animationmentor.com/blog/tutorial-animate-overlap-and-follow-through/"
+    },
+    "uci-animation-principles": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "uci-animation-principles",
+      "evidence": "大学公开课程正文",
+      "source": "https://ics.uci.edu/~fowlkes/class/ics162/exercises/animation_principles.html"
+    },
+    "monmouth-walk-cycle": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "monmouth-walk-cycle",
+      "evidence": "大学公开教学正文",
+      "source": "https://animation.monmouth.edu/instruct/animation/walk-cycle/"
+    },
+    "running-biomechanics": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "running-biomechanics",
+      "evidence": "研究综述检索摘要；未完整读正文",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/14763141.2021.1873411"
+    },
+    "prok-sprite-animation": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "prok-sprite-animation",
+      "evidence": "上游 SKILL.md 正文；附属文件未读",
+      "source": "https://github.com/ProkStudio/skills/blob/main/skills/game/2d/sprite-animation/SKILL.md"
+    },
+    "google-flow-video": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "google-flow-video",
+      "evidence": "Google 官方生成说明与模型功能正文",
+      "source": "https://support.google.com/flow/answer/16353334?hl=en-0"
+    },
+    "ffmpeg-animation-frames": {
+      "file": "research/resources/animation-theory.md",
+      "heading": "ffmpeg-animation-frames",
+      "evidence": "官方滤镜文档检索摘要",
+      "source": "https://www.ffmpeg.org/ffmpeg-filters.html"
     }
   }
 }
