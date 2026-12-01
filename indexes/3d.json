@@ -144,6 +144,24 @@
       "stage": "build",
       "use": "在用户授权并备份后，通过连接的编辑器操作场景、对象、脚本、材质与测试；先做小范围验证。",
       "url": "https://github.com/CoplayDev/unity-mcp"
+    },
+    {
+      "id": "gptnius-skills-library",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
+      "url": "https://github.com/gptnius/skills-library"
+    },
+    {
+      "id": "mengto-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "优先按任务浏览 SCREENSHOTS 与具体技能说明；游戏任务从 game-development 分类找，不把网页着色器直接用于 Unity。",
+      "url": "https://github.com/MengTo/Skills"
     }
   ]
 }
