@@ -30,6 +30,15 @@
       "url": "https://recent.design"
     },
     {
+      "id": "refero-styles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实产品网站的 AI 可读设计系统参考；需要视觉方向、配色、字体、间距、组件规范或 DESIGN.md 时优先选用，择 1–2 个相关案例提炼原创规范。",
+      "url": "https://styles.refero.design/"
+    },
+    {
       "id": "canvas-design",
       "tier": "S",
       "evidence": "E0",
