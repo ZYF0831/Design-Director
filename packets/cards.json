@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "cards": [
+    {
+      "id": "web",
+      "domain": "web",
+      "keys": [
+        "网页",
+        "网站",
+        "landing page",
+        "前端",
+        "website"
+      ],
+      "primary": "frontend-design",
+      "alternative": "refero-styles",
+      "design": "先定视觉主张；用标题比例、留白、网格与一处主焦点建立识别；不要堆卡片和无意义渐变。",
+      "verify": "真实渲染桌面/窄屏；检查主行动、可读性与键盘。",
+      "detail": "research/web.md"
+    },
+    {
+      "id": "ui-ux",
+      "domain": "ui-ux",
+      "keys": [
+        "界面",
+        "ui",
+        "ux",
+        "仪表盘",
+        "dashboard",
+        "交互"
+      ],
+      "primary": "ui-ux-pro-max",
+      "alternative": "component-gallery",
+      "design": "先组织任务和信息层级；统一组件语义、状态及间距，保持主要操作明显。",
+      "verify": "检查空态、错误、加载、焦点和窄屏。",
+      "detail": "research/ui-ux.md"
+    },
+    {
+      "id": "pdf",
+      "domain": "pdf",
+      "keys": [
+        "pdf",
+        "论文",
+        "报告",
+        "书籍",
+        "画册",
+        "印刷"
+      ],
+      "primary": "typst",
+      "alternative": "the-grid-system",
+      "design": "先定页边距、栏网格、正文与图注层级；用跨页节奏和视觉母题组织内容；避免网页卡片化。",
+      "verify": "逐页渲染，检查分页、字体嵌入、溢出与印刷规格。",
+      "detail": "research/editorial.md"
+    },
+    {
+      "id": "presentation",
+      "domain": "presentation",
+      "keys": [
+        "ppt",
+        "pptx",
+        "演示",
+        "答辩",
+        "slides",
+        "slide deck"
+      ],
+      "primary": "anthropic-pptx",
+      "alternative": "the-grid-system",
+      "design": "每页一个观点；用大标题、内容图形、留白和节奏组织叙事；不塞满模板。",
+      "verify": "逐页看实际渲染；检查投影字号、对齐和可编辑性。",
+      "detail": "research/editorial.md"
+    },
+    {
+      "id": "graphic",
+      "domain": "graphic",
+      "keys": [
+        "海报",
+        "插画",
+        "平面",
+        "宣传册",
+        "封面",
+        "poster",
+        "illustration"
+      ],
+      "primary": "canvas-design",
+      "alternative": "design-reviewed",
+      "design": "用一个核心视觉母题组织比例、形状、负空间和字体；删无关装饰。",
+      "verify": "按最终尺寸检查层级、边缘、色彩和文字。",
+      "detail": "research/editorial.md"
+    },
+    {
+      "id": "branding",
+      "domain": "branding",
+      "keys": [
+        "品牌",
+        "视觉识别",
+        "vi",
+        "branding",
+        "brand identity"
+      ],
+      "primary": "the-brand-identity",
+      "alternative": "canvas-design",
+      "design": "从定位提炼独特的形状、字体与色彩语法；建立跨媒介可延展变体。",
+      "verify": "检查单色、小尺寸、反白、应用一致性与权利。",
+      "detail": "research/editorial.md"
+    },
+    {
+      "id": "typography",
+      "domain": "typography",
+      "keys": [
+        "字体",
+        "排版",
+        "typography",
+        "字形",
+        "中英混排"
+      ],
+      "primary": "fonts-in-use",
+      "alternative": "noto-cjk",
+      "design": "用实际内容选择字形与字号层级；控制字距、行距、行长和对齐。",
+      "verify": "按成品尺寸测试字形覆盖、嵌入及可读性。",
+      "detail": "research/editorial.md"
+    },
+    {
+      "id": "motion",
+      "domain": "motion",
+      "keys": [
+        "动效",
+        "转场",
+        "微交互",
+        "animation",
+        "motion"
+      ],
+      "primary": "emil",
+      "alternative": "lottiefiles-motion-design",
+      "design": "先定起止状态与运动目的；用节奏、缓动、相位差表现关系；保留静止阅读区。",
+      "verify": "真实播放，测试打断、连续输入、性能和减少动效。",
+      "detail": "research/motion.md"
+    },
+    {
+      "id": "video",
+      "domain": "video",
+      "keys": [
+        "视频",
+        "短片",
+        "分镜",
+        "mp4",
+        "video",
+        "film"
+      ],
+      "primary": "video-shotcraft",
+      "alternative": "hyperframes",
+      "design": "每镜头承担一个叙事任务；组织构图、景别、停顿与声音；先做短预览。",
+      "verify": "检查实际帧率、音画同步、字幕和导出。",
+      "detail": "workflows/media.md"
+    },
+    {
+      "id": "3d",
+      "domain": "3d",
+      "keys": [
+        "3d",
+        "三维",
+        "建模",
+        "blender",
+        "模型",
+        "glb",
+        "fbx"
+      ],
+      "primary": "blender-skills",
+      "alternative": "spline",
+      "design": "先大形、比例与剪影，再结构、材质和照明；明确目标引擎与观察距离。",
+      "verify": "检查拓扑、法线、UV、比例、材质和实际导出。",
+      "detail": "workflows/media.md"
+    },
+    {
+      "id": "game",
+      "domain": "game",
+      "keys": [
+        "游戏",
+        "game",
+        "unity",
+        "godot",
+        "横版",
+        "平台跳跃"
+      ],
+      "primary": "level-design-book",
+      "alternative": "unity-2d-workflow",
+      "design": "先定义玩法和美术语言，测角色尺度与可达性；白盒纵切片通过后再量产。",
+      "verify": "实机检查碰撞、手感、镜头、视觉引导与性能。",
+      "detail": "workflows/game.md"
+    },
+    {
+      "id": "audio",
+      "domain": "audio",
+      "keys": [
+        "音频",
+        "音乐",
+        "音效",
+        "audio",
+        "sound",
+        "配乐"
+      ],
+      "primary": "unity-audio-mixer",
+      "alternative": "tone-js",
+      "design": "以情绪与功能定义声音层，控制动态、留白、音色和循环；已有引擎原生优先。",
+      "verify": "试听循环、音量、静音与切换，不复制受保护音乐。",
+      "detail": "research/game/production.md"
+    },
+    {
+      "id": "data-viz",
+      "domain": "data-viz",
+      "keys": [
+        "图表",
+        "数据可视化",
+        "chart",
+        "data visualization",
+        "统计图"
+      ],
+      "primary": "recharts",
+      "alternative": "the-grid-system",
+      "design": "按数据关系选择图形；单位和尺度一致，用位置与长度传达量值，强调真正重点。",
+      "verify": "核对原始数字、轴、标签、对比及阅读顺序。",
+      "detail": "research/editorial.md"
+    },
+    {
+      "id": "game-animation",
+      "domain": "game",
+      "keys": [
+        "逐帧",
+        "精灵图",
+        "跑步动画",
+        "角色动画",
+        "sprite sheet",
+        "frame-by-frame",
+        "run cycle"
+      ],
+      "primary": "krita-animation",
+      "alternative": "unity-2d-workflow",
+      "design": "先关键姿势、重心与接触点，再补间和衣发随动；保持比例、画布、锚点一致。",
+      "verify": "循环实播；检查脚底漂移、帧间轮廓、透明边缘与引擎切换。",
+      "detail": "research/game/animation-feel.md"
+    },
+    {
+      "id": "game-environment",
+      "domain": "game",
+      "keys": [
+        "场景拆件",
+        "模块化场景",
+        "平台地形",
+        "游戏场景",
+        "关卡美术",
+        "tileset",
+        "modular kit",
+        "level art"
+      ],
+      "primary": "modular-kit-design",
+      "alternative": "unity-spriteshape-samples",
+      "design": "先定可走层、背景层、遮挡层；统一尺寸、接缝、锚点和碰撞；用明度层级引导。",
+      "verify": "引擎中拼接、长链、多层和跳跃测试；避免把概念图当碰撞图。",
+      "detail": "research/game/level-design.md"
+    },
+    {
+      "id": "game-feel",
+      "domain": "game",
+      "keys": [
+        "游戏手感",
+        "土狼时间",
+        "跳跃缓冲",
+        "二段跳",
+        "攀爬",
+        "coyote time",
+        "jump buffer",
+        "game feel"
+      ],
+      "primary": "celeste-forgiveness",
+      "alternative": "unity-2d-techdemos",
+      "design": "按玩家意图设计输入宽容度、重心、反馈与状态连续性；逐个调整参数。",
+      "verify": "测边缘、连按、落地、墙面和误操作，实机验证。",
+      "detail": "research/game/animation-feel.md"
+    },
+    {
+      "id": "game-art",
+      "domain": "game",
+      "keys": [
+        "游戏美术",
+        "色彩脚本",
+        "手绘游戏",
+        "环境叙事",
+        "game art",
+        "color script",
+        "art direction"
+      ],
+      "primary": "nomada-gris-art",
+      "alternative": "canvas-design",
+      "design": "用剪影、形状语法、色彩脚本、空间层次表达情绪；以实机画面而非大图判断。",
+      "verify": "实际镜头尺寸检查可走层辨识、主角轮廓和章节一致性。",
+      "detail": "research/game/art-direction.md"
+    },
+    {
+      "id": "game-unity",
+      "domain": "game",
+      "keys": [
+        "unity导入",
+        "unity 2d",
+        "sprite导入",
+        "sprite atlas",
+        "sprite shape",
+        "unity灯光",
+        "unity工程"
+      ],
+      "primary": "unity-2d-workflow",
+      "alternative": "unity-official-skills",
+      "design": "保持现有引擎版本；统一 PPU、pivot、图层、纹理规格和碰撞规则。",
+      "verify": "先小场景验证导入、渲染、内存、碰撞与操作。",
+      "detail": "research/game/production.md"
+    },
+    {
+      "id": "game-audio",
+      "domain": "game",
+      "keys": [
+        "游戏配乐",
+        "游戏音效",
+        "unity音频",
+        "unity audio",
+        "game audio"
+      ],
+      "primary": "unity-audio-mixer",
+      "alternative": null,
+      "design": "音乐、环境和动作反馈分组；以情绪、节奏及空间组织混音与过渡。",
+      "verify": "实机试听循环点、场景切换、音量和静音。",
+      "detail": "research/game/production.md"
+    },
+    {
+      "id": "logo",
+      "domain": "branding",
+      "keys": [
+        "logo",
+        "标志",
+        "商标",
+        "字标",
+        "logotype"
+      ],
+      "primary": "logo-designer",
+      "alternative": "canvas-design",
+      "design": "围绕品牌定位探索少量本质不同的形状与字标；先单色和剪影，再细节。",
+      "verify": "小尺寸、反白、矢量边缘与商标近似检查。",
+      "detail": "research/editorial.md"
+    },
+    {
+      "id": "web-scroll",
+      "domain": "web",
+      "keys": [
+        "滚动叙事",
+        "视差滚动",
+        "电影感网页",
+        "scroll storytelling",
+        "scroll animation"
+      ],
+      "primary": "scrolltide-ai-studio",
+      "alternative": "codrops",
+      "design": "一条主叙事线；滚动只控制有意义的画面变量；保持静态内容可用。",
+      "verify": "检查关键滚动位置、手机、首屏、减少动效。",
+      "detail": "research/motion.md"
+    },
+    {
+      "id": "web-react",
+      "domain": "web",
+      "keys": [
+        "react组件",
+        "react component",
+        "shadcn",
+        "tailwind组件"
+      ],
+      "primary": "shadcn",
+      "alternative": "radix",
+      "design": "沿用现有 token 和组件；先语义状态，再样式；不要叠加新库。",
+      "verify": "实际浏览器验证键盘、响应式、错误及焦点。",
+      "detail": "research/ui-ux.md"
+    },
+    {
+      "id": "procedural-art",
+      "domain": "graphic",
+      "keys": [
+        "生成艺术",
+        "程序化艺术",
+        "generative art",
+        "algorithmic art",
+        "p5.js"
+      ],
+      "primary": "algorithmic-art",
+      "alternative": "canvas-design",
+      "design": "先定原创概念和分布规则，固定种子；以比例、密度和留白形成变化。",
+      "verify": "检查不同种子、边界、分辨率与可复现性。",
+      "detail": "research/editorial.md"
+    }
+  ],
+  "cases": [
+    [
+      "二维手绘游戏角色跑步动画",
+      "game-animation"
+    ],
+    [
+      "Unity 游戏场景拆件",
+      "game-environment"
+    ],
+    [
+      "横版游戏土狼时间",
+      "game-feel"
+    ],
+    [
+      "手绘游戏色彩脚本",
+      "game-art"
+    ],
+    [
+      "Unity 2D Sprite 导入",
+      "game-unity"
+    ],
+    [
+      "游戏配乐",
+      "game-audio"
+    ],
+    [
+      "设计品牌标志",
+      "logo"
+    ],
+    [
+      "做一份毕业答辩 PPT",
+      "presentation"
+    ],
+    [
+      "制作论文 PDF",
+      "pdf"
+    ],
+    [
+      "电影感网页滚动叙事",
+      "web-scroll"
+    ],
+    [
+      "React 组件",
+      "web-react"
+    ],
+    [
+      "制作生成艺术",
+      "procedural-art"
+    ],
+    [
+      "画一张海报",
+      "graphic"
+    ],
+    [
+      "制作产品界面",
+      "ui-ux"
+    ],
+    [
+      "制作三维模型",
+      "3d"
+    ],
+    [
+      "做一个数据可视化图表",
+      "data-viz"
+    ],
+    [
+      "制作产品宣传视频",
+      "video"
+    ],
+    [
+      "字体排版",
+      "typography"
+    ],
+    [
+      "品牌视觉识别",
+      "branding"
+    ],
+    [
+      "做网页",
+      "web"
+    ],
+    [
+      "做游戏",
+      "game"
+    ],
+    [
+      "设计动效",
+      "motion"
+    ],
+    [
+      "制作音乐",
+      "audio"
+    ]
+  ]
+}
