@@ -131,6 +131,24 @@
       "url": "https://github.com/EL4CTEO/blender-skills",
       "entry": "skills/blender-core/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "gptnius-skills-library",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
+      "url": "https://github.com/gptnius/skills-library"
+    },
+    {
+      "id": "mengto-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "优先按任务浏览 SCREENSHOTS 与具体技能说明；游戏任务从 game-development 分类找，不把网页着色器直接用于 Unity。",
+      "url": "https://github.com/MengTo/Skills"
     }
   ]
 }
