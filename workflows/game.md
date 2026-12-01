@@ -12,3 +12,7 @@
 优先项目现有设计文档和工程；需要第三方资源时只查对应专项（上述文件列出候选 ID），通过 search.py --research ID 取单条。无终端可直接读对应文档和 indexes/game.json。标准任务不全量阅读游戏索引与全部研究笔记。Unity 官方 Skill 集合仅按所需能力核对子入口；社区 Unity MCP 仅经授权并备份后使用。不得为采用资源而迁移引擎或改写现有玩法。
 流程：玩法目标/艺术方向 → 可玩白盒（测量移动及关卡尺度）→ 一段代表性纵切片 → 模块资产与动画制作 → 引擎集成 → 试玩与性能/无障碍检查 → 批量扩展。
 游戏验收应实际运行；概念图和静态预览不能证明碰撞、手感或帧率正确。无运行环境时明确未验证。
+
+## 游戏开发 Agent Skills（按需）
+
+需要实现代码、玩法、资产导入或发布时，先检索 `python scripts/search.py --task game --query gamedev- --limit 15`，或用 `--show gamedev-agent-skills` 取得完整目录。针对具体能力可查 `--show gamedev-platformer` 等，确认适配后用 `python scripts/fetch.py get gamedev-platformer` 获取单项。其他引擎和玩法从上游完整目录按需定位。先用项目现有引擎和规范，不因技能迁移技术栈；不全量安装、不自动执行脚本、下载后核对依赖及版本。上游报告的测试不替代项目运行验收。
