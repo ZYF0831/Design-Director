@@ -275,6 +275,33 @@
       "stage": "motion",
       "use": "明确需要 WebGL2 动态背景、流体、粒子、渐变、图像或文字着色器时选择；优先现有技术栈，检查性能、移动端和 reduced motion。",
       "url": "https://scrollshaders.com/"
+    },
+    {
+      "id": "krita-animation",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "以关键姿势、时间轴与洋葱皮检查逐帧手绘动画；分镜头或动作管理内存，输出 PNG 序列并验证透明边缘。",
+      "url": "https://docs.krita.org/en/user_manual/animation.html"
+    },
+    {
+      "id": "aseprite-animation",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "按动作标记帧区间，用洋葱皮检查运动及循环，导出 spritesheet 与帧数据。",
+      "url": "https://aseprite.org/docs/animation/"
+    },
+    {
+      "id": "spine-animation",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "分件角色骨骼动画适合高复用动作、皮肤变体与局部随动；检查轮廓形变及运行时适配。",
+      "url": "https://us.esotericsoftware.com/spine-getting-started"
     }
   ]
 }
