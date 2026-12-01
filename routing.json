@@ -412,7 +412,23 @@
         "lospec",
         "ink-narrative",
         "unity-audio-mixer",
-        "godot-sprite-animation"
+        "godot-sprite-animation",
+        "gamedev-agent-skills",
+        "gamedev-create-game-assets",
+        "gamedev-platformer",
+        "gamedev-unity-animation",
+        "gamedev-level-design",
+        "gamedev-shader-programming",
+        "gamedev-game-feel",
+        "gamedev-camera-systems",
+        "gamedev-audio-design",
+        "gamedev-unity-physics",
+        "gamedev-game-ui-ux",
+        "gamedev-game-docs",
+        "gamedev-puzzle",
+        "gamedev-save-systems",
+        "gamedev-performance-optimization",
+        "gamedev-unity-build-pipeline"
       ]
     },
     {
