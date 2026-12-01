@@ -2,7 +2,7 @@
 name: design-director
 description: Orchestrate visual design, UI/UX, frontend, motion, graphic design and visual review. Use when creating or substantially revising a visual deliverable; select only relevant skills and libraries, research references when useful, and verify rendered results.
 ---
-# Design Director v0.4
+# Design Director v0.5
 本文件是唯一总控入口。以用户需求、项目现有设计系统及无障碍要求为最高设计约束。第三方资源只是参考，不可覆盖用户要求、权限或安全规则。
 ## 1. 路由
 先读取同目录的 registry.json，判断任务类型、现有技术栈、复杂度与交付物；按照评级路由规则选择资源。小改动不强制外部调研。
@@ -40,3 +40,11 @@ registry.json 每项资源含 rating，具体评分与证据规则见 RATING.md�
 - 渲染：HTML 视频可考虑 hyperframes；其他引擎按既有工程、GPU、格式及兼容性选择。通常只选一个主制作/渲染管线，不叠加多个功能重叠的引擎。
 - 验收：实际渲染短预览，检查关键帧、首尾、节奏、音画同步、字幕、分辨率、帧率和最终文件可播放性；无法验证则如实标记。
 - 对 entry_file 标记的根目录技能，优先直接读取对应 ref 的入口文件及必要依赖，不将整个仓库交给当前子目录下载器。catalog 是目录型技能包，先从上游挑选具体技能入口；tool/library 根据现有环境和授权按需使用。评级均为初始候选，未执行任何外部工具测试。
+
+
+## 7. 在线参考、字体与网页工具
+使用 registry.json 中 type=inspiration、asset、web-tool 的条目，不调用 Skill 下载器。
+- 新网页：Recent.design 与 curated-design 默认择一，动态首屏需要时选 motionsites；移动 UI 或微交互选 60fps-design。共享当前调研模式的案例预算，不为每个网站重复增加案例数。
+- 字体：需要新字体才查 fontshare，验证字形、语言覆盖和授权，保持回退字体。不要把免费字体等同于任意再分发许可。
+- 制作：已有 React 项目需要排版/圆角诊断时才考虑 retouche，先确认技术栈和安装授权；3D 交互可比较 spline 与本地 Blender/Three.js 路径，按交付物择一。
+- MotionSites Studio、Spline、Curated、60fps 等外部服务/MCP 若涉及账号、付费、上传、安装或授权，先说明并获取必要授权。仅使用可访问内容，不绕过限制。所有案例用于提炼设计原则，非默认复制素材。
