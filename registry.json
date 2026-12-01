@@ -2884,6 +2884,606 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "podo-design-agent-skills",
+      "name": "Design Skills for Agents",
+      "repository": "podo/design-agent-skills",
+      "url": "https://github.com/podo/design-agent-skills",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "将其分类目录当候选发现层，用本库调度规则筛选，不递归调用另一套总控。",
+      "conditions": "入口与安装状态以具体子项为准；逐项查许可证及脚本。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "branding",
+        "presentation",
+        "pdf",
+        "data-viz"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方设计目录 SKILL 文本",
+      "source_urls": [
+        "https://github.com/podo/design-agent-skills/blob/main/skills/design-catalogue/SKILL.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gptnius-skills-library",
+      "name": "Skills Library",
+      "repository": "gptnius/skills-library",
+      "url": "https://github.com/gptnius/skills-library",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
+      "conditions": "目录自述其原创部分 MIT，子技能各自许可；禁止自动执行 bootstrap。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "branding",
+        "motion",
+        "video",
+        "3d",
+        "game",
+        "audio"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 正文",
+      "source_urls": [
+        "https://github.com/gptnius/skills-library"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "owl-designer-skills",
+      "name": "Designer Skills Collection",
+      "repository": "Owl-Listener/designer-skills",
+      "url": "https://github.com/Owl-Listener/designer-skills",
+      "type": "catalog",
+      "stage": "plan",
+      "trigger": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
+      "conditions": "插件与各子项许可、版本及实际入口按任务核查。",
+      "domains": [
+        "ui-ux",
+        "graphic",
+        "branding",
+        "typography",
+        "motion",
+        "presentation",
+        "data-viz"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 INDEX 正文",
+      "source_urls": [
+        "https://github.com/Owl-Listener/designer-skills/blob/main/INDEX.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "oh-my-design",
+      "name": "Oh My Design",
+      "repository": "kwakseongjae/oh-my-design",
+      "url": "https://github.com/kwakseongjae/oh-my-design",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "需要东亚产品视觉参考时按品牌/媒介查一个 DESIGN.md；已有项目规范优先。",
+      "conditions": "上游介绍 MIT；具体参考、字体和外部生成服务另核，禁止默认批量安装或反馈上传。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding",
+        "typography"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 与 CLI 文档摘要",
+      "source_urls": [
+        "https://github.com/kwakseongjae/oh-my-design"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "awesome-claude-design-skills",
+      "name": "Awesome Claude Design Skills",
+      "repository": "zhuyansen/awesome-claude-design-skills",
+      "url": "https://github.com/zhuyansen/awesome-claude-design-skills",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "按功能检索候选，查看原作者实现及评估方法，再做本库独立验证。",
+      "conditions": "上游及各资源的授权分别核查，不自动安装。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "branding"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 检索摘要",
+      "source_urls": [
+        "https://github.com/zhuyansen/awesome-claude-design-skills"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "awesome-design-md",
+      "name": "Awesome DESIGN.md",
+      "repository": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "按品牌和用途取一个参考，提取颜色语义、字体、比例和组件规则，再写原创规范。",
+      "conditions": "核对单份参考及字体素材授权，不复制品牌标识或完整受限资源。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding",
+        "typography"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 检索摘要",
+      "source_urls": [
+        "https://github.com/VoltAgent/awesome-design-md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "official-design-md",
+      "name": "Official DESIGN.md",
+      "repository": "VoltAgent/official-design-md",
+      "url": "https://github.com/VoltAgent/official-design-md",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "需要有明确出处的原始规范时优先检查对应官方项目及版本，记录原始 URL。",
+      "conditions": "品牌、字体、代码和素材的使用许可各异；按原始来源核验。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 检索摘要",
+      "source_urls": [
+        "https://github.com/VoltAgent/official-design-md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "skillrouter",
+      "name": "SkillRouter",
+      "repository": "mhingston/skillrouter",
+      "url": "https://github.com/mhingston/skillrouter",
+      "type": "tool",
+      "stage": "research",
+      "trigger": "当本库规模或多库检索需求增长时，先做离线查询准确率和输出长度对照；现有 search.py 优先。",
+      "conditions": "MCP 权限、索引数据、依赖和外部模型费用需按实际配置核查。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "game"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 检索摘要",
+      "source_urls": [
+        "https://github.com/mhingston/skillrouter"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "mengto-skills",
+      "name": "Meng To Skills",
+      "repository": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "优先按任务浏览 SCREENSHOTS 与具体技能说明；游戏任务从 game-development 分类找，不把网页着色器直接用于 Unity。",
+      "conditions": "上游 README/子项许可、演示代码、生成服务和资产权限逐项核对；不执行脚本。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "motion",
+        "video",
+        "3d",
+        "game"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README、游戏目录与截图索引摘要",
+      "source_urls": [
+        "https://github.com/MengTo/Skills"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "owl-inclusive-design",
+      "name": "Inclusive Design Skills",
+      "repository": "Owl-Listener/inclusive-design-skills",
+      "url": "https://github.com/Owl-Listener/inclusive-design-skills",
+      "type": "catalog",
+      "stage": "review",
+      "trigger": "在任务涉及复杂信息、错误反馈、辅助设置时选择具体主题；以真实用户任务和平台测试检验。",
+      "conditions": "具体插件入口、许可和适用性待核验，不自动注册。",
+      "domains": [
+        "ui-ux",
+        "web",
+        "game",
+        "pdf",
+        "presentation"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 摘要",
+      "source_urls": [
+        "https://github.com/Owl-Listener/inclusive-design-skills"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "ko-design-md",
+      "name": "Korean Design.md",
+      "repository": "CaesiumY/ko-design-md",
+      "url": "https://github.com/CaesiumY/ko-design-md",
+      "type": "catalog",
+      "stage": "research",
+      "trigger": "面向东亚产品时对照文字密度、韩文排版和本地视觉表达；中文需重新测试字体与换行。",
+      "conditions": "原品牌资产及字体许可独立核对，禁止直接复制。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding",
+        "typography"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 与 PRD 摘要",
+      "source_urls": [
+        "https://github.com/CaesiumY/ko-design-md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "ai-graphic-design",
+      "name": "AI Graphic Design Skill",
+      "repository": "designrique/ai-graphic-design-skill",
+      "url": "https://github.com/designrique/ai-graphic-design-skill",
+      "type": "skill",
+      "stage": "plan",
+      "trigger": "将品牌简报转成工具和资产路径，明确需要矢量还是位图，保留可编辑源稿。",
+      "conditions": "外部图像生成、付费、商标及素材权利需逐项确认；具体 Skill 正文待核。",
+      "domains": [
+        "graphic",
+        "branding"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "官方 README 摘要",
+      "source_urls": [
+        "https://github.com/designrique/ai-graphic-design-skill"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "logo-designer",
+      "name": "Logo Designer",
+      "repository": "neonwatty/logo-designer-skill",
+      "url": "https://github.com/neonwatty/logo-designer-skill",
+      "type": "skill",
+      "stage": "plan",
+      "trigger": "先定义品牌、用途及识别约束，比较少量有差异的形状/字标方案，再测试单色、小尺寸及导出。",
+      "conditions": "上游自述 MIT，字体、图形相似性与脚本需核对；未运行。",
+      "domains": [
+        "branding",
+        "graphic"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "具体 SKILL 页面摘要及 README",
+      "source_urls": [
+        "https://github.com/neonwatty/logo-designer-skill/blob/main/skills/logo-designer/SKILL.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "path": "skills/logo-designer",
+      "ref": "main",
+      "path_status": "upstream_page_found_not_runtime_tested"
+    },
+    {
+      "id": "lottiefiles-motion-design",
+      "name": "LottieFiles Motion Design",
+      "repository": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "type": "skill",
+      "stage": "motion",
+      "trigger": "在动画规划时先定义反馈与注意力、起止姿态、节奏和减少动效策略，再选引擎。",
+      "conditions": "核查上游许可与附属说明；不自动安装，未播放或运行样例。",
+      "domains": [
+        "motion",
+        "ui-ux",
+        "web",
+        "game"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "具体 SKILL 页面及 README 摘要",
+      "source_urls": [
+        "https://github.com/LottieFiles/motion-design-skill/blob/main/skills/motion-design/SKILL.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "path": "skills/motion-design",
+      "ref": "main",
+      "path_status": "upstream_page_found_not_runtime_tested"
+    },
+    {
+      "id": "algorithmic-art",
+      "name": "Anthropic Algorithmic Art",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "type": "skill",
+      "stage": "build",
+      "trigger": "先定视觉概念、形状和分布规则，用可复现种子生成原创图案，按实际媒介检查输出。",
+      "conditions": "核验该子目录许可及模板依赖；CDN、脚本和导出需审核，不自动执行。",
+      "domains": [
+        "graphic",
+        "motion",
+        "web",
+        "game"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "具体 SKILL 文本检索摘要",
+      "source_urls": [
+        "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "path": "skills/algorithmic-art",
+      "ref": "main",
+      "path_status": "upstream_page_found_not_runtime_tested"
+    },
+    {
+      "id": "theme-factory",
+      "name": "Anthropic Theme Factory",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "type": "skill",
+      "stage": "plan",
+      "trigger": "在需要多个同系列交付物时，先统一色彩、字体和视觉语言，再应用于具体媒介。",
+      "conditions": "本轮未完整读取主题集合；核查字体许可、具体模板与子目录许可。",
+      "domains": [
+        "presentation",
+        "pdf",
+        "graphic",
+        "branding",
+        "web"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "具体 SKILL 页面及官方清单摘要",
+      "source_urls": [
+        "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "path": "skills/theme-factory",
+      "ref": "main",
+      "path_status": "upstream_page_found_not_runtime_tested"
+    },
+    {
+      "id": "anthropic-pptx",
+      "name": "Anthropic PPTX",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "type": "skill",
+      "stage": "build",
+      "trigger": "宿主原生演示技能优先；其他 Agent 按需求查阅上游，检查模板、字体替换、可编辑图表及逐页渲染。",
+      "conditions": "子目录许可证及工具依赖单独核验；不复制受限代码，不执行脚本；未生成测试文件。",
+      "domains": [
+        "presentation"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "具体 SKILL 文本检索摘要",
+      "source_urls": [
+        "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "path": "skills/pptx",
+      "ref": "main",
+      "path_status": "upstream_page_found_not_runtime_tested"
+    },
+    {
+      "id": "slidev-skill",
+      "name": "Slidev",
+      "repository": "slidevjs/slidev",
+      "url": "https://github.com/slidevjs/slidev",
+      "type": "skill",
+      "stage": "build",
+      "trigger": "适用于技术分享、代码展示与交互演示；先确认输出 HTML/PDF 还是原生可编辑 PPTX。",
+      "conditions": "核查主题和依赖许可、导出支持；现有 Node 环境优先，未运行。",
+      "domains": [
+        "presentation",
+        "web"
+      ],
+      "source": "peer-curation-2026-12-02",
+      "source_check": "具体 SKILL 页面检索摘要",
+      "source_urls": [
+        "https://github.com/slidevjs/slidev/blob/main/skills/slidev/SKILL.md"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与现有缺口匹配；来源级初评",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "path": "skills/slidev",
+      "ref": "main",
+      "path_status": "upstream_page_found_not_runtime_tested"
     }
   ],
   "recent_design": {
@@ -3555,6 +4155,29 @@
         "gamedev-unity-build-pipeline"
       ],
       "notes": "完整上游 79 项目录及路由入口 + 15 项直接可检索的重点技能。未镜像代码、未全量安装、未实测；其余技能按需查上游目录。"
+    },
+    "peer_curation_2026_12_02": {
+      "resource_ids": [
+        "podo-design-agent-skills",
+        "gptnius-skills-library",
+        "owl-designer-skills",
+        "oh-my-design",
+        "awesome-claude-design-skills",
+        "awesome-design-md",
+        "official-design-md",
+        "skillrouter",
+        "mengto-skills",
+        "owl-inclusive-design",
+        "ko-design-md",
+        "ai-graphic-design",
+        "logo-designer",
+        "lottiefiles-motion-design",
+        "algorithmic-art",
+        "theme-factory",
+        "anthropic-pptx",
+        "slidev-skill"
+      ],
+      "notes": "Reference upstream curation and selected direct skills; no vendoring. Each independent ID has an evidence-limited report. Nested catalogs are not counted as individually researched."
     }
   }
 }
