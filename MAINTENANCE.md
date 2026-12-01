@@ -12,4 +12,7 @@
 - registry.json 是资源事实和评级的唯一权威数据源，routing.json 只保存多标签分类与优先顺序；indexes/*.json 为派生文件，不手工改变事实字段。
 - 新增资源时先查重，再更新 registry.json、routing.json 和当天 CHANGELOG.md；相关领域可有多个，不要求每项都属于所有领域。运行 python scripts/search.py --rebuild --check 后提交派生索引。不能运行 Python 的 Agent 可按相同字段规则重新生成受影响分类，并核对 JSON；若未完成，明确标注索引可能过期，下一次有终端的维护者应重建。
 - 更新评级、来源或调用条件后也要重建受影响分类；默认不遍历全部上游。任务使用者不需读取维护日志或完整注册表；出现漏项或索引过期时才回退到 registry.json。
-- 资源仍以 95 个唯一注册条目计；独立 Recent.design 参考入口作为额外可检索项，不混淆两种统计口径。
+- 资源按 registry.json 的唯一注册 ID 数量统计；独立 Recent.design 参考入口作为额外可检索项，不混淆两种统计口径。
+
+## 预调研维护
+按 research/README.md 的记录格式增量补充或更正；记录核查日期与实际证据类型，不保存第三方完整内容或未经授权的私密项目资料。不因新笔记自动改动实测评分或预设用户审美。
