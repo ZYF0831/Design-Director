@@ -19,4 +19,6 @@
 
 - 新增 Refero Styles、Scroll Shaders、CTA Gallery、Footer Design 四个资源；Scrolltide 去重合并。新增真实产品 DESIGN.md 参考、着色器、CTA 与页脚专项参考；同步 web、ui-ux、motion、3d、branding 分类索引，保持 v0.6。评级未实测。
 
+- 首批通用设计预调研：新增 research/ 下的索引和四份专项笔记，共 15 条，覆盖网页、UI、动效和编辑设计。记录公开来源、可迁移设计原则及证据限制；总控优先复用适配笔记，必要时补查真实案例。仅文字调研，未做视觉/运行测试；Codrops Podium 正文访问受限，Fonts In Use 原站正文未取得。总控仍为 v0.6，资源数量与评级不变。
+
 后续维护：新日期有实际变动才新增日期章节；当天有后续变动则合并到已有章节，不重复创建版本。
