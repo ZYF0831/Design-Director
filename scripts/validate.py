@@ -85,6 +85,7 @@ def main():
             require(pair["primary"] in domains and pair["secondary"] in domains and
                     pair["primary"] != pair["secondary"], "Invalid compound route")
             require(pair["output"] and pair["context"], "Empty compound keys")
+            require(pair.get("context_do") and pair.get("context_anti"), "Missing context-specific constraints")
         for domain in sorted(domains):
             path = ROOT / "packets" / (domain + ".md")
             expected = render_domain(cards, domain, items)
@@ -105,6 +106,9 @@ def main():
             if actual != expected:
                 failures.append((prompt, expected, actual))
             require(len(chosen) <= 2, "Too many cards: " + prompt)
+            require(lengths[-1] <= 362, "Compound L1 exceeds character budget: " + prompt)
+            if len(chosen) == 2:
+                require(len(packet(chosen[1], items, 1, True)) <= 120, "Compound context too long: " + prompt)
         require(not failures, "Independent routing cases failed: " + repr(failures))
         print("PASS: %d searchable resources, %d domains, %d research mappings (%d research-only)"
               % (len(items), len(domains), len(notes), len(set(notes) - set(items))))
