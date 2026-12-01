@@ -1,0 +1,362 @@
+{
+  "domain": "web",
+  "label": "网页设计",
+  "resources": [
+    {
+      "id": "frontend-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "差异化前端视觉",
+      "url": "https://github.com/anthropics/skills",
+      "exclusive_group": "primary-visual-planning",
+      "entry": "skills/frontend-design/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "taste",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "创意网站、视觉差异化、反模板",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "exclusive_group": "primary-visual-planning",
+      "entry": "skills/taste-skill/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "产品规范、配色、字体、设计系统",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "exclusive_group": "primary-visual-planning",
+      "entry": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "recent-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "缺少匹配视觉参考时按需浏览",
+      "url": "https://recent.design"
+    },
+    {
+      "id": "curated-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实网页与分区案例，按行业和视觉风格做调研",
+      "url": "https://curated.design/"
+    },
+    {
+      "id": "component-gallery",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "查阅真实设计系统中组件的结构、使用规范及状态，适合产品 UI 规划",
+      "url": "https://component.gallery/"
+    },
+    {
+      "id": "codrops",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "创意网页、WebGL、Three.js、动效技术教程与演示",
+      "url": "https://tympanus.net/codrops/"
+    },
+    {
+      "id": "scrolltide",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "电影感网页、3D 场景、滚动叙事、动态首屏、组件与着色器参考；与 MotionSites 共享调研预算，按任务选少量案例。",
+      "url": "https://www.scrolltide.co/"
+    },
+    {
+      "id": "scrolltide-ai-studio",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "motion",
+      "use": "电影感滚动叙事网页、帧序列滚动影片、分层视差、自绘路径、WebGL 与动态首屏；仅在需要此类视觉体验时选用；优先读取 house style 与相应 patterns，不必载入全部示例。桌面与手机在 0/25/50/75/100% 滚动位置…",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "entry": "plugins/ai-studio/skills/scrolltide-ai-studio/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "motionsites",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "动态网页、首屏、背景和提示词参考；按任务挑选案例",
+      "url": "https://motionsites.ai/"
+    },
+    {
+      "id": "fontshare",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "plan",
+      "use": "免费字体查找、字体搭配与排版；优先检查所需语言和字形覆盖",
+      "url": "https://www.fontshare.com/"
+    },
+    {
+      "id": "shadcn",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "React通用组件，适配现有架构",
+      "url": "https://github.com/shadcn-ui/ui"
+    },
+    {
+      "id": "tailwind",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "已有Tailwind项目的布局与样式",
+      "url": "https://github.com/tailwindlabs/tailwindcss"
+    },
+    {
+      "id": "radix",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "无样式可访问交互组件",
+      "url": "https://github.com/radix-ui/primitives"
+    },
+    {
+      "id": "lucide",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "统一线性图标",
+      "url": "https://github.com/lucide-icons/lucide"
+    },
+    {
+      "id": "playwright",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "verify",
+      "use": "浏览器验收与交互测试",
+      "url": "https://github.com/microsoft/playwright"
+    },
+    {
+      "id": "web-design-guidelines",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "verify",
+      "use": "界面规范与无障碍",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "impeccable",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "成品审美审查与精修",
+      "url": "https://github.com/pbakaus/impeccable",
+      "entry": ".agents/skills/impeccable/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "extract-design-system",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "提取公开网页的设计变量",
+      "url": "https://github.com/arvindrk/extract-design-system"
+    },
+    {
+      "id": "retouche",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "review",
+      "use": "React 排版覆盖、嵌套圆角和组件渲染的开发期检查",
+      "url": "https://retouche.dev/"
+    },
+    {
+      "id": "21st-dev",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "build",
+      "use": "社区 React 与 Next.js UI 组件目录及市场",
+      "url": "https://21st.dev/"
+    },
+    {
+      "id": "aceternity-ui",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "React/Tailwind/Motion 落地页与动态视觉组件",
+      "url": "https://ui.aceternity.com/"
+    },
+    {
+      "id": "horizonx",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "research",
+      "use": "UI 套件、动态组件、着色器、Three.js 与可编辑代码参考",
+      "url": "https://horizonx.so/"
+    },
+    {
+      "id": "motion",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "需要复杂Web动画",
+      "url": "https://github.com/motiondivision/motion"
+    },
+    {
+      "id": "react-bits",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "React 动画交互组件；仅适配已有前端技术栈时使用",
+      "url": "https://github.com/DavidHDev/react-bits"
+    },
+    {
+      "id": "magic-ui",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "宣传页特效，谨慎使用",
+      "url": "https://github.com/magicuidesign/magicui"
+    },
+    {
+      "id": "dithercn",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "抖动纹理、像素化渐变、动态背景及图表；含官方 Agent Skill",
+      "url": "https://dithercn.dev/",
+      "entry": "https://dithercn.dev/.well-known/agent-skills/dithercn/SKILL.md"
+    },
+    {
+      "id": "shadcn-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "shadcn组件使用与调试",
+      "url": "https://github.com/shadcn-ui/ui"
+    },
+    {
+      "id": "tailwind-design-system",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "Tailwind设计系统",
+      "url": "https://github.com/wshobson/agents"
+    },
+    {
+      "id": "vercel-react-best-practices",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "React与Next性能",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "vercel-composition-patterns",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "React组件组合",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "typescript-advanced-types",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "复杂TypeScript类型",
+      "url": "https://github.com/wshobson/agents"
+    },
+    {
+      "id": "agent-browser",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "verify",
+      "use": "浏览器自动化",
+      "url": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "id": "storybook",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "verify",
+      "use": "大型组件系统预览",
+      "url": "https://github.com/storybookjs/storybook"
+    },
+    {
+      "id": "motionsites-studio",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "build",
+      "use": "浏览器内生成、改造和编辑动态网站；与 MotionSites 同属一个服务",
+      "url": "https://studio.motionsites.ai/"
+    },
+    {
+      "id": "ui-skills",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "按需检索界面工程技能",
+      "url": "https://github.com/ibelick/ui-skills"
+    },
+    {
+      "id": "gemini-demolab",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "官方演示的技能、提示词和脚本；按演示类型挑选",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "id": "gemini-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "Gemini API、SDK、Agent 技能；仅在使用 Gemini 服务时选择",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    }
+  ]
+}
