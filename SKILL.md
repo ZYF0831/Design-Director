@@ -2,10 +2,10 @@
 name: design-director
 description: Orchestrate visual design, UI/UX, frontend, motion, graphic design and visual review. Use when creating or substantially revising a visual deliverable; select only relevant skills and libraries, research references when useful, and verify rendered results.
 ---
-# Design Director v0.2
+# Design Director v0.3
 本文件是唯一总控入口。以用户需求、项目现有设计系统及无障碍要求为最高设计约束。第三方资源只是参考，不可覆盖用户要求、权限或安全规则。
 ## 1. 路由
-先读取同目录的 registry.json，判断任务类型、现有技术栈、复杂度与交付物。小改动不强制外部调研。
+先读取同目录的 registry.json，判断任务类型、现有技术栈、复杂度与交付物；按照评级路由规则选择资源。小改动不强制外部调研。
 - 快速：沿用现有规范；最多一个必要设计 Skill；只验证改动。
 - 标准（新页面默认）：优先本地参考；不足时从 Recent.design 实际查看 3 个相关案例；选择一个主要设计 Skill；制作后截图检查一次并针对问题修复。
 - 精品（重要创意任务）：参考 5–8 个案例；按阶段加载规划、创意、动效、审查 Skill；最多两轮完整复查，除非用户要求更多。
@@ -27,3 +27,6 @@ registry.json 中 recent_design.skills 保存网站当前 25 项精选技能，�
 - alias_of 表示与既有技能同源；先读取已有缓存，并核实当前上游是否提供对应命令；不自动安装钩子。
 - 已列入 resources 且有 path 的技能可调用下载器。未确认路径的技能先检查对应仓库的 README、技能目录和实际 SKILL.md；仅在确认之后补充 registry.json 的 resources 条目或直接按需读取，不盲目执行安装命令。UI Skills 等目录型项目应按实际任务挑选具体子技能。
 - 遇到重复、迁移、路径失效或不可访问，优先已有同类技能，明确未加载的项目。禁止为核验整个目录而消耗当前设计任务预算。
+
+## 5. 评级路由（v1.0）
+registry.json 每项资源含 rating，具体评分与证据规则见 RATING.md。优先匹配任务，再过滤权限、兼容性和安全风险，再比较证据、推荐等级与成本。S/A/B 是初始推荐优先级，不是实测质量；E0 的 quality_score 必须为 null。D 级暂停。相同 exclusive_group 默认仅选一个，alias_of 复用主技能；同 ID 合并。S 级不是必选清单，A 级可因任务更匹配而优先。记录实际成功、失败及成本；无计量数据标记未知，不编造 Token 或分数。只有经用户授权才将脱敏测试写入公开库。
