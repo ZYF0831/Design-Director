@@ -23,7 +23,7 @@ Python 3.9+，仅标准库。按需下载指定 Skill 子目录至用户缓存�
 
 ## 文件
 - SKILL.md：总控流程
-- registry.json：原始 17 个资源、Recent.design 的 25 项精选技能（含重叠项与目录型资源）
+- registry.json：完整资源索引（含 Recent.design 精选技能）
 - preferences.md：默认设计原则（待用户逐步修订）
 - scripts/fetch.py：按需缓存下载器
 - RATING.md：评级、验证、评分与冲突去重规则
@@ -73,5 +73,8 @@ python scripts/search.py --task web --stage plan --limit 3
 python scripts/search.py --show typst
 python scripts/search.py --domains
 ```
-无终端直接读 [indexes/pdf.json](indexes/pdf.json) 等分类文件。共 13 个领域索引；完整记录以 registry.json 为准，索引以 routing.json 的多标签映射生成。额外可检索 Recent.design 参考入口不计入原 95 个唯一资源统计。
+无终端直接读 [indexes/pdf.json](indexes/pdf.json) 等分类文件。共 13 个领域索引；完整记录以 registry.json 为准，索引以 routing.json 的多标签映射生成。额外可检索 Recent.design 参考入口不计入唯一资源统计。
 维护时使用 `python scripts/search.py --rebuild --check`，详见 [MAINTENANCE.md](MAINTENANCE.md)。专项说明已拆至 workflows/，避免每次加载所有设计领域。
+
+## 设计预调研缓存
+[research/README.md](research/README.md) 指向网页、产品 UI、动效、编辑设计四份研究笔记。普通任务先复用适配原则，再决定是否联网；新风格和精确视觉匹配仍需看实际案例。首批 15 条均保留来源与证据边界，不复制素材、付费内容或完整第三方设计规范。未实测的资源评级不变。
