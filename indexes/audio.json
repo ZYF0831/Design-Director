@@ -1,0 +1,24 @@
+{
+  "domain": "audio",
+  "label": "音频与音乐",
+  "resources": [
+    {
+      "id": "tone-js",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "audio",
+      "use": "Web Audio 原创音乐、合成器和交互音效",
+      "url": "https://github.com/Tonejs/Tone.js"
+    },
+    {
+      "id": "gemini-api-cli",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "audio",
+      "use": "需要 Gemini API 生成或分析媒体；需独立检查 API 授权、费用及数据传输",
+      "url": "https://github.com/google-gemini/gemini-api-cli"
+    }
+  ]
+}
