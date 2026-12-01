@@ -98,7 +98,10 @@
         "cost_band": "unknown"
       },
       "exclusive_group": "motion-guidance",
-      "capability": "motion-design"
+      "capability": "motion-design",
+      "additional_sources": [
+        "motion-video-batch-2026-12-02"
+      ]
     },
     {
       "id": "penpot",
@@ -394,6 +397,425 @@
       },
       "exclusive_group": "primary-visual-planning",
       "capability": "creative-web"
+    },
+    {
+      "id": "gemini-demolab",
+      "type": "catalog",
+      "repository": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "stage": "research",
+      "trigger": "官方演示的技能、提示词和脚本；按演示类型挑选",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "path_status": "resolve_specific_skill_before_download",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gemini-skills",
+      "type": "catalog",
+      "repository": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "stage": "build",
+      "trigger": "Gemini API、SDK、Agent 技能；仅在使用 Gemini 服务时选择",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "path_status": "resolve_specific_skill_before_download",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "gemini-api-cli",
+      "type": "tool",
+      "repository": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "stage": "audio",
+      "trigger": "需要 Gemini API 生成或分析媒体；需独立检查 API 授权、费用及数据传输",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "openmotion",
+      "type": "tool",
+      "repository": "nexu-io/openmotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "stage": "video",
+      "trigger": "参考视频重建、品牌动效、可编辑视频项目",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "当前视频或3D工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "video-shotcraft",
+      "type": "skill",
+      "repository": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "stage": "video",
+      "trigger": "产品宣传片、分镜、Remotion 镜头配方与节奏",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "entry_file": "SKILL.md",
+      "ref": "main",
+      "path_status": "root_entry_read_directly",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "当前视频或3D工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "iart-motion-skills",
+      "type": "catalog",
+      "repository": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "stage": "motion",
+      "trigger": "按需选择文字、讲解、数据、WebGL 等专项技能包",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "path_status": "resolve_specific_skill_before_download",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "bang-motion",
+      "type": "catalog",
+      "repository": "bangtutorial/bang-motion",
+      "url": "https://github.com/bangtutorial/bang-motion",
+      "stage": "video",
+      "trigger": "单 HTML 动效、片头和讲解；先核对具体 Skill 目录",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "path_status": "resolve_specific_skill_before_download",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "react-bits",
+      "type": "library",
+      "repository": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "stage": "motion",
+      "trigger": "React 动画交互组件；仅适配已有前端技术栈时使用",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "transitions-dev",
+      "type": "skill",
+      "repository": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "stage": "motion",
+      "trigger": "界面转场、CSS 缓动与微交互",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "path": "skills/transitions-dev",
+      "ref": "main",
+      "path_status": "upstream_documented_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "brag",
+      "type": "catalog",
+      "repository": "latent-spaces/brag",
+      "url": "https://github.com/latent-spaces/brag",
+      "stage": "video",
+      "trigger": "将已有项目制作成发布短片；挑选 brag 或 brag-slim",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "path_status": "resolve_specific_skill_before_download",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "img2threejs",
+      "type": "skill",
+      "repository": "img2threejs/img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "stage": "3d",
+      "trigger": "参考图重建程序化 Three.js 模型及动画资产",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "entry_file": "SKILL.md",
+      "ref": "main",
+      "path_status": "root_entry_read_directly",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "blender-mcp",
+      "type": "tool",
+      "repository": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "stage": "3d",
+      "trigger": "经授权控制 Blender；需要本地 Blender 和 MCP 服务，禁止未经审阅执行远程脚本",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "blender-skills",
+      "type": "skill",
+      "repository": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "stage": "3d",
+      "trigger": "Blender 建模、材质、骨骼、动画、导出；从 blender-core 路由",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "path": "skills/blender-core",
+      "ref": "main",
+      "path_status": "upstream_documented_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "当前视频或3D工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "anatomy",
+      "type": "skill",
+      "repository": "wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "stage": "3d",
+      "trigger": "技术结构、等距 SVG 插画及可交互拆解演示",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "entry_file": "SKILL.md",
+      "ref": "main",
+      "path_status": "root_entry_read_directly",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "manimgx",
+      "type": "tool",
+      "repository": "academa-labs/manimgx",
+      "url": "https://github.com/academa-labs/manimgx",
+      "stage": "video",
+      "trigger": "数学、科学和 3D 讲解动画",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "effectcraft",
+      "type": "tool",
+      "repository": "storytold/effectcraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "stage": "motion",
+      "trigger": "Rust 动效合成工具；先验证安装和导出兼容性",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "B",
+        "status": "provisional",
+        "reason": "扩展引擎，先核验兼容性和成本",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "tone-js",
+      "type": "library",
+      "repository": "Tonejs/Tone.js",
+      "url": "https://github.com/Tonejs/Tone.js",
+      "stage": "audio",
+      "trigger": "Web Audio 原创音乐、合成器和交互音效",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "任务明确时使用的专项资源",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "hyperframes",
+      "type": "tool",
+      "repository": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stage": "render",
+      "trigger": "HTML 视频合成、可编辑工程与 MP4 渲染",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "当前视频或3D工作流的优先候选，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "raea",
+      "type": "tool",
+      "repository": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "stage": "render",
+      "trigger": "本地 GPU 渲染视频、动效与 3D；先核验硬件支持",
+      "source": "motion-video-batch-2026-12-02",
+      "source_check": "upstream_repository_located_not_runtime_tested",
+      "auto_execute": false,
+      "rating": {
+        "tier": "B",
+        "status": "provisional",
+        "reason": "扩展引擎，先核验兼容性和成本",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
@@ -923,5 +1345,33 @@
     ],
     "unknown_score": null,
     "default_max_primary_skills": 1
+  },
+  "resource_collections": {
+    "motion_video_2026_12_02": {
+      "source": "user-curated list",
+      "resource_ids": [
+        "gemini-demolab",
+        "gemini-skills",
+        "gemini-api-cli",
+        "openmotion",
+        "video-shotcraft",
+        "iart-motion-skills",
+        "bang-motion",
+        "react-bits",
+        "transitions-dev",
+        "brag",
+        "img2threejs",
+        "blender-mcp",
+        "blender-skills",
+        "anatomy",
+        "manimgx",
+        "effectcraft",
+        "tone-js",
+        "hyperframes",
+        "raea",
+        "emil"
+      ],
+      "notes": "19 new resources; Emil reused. Repository sources located, no runtime or license audit; no star counts copied."
+    }
   }
 }
