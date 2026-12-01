@@ -75,6 +75,42 @@
       "url": "https://github.com/anthropics/skills",
       "entry": "skills/canvas-design/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "owl-designer-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
+      "url": "https://github.com/Owl-Listener/designer-skills"
+    },
+    {
+      "id": "oh-my-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "需要东亚产品视觉参考时按品牌/媒介查一个 DESIGN.md；已有项目规范优先。",
+      "url": "https://github.com/kwakseongjae/oh-my-design"
+    },
+    {
+      "id": "awesome-design-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按品牌和用途取一个参考，提取颜色语义、字体、比例和组件规则，再写原创规范。",
+      "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "id": "ko-design-md",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "面向东亚产品时对照文字密度、韩文排版和本地视觉表达；中文需重新测试字体与换行。",
+      "url": "https://github.com/CaesiumY/ko-design-md"
     }
   ]
 }
