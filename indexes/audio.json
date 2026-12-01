@@ -28,6 +28,15 @@
       "stage": "build",
       "use": "将音乐、环境音、动作反馈分组，借混音快照和过渡响应区域及状态变化；先做原生方案。",
       "url": "https://docs.unity3d.com/cn/6000.0/ScriptReference/Audio.AudioMixerSnapshot.html"
+    },
+    {
+      "id": "gptnius-skills-library",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "research",
+      "use": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
+      "url": "https://github.com/gptnius/skills-library"
     }
   ]
 }
