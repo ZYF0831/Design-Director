@@ -17,6 +17,7 @@
         "taste",
         "ui-ux-pro-max",
         "recent-design",
+        "refero-styles",
         "curated-design",
         "component-gallery",
         "codrops",
@@ -50,7 +51,10 @@
         "motionsites-studio",
         "ui-skills",
         "gemini-demolab",
-        "gemini-skills"
+        "gemini-skills",
+        "scroll-shaders",
+        "cta-gallery",
+        "footer-design"
       ]
     },
     {
@@ -73,6 +77,7 @@
         "taste",
         "frontend-design",
         "recent-design",
+        "refero-styles",
         "curated-design",
         "web-design-guidelines",
         "impeccable",
@@ -114,7 +119,8 @@
         "vercel-react-best-practices",
         "vercel-composition-patterns",
         "typescript-advanced-types",
-        "tailwind-design-system"
+        "tailwind-design-system",
+        "cta-gallery"
       ]
     },
     {
@@ -220,6 +226,7 @@
         "the-brand-identity",
         "bpo",
         "recent-design",
+        "refero-styles",
         "canvas-design",
         "fonts-in-use",
         "design-reviewed",
@@ -292,7 +299,8 @@
         "spline",
         "drei",
         "openmotion",
-        "hyperframes"
+        "hyperframes",
+        "scroll-shaders"
       ]
     },
     {
@@ -347,7 +355,8 @@
         "horizonx",
         "manimgx",
         "raea",
-        "scrolltide-ai-studio"
+        "scrolltide-ai-studio",
+        "scroll-shaders"
       ]
     },
     {
