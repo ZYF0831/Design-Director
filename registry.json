@@ -1029,7 +1029,10 @@
         "verified_runs": 0,
         "verification": "not_tested",
         "cost_band": "variable"
-      }
+      },
+      "additional_sources": [
+        "user-design-inspiration-2026-12-02"
+      ]
     },
     {
       "id": "horizonx",
@@ -1708,6 +1711,128 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "refero-styles",
+      "name": "Refero Styles",
+      "url": "https://styles.refero.design/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "真实产品网站的 AI 可读设计系统参考；需要视觉方向、配色、字体、间距、组件规范或 DESIGN.md 时优先选用，择 1–2 个相关案例提炼原创规范。",
+      "conditions": "官网列出 2000+ 风格；提供 DESIGN.md、部分样式的 CSS Variables、Design Tokens 等导出。生成的参考规范并非原品牌官方规范；保留项目既有设计系统，不直接复制品牌标识或受保护素材，检查访问与导出授权。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding"
+      ],
+      "source": "user-design-inspiration-2026-12-02",
+      "source_check": "official_site_checked_2026-12-02",
+      "source_urls": [
+        "https://styles.refero.design/",
+        "https://styles.refero.design/design-md/design-md-resources",
+        "https://styles.refero.design/ai-agents/design-md-examples"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "可直接提供机器可读的设计规范，适合视觉规划，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "scroll-shaders",
+      "name": "Scroll Shaders",
+      "url": "https://scrollshaders.com/",
+      "type": "asset",
+      "stage": "motion",
+      "trigger": "明确需要 WebGL2 动态背景、流体、粒子、渐变、图像或文字着色器时选择；优先现有技术栈，检查性能、移动端和 reduced motion。",
+      "conditions": "官网提供 React/HTML 着色器与视频/静帧等素材；部分需付费计划，不默认免费开源。许可禁止将着色器作为素材库或模板包转售、再分发；逐项检查许可，不自动购买、下载或上传。数量随更新变化，不固定记录宣传中的 117 款。",
+      "domains": [
+        "web",
+        "motion",
+        "3d"
+      ],
+      "source": "user-design-inspiration-2026-12-02",
+      "source_check": "official_site_checked_2026-12-02",
+      "source_urls": [
+        "https://scrollshaders.com/",
+        "https://scrollshaders.com/pricing",
+        "https://scrollshaders.com/license"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项用途，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "cta-gallery",
+      "name": "CTA Gallery",
+      "url": "https://www.cta.gallery/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "需要注册、订阅、购买、下载等行动号召组件或转化区域的视觉参考时，选择相关行业案例。",
+      "conditions": "案例用于提炼信息层级、文案与交互方式，视觉参考不等于已证明提高转化率；不使用误导或强制交互。",
+      "domains": [
+        "web",
+        "ui-ux"
+      ],
+      "source": "user-design-inspiration-2026-12-02",
+      "source_check": "official_site_checked_2026-12-02",
+      "source_urls": [
+        "https://www.cta.gallery/"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项用途，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "footer-design",
+      "name": "Footer Design",
+      "url": "https://www.footer.design/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "仅在设计网站页脚、底部导航、联系方式或订阅区域时参考；按内容结构、品牌语气与移动端适配挑选案例。",
+      "conditions": "精选页脚案例用于结构与版式参考；检查可访问性、导航和版权，不直接复制受保护素材。",
+      "domains": [
+        "web"
+      ],
+      "source": "user-design-inspiration-2026-12-02",
+      "source_check": "official_site_checked_2026-12-02",
+      "source_urls": [
+        "https://www.footer.design/",
+        "https://www.footer.design/browse"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确专项用途，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     }
   ],
   "recent_design": {
@@ -2321,6 +2446,16 @@
         "noto-cjk"
       ],
       "notes": "Grids.systems could not be verified; use The Grid System archive instead. Issuu omitted because access could not be verified and existing editorial sources cover the need. Noto CJK added for Chinese typography. No runtime or complete license audit."
+    },
+    "design_inspiration_2026_12_02": {
+      "resource_ids": [
+        "refero-styles",
+        "scroll-shaders",
+        "cta-gallery",
+        "footer-design",
+        "scrolltide"
+      ],
+      "notes": "4 new resources; existing Scrolltide merged. Official sources checked; ratings provisional; paid access and reuse restrictions apply."
     }
   }
 }
