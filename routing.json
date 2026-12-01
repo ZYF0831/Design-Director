@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "notes": "人工多标签路由。PPT、游戏等目前仅通用视觉参考和部分技术，原生交付优先宿主；资源未标注不代表不适用。",
+  "domains": [
+    {
+      "id": "web",
+      "label": "网页设计",
+      "aliases": [
+        "网页",
+        "网站",
+        "landing page",
+        "html",
+        "frontend"
+      ],
+      "resources": [
+        "frontend-design",
+        "taste",
+        "ui-ux-pro-max",
+        "recent-design",
+        "curated-design",
+        "component-gallery",
+        "codrops",
+        "scrolltide",
+        "scrolltide-ai-studio",
+        "motionsites",
+        "fontshare",
+        "shadcn",
+        "tailwind",
+        "radix",
+        "lucide",
+        "playwright",
+        "web-design-guidelines",
+        "impeccable",
+        "extract-design-system",
+        "retouche",
+        "21st-dev",
+        "aceternity-ui",
+        "horizonx",
+        "motion",
+        "react-bits",
+        "magic-ui",
+        "dithercn",
+        "shadcn-skill",
+        "tailwind-design-system",
+        "vercel-react-best-practices",
+        "vercel-composition-patterns",
+        "typescript-advanced-types",
+        "agent-browser",
+        "storybook",
+        "motionsites-studio",
+        "ui-skills",
+        "gemini-demolab",
+        "gemini-skills"
+      ]
+    },
+    {
+      "id": "ui-ux",
+      "label": "产品与 UI/UX",
+      "aliases": [
+        "ui",
+        "ux",
+        "app",
+        "界面",
+        "产品",
+        "移动端",
+        "dashboard"
+      ],
+      "resources": [
+        "ui-ux-pro-max",
+        "component-gallery",
+        "60fps-design",
+        "penpot",
+        "taste",
+        "frontend-design",
+        "recent-design",
+        "curated-design",
+        "web-design-guidelines",
+        "impeccable",
+        "critique",
+        "polish",
+        "distill",
+        "quieter",
+        "ui-skills",
+        "prototype",
+        "grill-me",
+        "extract-design-system",
+        "userinterface-wiki",
+        "make-interfaces-feel-better",
+        "oklch-skill",
+        "emil",
+        "emil-design-eng",
+        "apple-design",
+        "animation-vocabulary",
+        "review-animations",
+        "transitions-dev",
+        "shadcn",
+        "shadcn-skill",
+        "tailwind",
+        "radix",
+        "lucide",
+        "floating-ui",
+        "sonner",
+        "dnd-kit",
+        "recharts",
+        "storybook",
+        "playwright",
+        "agent-browser",
+        "react-bits",
+        "motion",
+        "affect-ui",
+        "21st-dev",
+        "retouche",
+        "vercel-react-native-skills",
+        "vercel-react-best-practices",
+        "vercel-composition-patterns",
+        "typescript-advanced-types",
+        "tailwind-design-system"
+      ]
+    },
+    {
+      "id": "pdf",
+      "label": "PDF / 编辑设计",
+      "aliases": [
+        "pdf",
+        "报告",
+        "论文",
+        "画册",
+        "出版物",
+        "文档",
+        "docx",
+        "印刷"
+      ],
+      "resources": [
+        "fonts-in-use",
+        "the-grid-system",
+        "pentagram-publications",
+        "the-brand-identity",
+        "canvas-design",
+        "noto-cjk",
+        "typst",
+        "weasyprint",
+        "reportlab",
+        "pagedjs",
+        "react-pdf-renderer",
+        "fontshare",
+        "recent-design",
+        "behance-editorial",
+        "bpo",
+        "design-reviewed",
+        "its-nice-that"
+      ]
+    },
+    {
+      "id": "presentation",
+      "label": "演示与 PPT",
+      "aliases": [
+        "ppt",
+        "pptx",
+        "slides",
+        "presentation",
+        "答辩",
+        "演示"
+      ],
+      "resources": [
+        "canvas-design",
+        "the-grid-system",
+        "fonts-in-use",
+        "noto-cjk",
+        "fontshare",
+        "pentagram-publications",
+        "behance-editorial",
+        "the-brand-identity",
+        "recent-design",
+        "typst",
+        "weasyprint"
+      ]
+    },
+    {
+      "id": "graphic",
+      "label": "平面与插画",
+      "aliases": [
+        "graphic",
+        "graphic-design",
+        "illustration",
+        "平面",
+        "插画",
+        "海报",
+        "svg",
+        "png"
+      ],
+      "resources": [
+        "canvas-design",
+        "recent-design",
+        "design-reviewed",
+        "its-nice-that",
+        "behance-editorial",
+        "the-grid-system",
+        "fonts-in-use",
+        "pentagram-publications",
+        "bpo",
+        "the-brand-identity",
+        "fontshare",
+        "noto-cjk",
+        "oklch-skill",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "branding",
+      "label": "品牌视觉",
+      "aliases": [
+        "brand",
+        "branding",
+        "品牌",
+        "vi",
+        "标志",
+        "logo"
+      ],
+      "resources": [
+        "the-brand-identity",
+        "bpo",
+        "recent-design",
+        "canvas-design",
+        "fonts-in-use",
+        "design-reviewed",
+        "behance-editorial",
+        "pentagram-publications",
+        "fontshare",
+        "noto-cjk",
+        "oklch-skill",
+        "the-grid-system",
+        "its-nice-that"
+      ]
+    },
+    {
+      "id": "typography",
+      "label": "字体与排版",
+      "aliases": [
+        "type",
+        "typography",
+        "font",
+        "字体",
+        "排版"
+      ],
+      "resources": [
+        "fonts-in-use",
+        "fontshare",
+        "noto-cjk",
+        "the-grid-system",
+        "design-reviewed",
+        "pentagram-publications",
+        "retouche",
+        "canvas-design"
+      ]
+    },
+    {
+      "id": "motion",
+      "label": "网页动效与动态视觉",
+      "aliases": [
+        "motion",
+        "animation",
+        "动效",
+        "动画",
+        "微交互",
+        "转场"
+      ],
+      "resources": [
+        "emil",
+        "60fps-design",
+        "scrolltide-ai-studio",
+        "motion",
+        "codrops",
+        "scrolltide",
+        "motionsites",
+        "transitions-dev",
+        "animation-vocabulary",
+        "review-animations",
+        "emil-design-eng",
+        "apple-design",
+        "animejs-easing-editor",
+        "cubic-bezier",
+        "animations-dev",
+        "make-interfaces-feel-better",
+        "react-bits",
+        "magic-ui",
+        "aceternity-ui",
+        "horizonx",
+        "dithercn",
+        "iart-motion-skills",
+        "bang-motion",
+        "effectcraft",
+        "spline",
+        "drei",
+        "openmotion",
+        "hyperframes"
+      ]
+    },
+    {
+      "id": "video",
+      "label": "视频与影视",
+      "aliases": [
+        "video",
+        "mp4",
+        "视频",
+        "分镜",
+        "宣传片",
+        "成片"
+      ],
+      "resources": [
+        "video-shotcraft",
+        "openmotion",
+        "hyperframes",
+        "iart-motion-skills",
+        "bang-motion",
+        "brag",
+        "manimgx",
+        "effectcraft",
+        "raea",
+        "gemini-demolab",
+        "gemini-skills",
+        "gemini-api-cli",
+        "tone-js",
+        "blender-skills"
+      ]
+    },
+    {
+      "id": "3d",
+      "label": "三维与交互场景",
+      "aliases": [
+        "3d",
+        "three.js",
+        "threejs",
+        "blender",
+        "glb",
+        "fbx",
+        "三维",
+        "建模"
+      ],
+      "resources": [
+        "blender-skills",
+        "blender-mcp",
+        "img2threejs",
+        "spline",
+        "drei",
+        "anatomy",
+        "codrops",
+        "horizonx",
+        "manimgx",
+        "raea",
+        "scrolltide-ai-studio"
+      ]
+    },
+    {
+      "id": "game",
+      "label": "游戏视觉与资产",
+      "aliases": [
+        "game",
+        "游戏",
+        "游戏美术",
+        "unity",
+        "sprite",
+        "精灵图"
+      ],
+      "resources": [
+        "canvas-design",
+        "recent-design",
+        "blender-skills",
+        "blender-mcp",
+        "img2threejs",
+        "noto-cjk",
+        "fontshare",
+        "design-reviewed",
+        "its-nice-that",
+        "raea",
+        "tone-js",
+        "effectcraft"
+      ]
+    },
+    {
+      "id": "audio",
+      "label": "音频与音乐",
+      "aliases": [
+        "audio",
+        "music",
+        "sound",
+        "音频",
+        "音乐",
+        "音效"
+      ],
+      "resources": [
+        "tone-js",
+        "gemini-api-cli"
+      ]
+    },
+    {
+      "id": "data-viz",
+      "label": "数据可视化",
+      "aliases": [
+        "data",
+        "chart",
+        "visualization",
+        "数据",
+        "图表",
+        "信息图"
+      ],
+      "resources": [
+        "recharts",
+        "canvas-design",
+        "ui-ux-pro-max",
+        "the-grid-system",
+        "component-gallery",
+        "iart-motion-skills",
+        "manimgx",
+        "dithercn",
+        "web-design-guidelines"
+      ]
+    }
+  ]
+}
