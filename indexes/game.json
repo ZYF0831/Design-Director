@@ -3,6 +3,78 @@
   "label": "游戏视觉与资产",
   "resources": [
     {
+      "id": "level-design-book",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "先测玩家尺度与移动能力，再白盒、试玩、迭代，最后美术；用路径、地标和空间节奏引导。",
+      "url": "https://book.leveldesignbook.com/process/overview"
+    },
+    {
+      "id": "nomada-gris-art",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "将色彩、插画、动画、音乐作为整体美术语言；先确定视觉母题、对比与情绪变化，再选技术。",
+      "url": "https://www.gamereactor.eu/news/715353/What%2Bdoes%2BGRIS%2Bmean%2BWe%2Btalk%2Bto%2BNomada%2BStudio/"
+    },
+    {
+      "id": "unity-2d-workflow",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "build",
+      "use": "Sprite 导入、Sorting Layers/Groups、Atlas、Tilemap、Sprite Shape、逐帧与骨骼动画、URP 2D 光照按需求选用。",
+      "url": "https://docs.unity3d.com/6000.1/Documentation/Manual/2d-game-creation-wokflow.html"
+    },
+    {
+      "id": "celeste-forgiveness",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "按玩家意图调节土狼时间、跳跃缓冲、峰值重力、边角修正等；记录参数与测试场景，避免误触发。",
+      "url": "https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html"
+    },
+    {
+      "id": "krita-animation",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "以关键姿势、时间轴与洋葱皮检查逐帧手绘动画；分镜头或动作管理内存，输出 PNG 序列并验证透明边缘。",
+      "url": "https://docs.krita.org/en/user_manual/animation.html"
+    },
+    {
+      "id": "game-accessibility-guidelines",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "verify",
+      "use": "把操作设置、可读性、颜色以外的提示、声音替代信息和可选辅助纳入设计与试玩。",
+      "url": "https://gameaccessibilityguidelines.com/basic/"
+    },
+    {
+      "id": "unity-official-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "按 Unity 工程实际版本和任务选择官方技能，优先包管理、工程配置与验证，不全量安装。",
+      "url": "https://github.com/Unity-Technologies/skills"
+    },
+    {
+      "id": "modular-kit-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "先做核心模块、确定尺寸占地和拼接规则，测试环路、堆叠、缺口及碰撞，再制作美术变体。",
+      "url": "https://book.leveldesignbook.com/process/blockout/metrics/modular"
+    },
+    {
       "id": "canvas-design",
       "tier": "S",
       "evidence": "E0",
@@ -115,6 +187,123 @@
       "stage": "motion",
       "use": "Rust 动效合成工具；先验证安装和导出兼容性",
       "url": "https://github.com/storytold/effectcraft"
+    },
+    {
+      "id": "celeste-level-design-gdc",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "研究关卡组织、区域连接与故事元素，关注单一机制从介绍到组合的过程。",
+      "url": "https://gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste"
+    },
+    {
+      "id": "nomada-neva-production",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "让美术师以可复用工具制作资产，同时集中控制纹理尺寸、内存与构建测试。",
+      "url": "https://www.youtube.com/watch?v=UZKYALXHNkg"
+    },
+    {
+      "id": "aseprite-animation",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "按动作标记帧区间，用洋葱皮检查运动及循环，导出 spritesheet 与帧数据。",
+      "url": "https://aseprite.org/docs/animation/"
+    },
+    {
+      "id": "spine-animation",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "分件角色骨骼动画适合高复用动作、皮肤变体与局部随动；检查轮廓形变及运行时适配。",
+      "url": "https://us.esotericsoftware.com/spine-getting-started"
+    },
+    {
+      "id": "unity-2d-techdemos",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "选择与当前 2D 功能相符的最小示例，用单独测试工程理解 Tilemap、Physics 2D 等行为。",
+      "url": "https://github.com/Unity-Technologies/2d-techdemos"
+    },
+    {
+      "id": "unity-spriteshape-samples",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "有机地形可考虑样条轮廓和可复用边缘图块；检查地面连续性、角点和碰撞。",
+      "url": "https://github.com/Unity-Technologies/2d-spriteshape-samples"
+    },
+    {
+      "id": "unity-2d-renderer-samples",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "build",
+      "use": "以最小场景检查 2D 灯光、图层、阴影及色彩叙事；保持手绘材质和可玩区域清晰。",
+      "url": "https://github.com/Unity-Technologies/2d-renderer-samples"
+    },
+    {
+      "id": "unity-mcp-coplay",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "在用户授权并备份后，通过连接的编辑器操作场景、对象、脚本、材质与测试；先做小范围验证。",
+      "url": "https://github.com/CoplayDev/unity-mcp"
+    },
+    {
+      "id": "kenney-assets",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "prototype",
+      "use": "使用明确标记 CC0 的资产进行白盒原型、占位 UI 与基础图标，保持最终美术可替换。",
+      "url": "https://kenney.nl/assets/development-essentials"
+    },
+    {
+      "id": "lospec",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "像素游戏按有限调色板、轮廓与色块组织视觉；可选择具体教程练习。",
+      "url": "https://lospec.com/pixel-art-tutorials"
+    },
+    {
+      "id": "ink-narrative",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "分支叙事通过文本、变量、条件和事件组织；把叙事状态与表现层分离。",
+      "url": "https://www.inklestudios.com/ink/"
+    },
+    {
+      "id": "unity-audio-mixer",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "build",
+      "use": "将音乐、环境音、动作反馈分组，借混音快照和过渡响应区域及状态变化；先做原生方案。",
+      "url": "https://docs.unity3d.com/cn/6000.0/ScriptReference/Audio.AudioMixerSnapshot.html"
+    },
+    {
+      "id": "godot-sprite-animation",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "build",
+      "use": "Godot 项目按 SpriteFrames/AnimatedSprite2D 或 AnimationPlayer 的实际需求管理帧动画。",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html"
     }
   ]
 }
