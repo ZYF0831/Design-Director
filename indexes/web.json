@@ -48,6 +48,15 @@
       "url": "https://recent.design"
     },
     {
+      "id": "refero-styles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实产品网站的 AI 可读设计系统参考；需要视觉方向、配色、字体、间距、组件规范或 DESIGN.md 时优先选用，择 1–2 个相关案例提炼原创规范。",
+      "url": "https://styles.refero.design/"
+    },
+    {
       "id": "curated-design",
       "tier": "S",
       "evidence": "E0",
@@ -357,6 +366,33 @@
       "stage": "build",
       "use": "Gemini API、SDK、Agent 技能；仅在使用 Gemini 服务时选择",
       "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "id": "scroll-shaders",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "asset",
+      "stage": "motion",
+      "use": "明确需要 WebGL2 动态背景、流体、粒子、渐变、图像或文字着色器时选择；优先现有技术栈，检查性能、移动端和 reduced motion。",
+      "url": "https://scrollshaders.com/"
+    },
+    {
+      "id": "cta-gallery",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "需要注册、订阅、购买、下载等行动号召组件或转化区域的视觉参考时，选择相关行业案例。",
+      "url": "https://www.cta.gallery/"
+    },
+    {
+      "id": "footer-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "仅在设计网站页脚、底部导航、联系方式或订阅区域时参考；按内容结构、品牌语气与移动端适配挑选案例。",
+      "url": "https://www.footer.design/"
     }
   ]
 }
