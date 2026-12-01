@@ -197,11 +197,11 @@
         "sound",
         "配乐"
       ],
-      "primary": "unity-audio-mixer",
-      "alternative": "tone-js",
+      "primary": null,
+      "alternative": null,
       "design": "以情绪与功能定义声音层，控制动态、留白、音色和循环；已有引擎原生优先。",
-      "verify": "试听循环、音量、静音与切换，不复制受保护音乐。",
-      "detail": "research/game/production.md"
+      "verify": "实际试听循环、响度、动态、空间与导出，不复制受保护音乐。",
+      "detail": "workflows/media.md"
     },
     {
       "id": "data-viz",
@@ -483,6 +483,22 @@
     [
       "制作音乐",
       "audio"
+    ],
+    [
+      "build layout",
+      null
+    ],
+    [
+      "visual research",
+      null
+    ],
+    [
+      "video",
+      "video"
+    ],
+    [
+      "UI dashboard",
+      "ui-ux"
     ]
   ]
 }
