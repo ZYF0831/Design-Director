@@ -81,3 +81,6 @@ python scripts/search.py --domains
 
 ### 全库逐项预调研（2026-12-02）
 覆盖 99 个资源 ID 与独立 Recent.design 入口（共 100 条）。[research/resource-index.json](research/resource-index.json) 按 ID 定位笔记；运行 `python scripts/search.py --research typst` 仅返回对应条目。文字资料、官方目录、检索摘要和实际测试分别记录；不宣称已审阅全部案例、执行技能或读过付费课程。六个分组位于 [research/resources/](research/resources/)。
+
+## 游戏专项
+[workflows/game.md](workflows/game.md) 负责按游戏任务路由。研究按美术、关卡/叙事、逐帧/手感和引擎生产分拆；本轮新增 21 项资源，包括 Unity 官方技能目录、关卡教材和开发者经验。原有评级体系不变，未执行第三方工具。总控版本 v0.6。
