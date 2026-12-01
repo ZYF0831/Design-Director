@@ -1833,6 +1833,609 @@
         "verification": "not_tested",
         "cost_band": "variable"
       }
+    },
+    {
+      "id": "unity-official-skills",
+      "name": "Unity 官方 Agent Skills",
+      "url": "https://github.com/Unity-Technologies/skills",
+      "type": "catalog",
+      "stage": "build",
+      "trigger": "按 Unity 工程实际版本和任务选择官方技能，优先包管理、工程配置与验证，不全量安装。",
+      "conditions": "Unity 官方仓库；具体子技能、当前版本、依赖及入口须按任务核对。无执行测试。",
+      "domains": [
+        "game",
+        "3d"
+      ],
+      "game_topics": [
+        "unity"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "官方仓库页面",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "repository": "Unity-Technologies/skills"
+    },
+    {
+      "id": "unity-2d-workflow",
+      "name": "Unity 2D Creation Workflow",
+      "url": "https://docs.unity3d.com/6000.1/Documentation/Manual/2d-game-creation-wokflow.html",
+      "type": "inspiration",
+      "stage": "build",
+      "trigger": "Sprite 导入、Sorting Layers/Groups、Atlas、Tilemap、Sprite Shape、逐帧与骨骼动画、URP 2D 光照按需求选用。",
+      "conditions": "依据本地 Unity 及渲染管线版本核对 API；非可下载 Skill。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "unity"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "Unity 6.1 官方手册正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "level-design-book",
+      "name": "The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/overview",
+      "type": "inspiration",
+      "stage": "plan",
+      "trigger": "先测玩家尺度与移动能力，再白盒、试玩、迭代，最后美术；用路径、地标和空间节奏引导。",
+      "conditions": "以三维案例为主；二维平台关卡须重新测量，不照搬数值。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "level-design"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "公开专业教材及章节",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "modular-kit-design",
+      "name": "Modular Kit Design",
+      "url": "https://book.leveldesignbook.com/process/blockout/metrics/modular",
+      "type": "inspiration",
+      "stage": "plan",
+      "trigger": "先做核心模块、确定尺寸占地和拼接规则，测试环路、堆叠、缺口及碰撞，再制作美术变体。",
+      "conditions": "来源为三维模组方法，二维使用须独立定义接缝、锚点、厚度和碰撞；同源 level-design-book。",
+      "domains": [
+        "game",
+        "3d"
+      ],
+      "game_topics": [
+        "environment"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "教材章节正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "celeste-forgiveness",
+      "name": "Celeste & Forgiveness",
+      "url": "https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+      "type": "inspiration",
+      "stage": "plan",
+      "trigger": "按玩家意图调节土狼时间、跳跃缓冲、峰值重力、边角修正等；记录参数与测试场景，避免误触发。",
+      "conditions": "原作技术不是必须全用；不要照搬参数，按项目难度、手感和机制设计测试。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "game-feel"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "开发者原文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "celeste-level-design-gdc",
+      "name": "Designing Celeste (GDC)",
+      "url": "https://gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "研究关卡组织、区域连接与故事元素，关注单一机制从介绍到组合的过程。",
+      "conditions": "本轮只核对演讲摘要，未观看演讲全文。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "level-design"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "GDC 官方演讲摘要",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "nomada-gris-art",
+      "name": "GRIS 美术访谈",
+      "url": "https://www.gamereactor.eu/news/715353/What%2Bdoes%2BGRIS%2Bmean%2BWe%2Btalk%2Bto%2BNomada%2BStudio/",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "将色彩、插画、动画、音乐作为整体美术语言；先确定视觉母题、对比与情绪变化，再选技术。",
+      "conditions": "文字访谈；未逐帧视觉分析，不复刻 GRIS 资产或造型。",
+      "domains": [
+        "game",
+        "graphic"
+      ],
+      "game_topics": [
+        "art-direction"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "开发团队采访报道",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "nomada-neva-production",
+      "name": "Neva 美术生产经验",
+      "url": "https://www.youtube.com/watch?v=UZKYALXHNkg",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "让美术师以可复用工具制作资产，同时集中控制纹理尺寸、内存与构建测试。",
+      "conditions": "只核对 Unity 视频简介，未观看完整视频；具体工具实现不能由简介推断。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "art-direction"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "Unity 官方视频简介",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "krita-animation",
+      "name": "Krita Animation",
+      "url": "https://docs.krita.org/en/user_manual/animation.html",
+      "type": "tool",
+      "stage": "build",
+      "trigger": "以关键姿势、时间轴与洋葱皮检查逐帧手绘动画；分镜头或动作管理内存，输出 PNG 序列并验证透明边缘。",
+      "conditions": "帧率与动作需求由项目确定；未运行；非自动补间万能工具。",
+      "domains": [
+        "game",
+        "graphic",
+        "motion"
+      ],
+      "game_topics": [
+        "animation"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "官方动画文档",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "aseprite-animation",
+      "name": "Aseprite Animation",
+      "url": "https://aseprite.org/docs/animation/",
+      "type": "tool",
+      "stage": "build",
+      "trigger": "按动作标记帧区间，用洋葱皮检查运动及循环，导出 spritesheet 与帧数据。",
+      "conditions": "商业工具的购买与源码许可需确认；更适合像素风，非像素高清手绘优先适配其他工具。",
+      "domains": [
+        "game",
+        "motion"
+      ],
+      "game_topics": [
+        "animation"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "官方动画、标签和精灵图文档",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "spine-animation",
+      "name": "Spine 2D Animation",
+      "url": "https://us.esotericsoftware.com/spine-getting-started",
+      "type": "tool",
+      "stage": "build",
+      "trigger": "分件角色骨骼动画适合高复用动作、皮肤变体与局部随动；检查轮廓形变及运行时适配。",
+      "conditions": "付费编辑器及运行时有独立许可约束；逐帧动画项目不强制更换骨骼流程。许可：https://esotericsoftware.com/spine-editor-license",
+      "domains": [
+        "game",
+        "motion"
+      ],
+      "game_topics": [
+        "animation"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "官方指南及许可页",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "unity-2d-techdemos",
+      "name": "Unity 2D Tech Demos",
+      "url": "https://github.com/Unity-Technologies/2d-techdemos",
+      "type": "catalog",
+      "stage": "build",
+      "trigger": "选择与当前 2D 功能相符的最小示例，用单独测试工程理解 Tilemap、Physics 2D 等行为。",
+      "conditions": "先核对示例 Unity 版本、依赖及许可，不直接覆盖正式项目。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "unity"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "Unity 官方示例仓库",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "repository": "Unity-Technologies/2d-techdemos"
+    },
+    {
+      "id": "unity-spriteshape-samples",
+      "name": "Unity Sprite Shape Samples",
+      "url": "https://github.com/Unity-Technologies/2d-spriteshape-samples",
+      "type": "catalog",
+      "stage": "build",
+      "trigger": "有机地形可考虑样条轮廓和可复用边缘图块；检查地面连续性、角点和碰撞。",
+      "conditions": "旧示例可能不兼容当前包版本；规则几何建筑可优先普通 Sprite 模块。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "environment"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "Unity 官方示例及文档",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "repository": "Unity-Technologies/2d-spriteshape-samples"
+    },
+    {
+      "id": "unity-2d-renderer-samples",
+      "name": "Unity 2D Renderer Samples",
+      "url": "https://github.com/Unity-Technologies/2d-renderer-samples",
+      "type": "catalog",
+      "stage": "build",
+      "trigger": "以最小场景检查 2D 灯光、图层、阴影及色彩叙事；保持手绘材质和可玩区域清晰。",
+      "conditions": "URP 及版本依赖；不把灯光堆叠当作提高美术质量，性能须实测。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "shaders"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "Unity 官方示例仓库",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "repository": "Unity-Technologies/2d-renderer-samples"
+    },
+    {
+      "id": "unity-mcp-coplay",
+      "name": "MCP for Unity (Coplay)",
+      "url": "https://github.com/CoplayDev/unity-mcp",
+      "type": "tool",
+      "stage": "build",
+      "trigger": "在用户授权并备份后，通过连接的编辑器操作场景、对象、脚本、材质与测试；先做小范围验证。",
+      "conditions": "非 Unity 官方产品；本地服务与编辑器权限可能很高，审查源码和安装方式，不自动安装、执行或上传。",
+      "domains": [
+        "game",
+        "3d"
+      ],
+      "game_topics": [
+        "unity"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "社区官方仓库",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      },
+      "repository": "CoplayDev/unity-mcp"
+    },
+    {
+      "id": "kenney-assets",
+      "name": "Kenney Assets",
+      "url": "https://kenney.nl/assets/development-essentials",
+      "type": "asset",
+      "stage": "prototype",
+      "trigger": "使用明确标记 CC0 的资产进行白盒原型、占位 UI 与基础图标，保持最终美术可替换。",
+      "conditions": "原站抓取受限，逐包核对许可文件；不默认第三方素材或付费集合均可随意分发。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "environment"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "官方搜索摘要及作者 itch.io 页面",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "lospec",
+      "name": "Lospec",
+      "url": "https://lospec.com/pixel-art-tutorials",
+      "type": "inspiration",
+      "stage": "research",
+      "trigger": "像素游戏按有限调色板、轮廓与色块组织视觉；可选择具体教程练习。",
+      "conditions": "教程与调色板许可分别确认；非像素风项目不强制应用像素网格。",
+      "domains": [
+        "game",
+        "graphic"
+      ],
+      "game_topics": [
+        "art-direction"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "教程目录检索摘要",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "ink-narrative",
+      "name": "ink Narrative Scripting",
+      "url": "https://www.inklestudios.com/ink/",
+      "type": "tool",
+      "stage": "build",
+      "trigger": "分支叙事通过文本、变量、条件和事件组织；把叙事状态与表现层分离。",
+      "conditions": "环境叙事或无线性对白项目未必需要；引擎集成版本、许可需核验。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "narrative"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "inkle 官方首页",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "unity-audio-mixer",
+      "name": "Unity Audio Mixer",
+      "url": "https://docs.unity3d.com/cn/6000.0/ScriptReference/Audio.AudioMixerSnapshot.html",
+      "type": "inspiration",
+      "stage": "build",
+      "trigger": "将音乐、环境音、动作反馈分组，借混音快照和过渡响应区域及状态变化；先做原生方案。",
+      "conditions": "混音快照不等于完整节拍同步系统；动态分层、循环与过渡须试听实测。",
+      "domains": [
+        "game",
+        "audio"
+      ],
+      "game_topics": [
+        "audio"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "Unity 官方 API 文档及 mixer 文档摘要",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "game-accessibility-guidelines",
+      "name": "Game Accessibility Guidelines",
+      "url": "https://gameaccessibilityguidelines.com/basic/",
+      "type": "inspiration",
+      "stage": "verify",
+      "trigger": "把操作设置、可读性、颜色以外的提示、声音替代信息和可选辅助纳入设计与试玩。",
+      "conditions": "按游戏机制、目标平台与受众选择适用条目，不能仅凭清单声称完全无障碍。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "qa"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "公开行业指南",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "godot-sprite-animation",
+      "name": "Godot 2D Sprite Animation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html",
+      "type": "inspiration",
+      "stage": "build",
+      "trigger": "Godot 项目按 SpriteFrames/AnimatedSprite2D 或 AnimationPlayer 的实际需求管理帧动画。",
+      "conditions": "仅 Godot 任务调用；不要引导 Unity 项目迁移引擎。",
+      "domains": [
+        "game"
+      ],
+      "game_topics": [
+        "unity"
+      ],
+      "source": "game-research-2026-12-02",
+      "source_check": "Godot 官方文档",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "游戏专项来源与任务适配初评，未实际运行",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
@@ -2456,6 +3059,32 @@
         "scrolltide"
       ],
       "notes": "4 new resources; existing Scrolltide merged. Official sources checked; ratings provisional; paid access and reuse restrictions apply."
+    },
+    "game_research_2026_12_02": {
+      "resource_ids": [
+        "unity-official-skills",
+        "unity-2d-workflow",
+        "level-design-book",
+        "modular-kit-design",
+        "celeste-forgiveness",
+        "celeste-level-design-gdc",
+        "nomada-gris-art",
+        "nomada-neva-production",
+        "krita-animation",
+        "aseprite-animation",
+        "spine-animation",
+        "unity-2d-techdemos",
+        "unity-spriteshape-samples",
+        "unity-2d-renderer-samples",
+        "unity-mcp-coplay",
+        "kenney-assets",
+        "lospec",
+        "ink-narrative",
+        "unity-audio-mixer",
+        "game-accessibility-guidelines",
+        "godot-sprite-animation"
+      ],
+      "notes": "21 game resources; source-level evidence only; no Unity execution or video playback. Generic workflows, no private project information."
     }
   }
 }
