@@ -66,3 +66,6 @@ ID / 关联资源 / 适用任务 / 来源 URL / 核查日期 / 证据类型 / �
 日常任务优先读取 packets/ 的一张浓缩卡（DO、DON'T、硬检、自检、条件 TOOL）；卡片汇总研究中的美学与验收要点，不代替完整报告或原始出处。逐项报告继续遵循强制入库模板；只有可迁移且显著有益的新发现才更新卡片。需要证据或专项详情时再调用 --research ID。
  
 经验负样本与真实失败证据按 [anti-patterns.md](anti-patterns.md) 记录；仅有实际证据才能提升实测评级。成品硬检按 [../workflows/hard-checks.md](../workflows/hard-checks.md) 执行。
+
+## 动画艺术与 AI 视频生成（2026-12-02）
+[game/animation-theory.md](game/animation-theory.md) 将传统动画原则、动作周期、节拍、随动与 AI 视频生成/抽帧连通；[resources/animation-theory.md](resources/animation-theory.md) 保存 11 项独立来源报告。游戏动画默认只读浓缩卡，动作设计缺口才展开理论。书籍、文章、摘要与实际测试证据分开。
