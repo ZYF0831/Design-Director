@@ -131,6 +131,33 @@
       "url": "https://github.com/wheresryan22/anatomy",
       "entry": "SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "nomada-gris-art",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "将色彩、插画、动画、音乐作为整体美术语言；先确定视觉母题、对比与情绪变化，再选技术。",
+      "url": "https://www.gamereactor.eu/news/715353/What%2Bdoes%2BGRIS%2Bmean%2BWe%2Btalk%2Bto%2BNomada%2BStudio/"
+    },
+    {
+      "id": "krita-animation",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "以关键姿势、时间轴与洋葱皮检查逐帧手绘动画；分镜头或动作管理内存，输出 PNG 序列并验证透明边缘。",
+      "url": "https://docs.krita.org/en/user_manual/animation.html"
+    },
+    {
+      "id": "lospec",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "像素游戏按有限调色板、轮廓与色块组织视觉；可选择具体教程练习。",
+      "url": "https://lospec.com/pixel-art-tutorials"
     }
   ]
 }
