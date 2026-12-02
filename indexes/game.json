@@ -635,6 +635,42 @@
       "stage": "build",
       "use": "先选完整动作周期再按设计节奏抽帧；需要时做透明背景和去溢色，对照原参考修正边缘。",
       "url": "https://www.ffmpeg.org/ffmpeg-filters.html"
+    },
+    {
+      "id": "excalidraw",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "plan",
+      "use": "早期线框图、关卡路线、脑图、流程图与可编辑手绘白板",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "id": "webgl-fluid",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "有明确液体、烟雾或墨水流动视觉需求时参考 GPU 模拟与渲染",
+      "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"
+    },
+    {
+      "id": "roughjs",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "程序化手绘线条、草图图标和可控纹理轮廓",
+      "url": "https://github.com/rough-stuff/rough"
+    },
+    {
+      "id": "rembg",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "本地批量主体抠图、Alpha 边缘、视频抽帧后的透明资产处理",
+      "url": "https://github.com/danielgatis/rembg"
     }
   ]
 }
