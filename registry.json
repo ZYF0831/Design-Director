@@ -4001,6 +4001,95 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "jakub-interface-skills",
+      "name": "Jakub Krehel Interface Skills",
+      "repository": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills",
+      "type": "catalog",
+      "stage": "review",
+      "trigger": "界面精修、光学对齐、组件状态、分领域可用性审查；按缺口选 better-ui 等子技能",
+      "conditions": "better-interface 全审查会加载7项专项，只在明确完整审查时使用；日常按缺口选单项。MIT；不得自动执行 afk/upskill、修改工作树或安装钩子。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "motion",
+        "typography"
+      ],
+      "source": "design-skills-followup-2026-12-02",
+      "source_check": "README、better-interface/SKILL.md、better-ui/SKILL.md、LICENSE 正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确缺口时调用；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "scroll-world",
+      "name": "Scroll World",
+      "repository": "oso95/scroll-world",
+      "url": "https://github.com/oso95/scroll-world",
+      "type": "skill",
+      "stage": "build",
+      "trigger": "明确需要滚动驱动的连续镜头穿越、预渲染场景串联与沉浸式落地页",
+      "conditions": "预渲染视频而非实时3D；默认 Monid 付费 Seedance 2.0，Higgsfield 生成静图/备选视频，依赖 FFmpeg；费用/额度须实时核对并先授权。可独立借鉴镜头和接缝方法，不自动安装或调用 API。MIT。",
+      "domains": [
+        "web",
+        "motion",
+        "video",
+        "3d"
+      ],
+      "path": "skills/scroll-world",
+      "ref": "main",
+      "source": "design-skills-followup-2026-12-02",
+      "source_check": "README、skills/scroll-world/SKILL.md、LICENSE 正文；blob b4c97cdb7a63d993d45adf87c30cb49eea59a854",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确缺口时调用；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "stitch-skills",
+      "name": "Google Stitch Design Skills",
+      "repository": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "type": "catalog",
+      "stage": "plan",
+      "trigger": "已有 Stitch 环境且明确需要 UI 生成、变体、设计系统同步，或按需提取现有网页 DESIGN.md",
+      "conditions": "目录含多个工作流及相互依赖；默认只选子项。生成/同步须 Stitch MCP、认证、上传及费用授权；本地源码提取可离线；URL 模式另需浏览器/Puppeteer。Apache-2.0。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding",
+        "typography"
+      ],
+      "source": "design-skills-followup-2026-12-02",
+      "source_check": "README、generate-design/SKILL.md、extract-design-md/SKILL.md、LICENSE 正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确缺口时调用；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
@@ -4728,6 +4817,23 @@
         "awesome-design-md"
       ],
       "notes": "5新增、5复核；不以星数作质量评分"
+    },
+    "design_skills_followup_2026_12_02": {
+      "resource_ids": [
+        "jakub-interface-skills",
+        "scroll-world",
+        "stitch-skills"
+      ],
+      "reused": [
+        "ui-ux-pro-max",
+        "taste",
+        "archify",
+        "diagram-design",
+        "hallmark",
+        "website-cloner",
+        "frontend-slides"
+      ],
+      "notes": "7项沿用同日已核报告；3项新增。集合子项仅研究所列具体入口，不单独登记。"
     }
   }
 }
