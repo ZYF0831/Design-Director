@@ -87,7 +87,8 @@
         "leonardo",
         "tldraw",
         "webgl-fluid",
-        "roughjs"
+        "roughjs",
+        "apple-hig-review"
       ]
     },
     {
@@ -179,7 +180,8 @@
         "figma-context-mcp",
         "excalidraw",
         "leonardo",
-        "tldraw"
+        "tldraw",
+        "apple-hig-review"
       ]
     },
     {
@@ -304,7 +306,8 @@
         "tldraw",
         "webgl-fluid",
         "roughjs",
-        "rembg"
+        "rembg",
+        "apple-hig-review"
       ]
     },
     {
@@ -377,7 +380,8 @@
         "ko-design-md",
         "jakub-interface-skills",
         "stitch-skills",
-        "google-design-md"
+        "google-design-md",
+        "apple-hig-review"
       ]
     },
     {
@@ -446,7 +450,8 @@
         "scroll-world",
         "vercel-react-view-transitions",
         "webgl-fluid",
-        "rembg"
+        "rembg",
+        "apple-hig-review"
       ]
     },
     {
@@ -599,7 +604,8 @@
         "excalidraw",
         "webgl-fluid",
         "roughjs",
-        "rembg"
+        "rembg",
+        "apple-hig-review"
       ]
     },
     {
