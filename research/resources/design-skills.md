@@ -8,6 +8,8 @@
 用途：设计系统与产品 UI 规划  
 可复用规则：先把受众、产品类别、交互密度和技术栈转成配色/字体/组件决策，再审查任务适配。  
 限制：不要把推荐搭配当作固定模板；本库配置的 Skill 子目录还需核验。
+复核（2026-12-02）：确认 `.claude/skills/ui-ux-pro-max/SKILL.md`。Python 检索设计系统，master/页面 overrides 与 token 输出；按受众/产品/技术栈检索，先关键可用性再查详细域。已有 DESIGN.md 优先，不全量加载数据表；脚本、许可及结果未实测。  
+证据：具体 SKILL.md blob 64366d50b96911a3d9f29d898371fa4b29d28c3e；静态阅读，不升实测评级。
 
 ## taste
 来源：https://github.com/Leonxlnx/taste-skill  
@@ -15,6 +17,8 @@
 用途：创意网页艺术指导及参考图、浏览器检查  
 可复用规则：先确定一个视觉主张，建立区别于默认模板的构图和视觉层级，制作后对照实际页面。  
 限制：不自动调用图像或外部服务；确认实际 Skill 入口。
+复核（2026-12-02）：确认 `skills/taste-skill/SKILL.md`，2.5.1。业务类别决定视觉方向，真实素材、统一边缘、具体文案、少量有目的高潮，浏览器检验。YAML 含 Stop hook 调用 Node gate.mjs；未经审阅不得启用。先借鉴规则，不强制一屏一段；依赖与许可待核。  
+证据：具体 SKILL.md blob 7dc7a9fed097364515581a28ec45ef955620eede；静态阅读，不升实测评级。
 
 ## impeccable
 来源：https://github.com/pbakaus/impeccable  
@@ -22,6 +26,8 @@
 用途：设计审查与修订；项目上下文及精修命令  
 可复用规则：先明确产品与设计上下文，按具体问题挑一个命令，不重复全页审查。  
 限制：当前上游示例使用 /impeccable 子命令，旧独立路径和命令兼容性待核验。
+复核（2026-12-02）：确认 `.agents/skills/impeccable/SKILL.md`，4.13.0。按说服/体验/操作/阅读决定视觉野心；后两者强调精确克制。真实渲染后批量修复；launcher 可能下载执行二进制，须审阅授权，不默认多套审查。  
+证据：具体 SKILL.md blob 21ade0b11d8cef9f3bd03fcb8f02846e527a7a03；静态阅读，不升实测评级。
 
 ## emil
 来源：https://github.com/emilkowalski/skills  
@@ -29,6 +35,8 @@
 用途：界面工程、动效与交互技能集合  
 可复用规则：优先按问题选具体技能：手势、性能、动效编排或极端数据测试；不全量加载。  
 限制：旧 emil-design-eng 路径及入口未核实。
+复核（2026-12-02）：确认 `skills/emil-design-eng/SKILL.md`。先判动效用途、缓动和速度，响应优先；弹簧适合可打断连续交互，弹窗起点靠近触发器，检查 hover、press、focus、触屏、重复输入。无需照搬上游初次对话响应；未运行。  
+证据：具体 SKILL.md blob 5155a4bf33e99028645dbdad4c049a3d209b1f21；静态阅读，不升实测评级。
 
 ## canvas-design
 来源：https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md  
