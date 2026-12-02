@@ -4209,6 +4209,267 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "google-design-md",
+      "name": "Google DESIGN.md format",
+      "type": "reference",
+      "repository": "google-labs-code/design.md",
+      "url": "https://github.com/google-labs-code/design.md",
+      "stage": "plan",
+      "trigger": "跨 Agent 设计规范、结构化 token 与设计理由、版本差异及规范校验",
+      "conditions": "Apache-2.0 LICENSE 正文已核；CLI 需 Node 等环境，禁止未经授权执行 npx；alpha schema 随版本变动。静态 token 对比不能证明实际界面合规。未运行。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding",
+        "typography"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、docs/spec.md、LICENSE 正文；spec blob fd9ba1d140a789f1e82230b286e4b539cc2ce679",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "astryx",
+      "name": "Astryx",
+      "type": "library",
+      "repository": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "stage": "build",
+      "trigger": "明确采用 React 19+ 的新项目设计系统或组件主题参考",
+      "conditions": "MIT；React 19+ 与版本配套；图表部分仍为 canary。已有 shadcn/Radix 项目不自动迁移，不重复安装多个组件系统；不自动运行 init 或覆盖指令。未运行。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、packages/core/README.md、LICENSE 正文；README blob 8dbd1010e751f17398d4fdbb1139016669937900",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "figma-context-mcp",
+      "name": "Framelink MCP for Figma",
+      "type": "tool",
+      "repository": "GLips/Figma-Context-MCP",
+      "url": "https://github.com/GLips/Figma-Context-MCP",
+      "stage": "build",
+      "trigger": "经授权读取指定 Figma 文件、frame 或 group 的布局及样式上下文",
+      "conditions": "MIT；需 Figma 访问 token 与相应文件权限，Node/MCP 环境和 API 限额待核；秘密仅环境变量，不入库。不要默认发送私密文件、安装 MCP 或授权；未检查完整服务器源码、未运行。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、LICENSE 正文；README blob 9cdbf3d390182517966f54aa5033413f23aebc50",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "type": "tool",
+      "repository": "excalidraw/excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "stage": "plan",
+      "trigger": "早期线框图、关卡路线、脑图、流程图与可编辑手绘白板",
+      "conditions": "MIT；编辑器与云端 Plus 服务分开；嵌入 SDK、协作和资产库各自确认许可与权限。不把手绘效果冒充人工绘制。未生成图或运行。",
+      "domains": [
+        "graphic",
+        "data-viz",
+        "ui-ux",
+        "game"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、LICENSE 正文；README blob e2fc9d03d37e9e33e9dad8b735761541517c3d91",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "leonardo",
+      "name": "Adobe Leonardo",
+      "type": "library",
+      "repository": "adobe/leonardo",
+      "url": "https://github.com/adobe/leonardo",
+      "stage": "plan",
+      "trigger": "按目标对比度生成自适应色阶、浅深主题与语义色",
+      "conditions": "Apache-2.0；固定项目色板或单次对比度检查优先现有工具 qa.py。需要动态主题才引入库；适用 WCAG 文本/非文本规则分别核查，渐变与半透明实际合成后测。未运行。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "branding",
+        "data-viz"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、packages/contrast-colors/README.md、LICENSE 正文；包文档 blob 21f31386083f829d1ada5f47f8c200a21ceed7a5",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "tldraw",
+      "name": "tldraw SDK",
+      "type": "library",
+      "repository": "tldraw/tldraw",
+      "url": "https://github.com/tldraw/tldraw",
+      "stage": "build",
+      "trigger": "需要自定义交互画布应用、节点工具、协作或画布 Agent 时参考",
+      "conditions": "SDK 默认许可仅允许开发环境，不允许生产部署；试用/商业或其他单独许可按实际协议，不能把 MIT Starter Kits 当 SDK 许可。默认不作生产候选；不规避 key、授权或水印。未运行。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "data-viz"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、LICENSE.md 正文；许可 blob 346511b1cc5338abdca005a4c5cb49eec183f483",
+      "auto_execute": false,
+      "rating": {
+        "tier": "B",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "webgl-fluid",
+      "name": "WebGL Fluid Simulation",
+      "type": "library",
+      "repository": "PavelDoGreat/WebGL-Fluid-Simulation",
+      "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+      "stage": "build",
+      "trigger": "有明确液体、烟雾或墨水流动视觉需求时参考 GPU 模拟与渲染",
+      "conditions": "MIT；示例包含推广/UI 与外部链接逻辑，不整体复制；只审阅所需模拟模块。GPU、移动端、低性能/减弱动效需实测，不能自动移植或宣称真实物理。未运行。",
+      "domains": [
+        "web",
+        "motion",
+        "graphic",
+        "game",
+        "3d"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、script.js、LICENSE 正文；源码 blob d0db5af6bac342d9eb00205435d8b8997ebee815",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "roughjs",
+      "name": "Rough.js",
+      "type": "library",
+      "repository": "rough-stuff/rough",
+      "url": "https://github.com/rough-stuff/rough",
+      "stage": "build",
+      "trigger": "程序化手绘线条、草图图标和可控纹理轮廓",
+      "conditions": "MIT；原生 SVG 足够就不用额外库；高密度线条和噪点可能降低可读性。实际尺寸、导出和一致性待验证。未运行。",
+      "domains": [
+        "graphic",
+        "data-viz",
+        "web",
+        "game"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、src/core.ts、LICENSE 正文；源码 blob 3c4d6cbb03488f62db69526e95fa4f1dee40bf6e",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "rembg",
+      "name": "rembg",
+      "type": "tool",
+      "repository": "danielgatis/rembg",
+      "url": "https://github.com/danielgatis/rembg",
+      "stage": "build",
+      "trigger": "本地批量主体抠图、Alpha 边缘、视频抽帧后的透明资产处理",
+      "conditions": "MIT 仅代码许可，各模型权重另核；README 现列 Python 3.11–3.13、CPU/GPU 后端，首次可能下载权重；有云端 API 可选项，默认仅本地且不自动外发或付费。不强制安装，不声称所有主体都能完美抠图。未运行。",
+      "domains": [
+        "graphic",
+        "game",
+        "motion",
+        "video"
+      ],
+      "source": "design-studio-2026-12-03",
+      "source_check": "README、LICENSE.txt 正文；README blob 3967403693ff11e146a68208ffd0fb2bccac32be",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项价值与适用性初评，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
     }
   ],
   "recent_design": {
@@ -4978,6 +5239,31 @@
         "stitch-skills"
       ],
       "notes": "10个榜单仓库去重：2个新仓库方向，补现行Superdesign Skill及Vercel子技能；旧 Superdesign仅历史参考。"
+    },
+    "design_studio_2026_12_03": {
+      "resource_ids": [
+        "google-design-md",
+        "astryx",
+        "figma-context-mcp",
+        "excalidraw",
+        "leonardo",
+        "tldraw",
+        "webgl-fluid",
+        "roughjs",
+        "rembg"
+      ],
+      "reused": [
+        "hallmark",
+        "frontend-design",
+        "impeccable",
+        "ui-ux-pro-max",
+        "stitch-skills",
+        "shadcn",
+        "tailwind",
+        "magic-ui",
+        "lucide"
+      ],
+      "notes": "9个新方向；规范区别于案例，画布许可、资产抠图及程序化效果按需。"
     }
   }
 }
