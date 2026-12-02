@@ -1640,6 +1640,210 @@
       "heading": "aiwritex",
       "evidence": "README 16da49bb98e7fbea7a7eefee03ec79f78fdffa93",
       "source": "https://github.com/iniwap/AIWriteX"
+    },
+    "openstax-gestalt": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "openstax-gestalt",
+      "evidence": "教材§5.6正文检索结果",
+      "source": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception"
+    },
+    "getty-design-principles": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "getty-design-principles",
+      "evidence": "单页PDF文本与截图均核",
+      "source": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+    },
+    "w3c-css-color4": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "w3c-css-color4",
+      "evidence": "2026-11-03候选推荐草案 §9.2检索正文",
+      "source": "https://www.w3.org/TR/2026/CRD-css-color-4-20261103/"
+    },
+    "icc-color-management": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "icc-color-management",
+      "evidence": "ICC FAQ检索正文",
+      "source": "https://www.color.org/faqs/"
+    },
+    "icc-profile-registry": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "icc-profile-registry",
+      "evidence": "注册表正文检索",
+      "source": "https://registry.color.org/profile-registry/"
+    },
+    "wcag22": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "wcag22",
+      "evidence": "官方2024-12-12推荐正文入口",
+      "source": "https://www.w3.org/TR/WCAG22/"
+    },
+    "smarthistory-visual-analysis": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "smarthistory-visual-analysis",
+      "evidence": "教育文章正文检索",
+      "source": "https://smarthistory.org/introduction-to-art-historical-analysis"
+    },
+    "smarthistory-iconography": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "smarthistory-iconography",
+      "evidence": "教育文章正文检索",
+      "source": "https://smarthistory.org/introduction-iconographic-analysis/"
+    },
+    "sep-peirce-signs": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "sep-peirce-signs",
+      "evidence": "百科第3.4节及2024归档相关段落检索",
+      "source": "https://plato.stanford.edu/entries/peirce-semiotics/"
+    },
+    "met-art-timeline": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "met-art-timeline",
+      "evidence": "博物馆项目介绍正文",
+      "source": "https://www.metmuseum.org/met-publications/heilbrunn-timeline-of-art-history"
+    },
+    "vam-arts-crafts": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "vam-arts-crafts",
+      "evidence": "博物馆2026-12-01文章检索正文",
+      "source": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction"
+    },
+    "vam-art-nouveau": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "vam-art-nouveau",
+      "evidence": "博物馆2025-02-25文章检索正文",
+      "source": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style"
+    },
+    "design-council-diamond": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "design-council-diamond",
+      "evidence": "官方页面 Discover/Define/Develop/Deliver 段落",
+      "source": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    "govuk-user-research": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "govuk-user-research",
+      "evidence": "官方手册章节目录及方法说明",
+      "source": "https://www.gov.uk/service-manual/user-research"
+    },
+    "fefco-box-code": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "fefco-box-code",
+      "evidence": "官方代码介绍及12版说明",
+      "source": "https://www.fefco.org/technical-information/fefco-code"
+    },
+    "adobe-print-bleed": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "adobe-print-bleed",
+      "evidence": "官方2026-10-25文档正文检索",
+      "source": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/add-printers-marks-and-bleeds.html"
+    },
+    "adobe-pdf-output": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "adobe-pdf-output",
+      "evidence": "官方2026-10-25文档正文检索",
+      "source": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
+    },
+    "gs1-barcode-quality": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "gs1-barcode-quality",
+      "evidence": "官方2024-08-30说明",
+      "source": "https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes"
+    },
+    "music-theory-lessons": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "music-theory-lessons",
+      "evidence": "公开课程目录正文",
+      "source": "https://www.musictheory.net/lessons"
+    },
+    "ableton-learning-music": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "ableton-learning-music",
+      "evidence": "官方课程目录及入门正文",
+      "source": "https://learningmusic.ableton.com/"
+    },
+    "ableton-learning-synths": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "ableton-learning-synths",
+      "evidence": "官方课目与配方检索",
+      "source": "https://learningsynths.ableton.com/en/get-started"
+    },
+    "audacity-loudness": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "audacity-loudness",
+      "evidence": "官方手册正文检索",
+      "source": "https://www.audacityteam.org/manual/effects/volume-and-compression/loudness-normalisation/"
+    },
+    "w3c-clreq": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "w3c-clreq",
+      "evidence": "官方§6、§7相关正文检索",
+      "source": "https://www.w3.org/TR/clreq/"
+    },
+    "fontforge-tutorial": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "fontforge-tutorial",
+      "evidence": "官方教程目录与字形创建正文",
+      "source": "https://fontforge.org/docs/tutorial.html"
+    },
+    "umn-human-dimensioning": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "umn-human-dimensioning",
+      "evidence": "大学实验室研究范围正文",
+      "source": "https://design.umn.edu/human-dimensioning-lab"
+    },
+    "freecad-features": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "freecad-features",
+      "evidence": "官方功能页面正文",
+      "source": "https://www.freecad.org/features"
+    },
+    "institute-of-making-materials": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "institute-of-making-materials",
+      "evidence": "材料集合页面正文",
+      "source": "https://www.instituteofmaking.org.uk/materials-library/selections/everyday"
+    },
+    "cpsc-toy-safety": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "cpsc-toy-safety",
+      "evidence": "官方FAQ含填充玩具条款及小零件要求",
+      "source": "https://www.cpsc.gov/FAQ/Toy-Safety"
+    },
+    "adobe-photo-exposure": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "adobe-photo-exposure",
+      "evidence": "官方指南正文检索",
+      "source": "https://www.adobe.com/creativecloud/photography/hub/guides/camera-exposure-camera-settings.html"
+    },
+    "depauw-film-analysis": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "depauw-film-analysis",
+      "evidence": "大学图书馆对Yale六部分术语的说明",
+      "source": "https://libguides.depauw.edu/c.php?g=1302554&p=9691261"
+    },
+    "smithsonian-exhibition-access": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "smithsonian-exhibition-access",
+      "evidence": "WBDG官方指南入口及适用范围",
+      "source": "https://www.wbdg.org/ffc/smithsonian-guidelines-for-accessible-exhibition-design"
+    },
+    "openstax-positioning": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "openstax-positioning",
+      "evidence": "教材§5.6正文检索",
+      "source": "https://openstax.org/books/principles-marketing/pages/5-6-product-positioning"
+    },
+    "openstax-branding": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "openstax-branding",
+      "evidence": "教材§9.5正文检索",
+      "source": "https://openstax.org/books/principles-marketing/pages/9-5-branding-and-brand-development"
+    },
+    "wilke-dataviz": {
+      "file": "research/resources/design-foundations.md",
+      "heading": "wilke-dataviz",
+      "evidence": "作者手稿主页、量值与不确定性章节正文",
+      "source": "https://clauswilke.com/dataviz/"
     }
   }
 }
