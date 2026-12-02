@@ -162,6 +162,39 @@
       "url": "https://github.com/slidevjs/slidev",
       "entry": "skills/slidev/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "archify",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "交互架构图、流程图、时序图、单页解释",
+      "url": "https://github.com/tt-a1i/archify",
+      "entry": "archify/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "diagram-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "编辑设计风信息图与出版级关系图",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "entry": "skills/diagram-design/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "frontend-slides",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "HTML 网页幻灯片、离线网页演示或 PPT 转网页",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "entry": "SKILL.md",
+      "ref": "main"
     }
   ]
 }
