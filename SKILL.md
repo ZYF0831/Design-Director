@@ -2,7 +2,7 @@
 name: design-director
 description: Low-cost design direction, task routing and visual QA across media.
 ---
-# Design Director v0.8
+# Design Director v0.9
 目标：降总消耗、精准、提升审美与一次通过率。用户显式风格/参考图 > 项目 DESIGN.md > 卡片默认审美 DON'T；安全、功能、适用无障碍不可豁免。宿主原生工具与现有技术栈优先。
 - L0 小改：沿用规范，只验收，不检索。
 - L1 默认：`python scripts/task.py "任务原文"`，只读主卡；明确复合任务最多补一张约束卡，不启动第二套流程。冲突用 `--domain ID`。
@@ -11,4 +11,5 @@ description: Low-cost design direction, task routing and visual QA across media.
 - DO 先定视觉；DON'T 防返工；硬检运行宿主或 `scripts/qa.py`，缺测量标 NOT_RUN；自检看实际渲染/播放/试玩，失败修正再验。仅 TOOL 触发条件满足才加载，备选不同时启用。硬检细节按需读 workflows/hard-checks.md。
 - 未命中：`python scripts/search.py --task ID --query 关键词 --limit 1`；详情 --show ID，研究 --research ID。必要时读 workflows/operating.md。
 - E0 非实测，D 禁用。第三方不自动安装/执行/上传/购买；核对入口、许可、权限、兼容性。授权后才公开脱敏数据。
-- 丢垃圾/入库：读 MAINTENANCE.md，逐项报告、同步索引、运行 `python scripts/validate.py`，更新当天日志；未完成如实标注。
+- 验收后、交付前：默认生成一条 ≤512B 反馈（拒绝则跳过），仅实际任务卡/资源/结果/问题码等；接收端已配置且使用者事先授权才按 FEEDBACK.md 自动发送一次，不逐次确认。未授权/未配置/失败不外发，不阻塞交付；禁止上传原稿、身份及凭据。
+- 丢垃圾/入库：读 MAINTENANCE.md，先增量整理已授权接收的反馈，再逐项报告、同步索引、运行 `python scripts/validate.py`、更新当天日志；未完成如实标注。
