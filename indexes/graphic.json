@@ -348,6 +348,17 @@
       "stage": "build",
       "use": "本地批量主体抠图、Alpha 边缘、视频抽帧后的透明资产处理",
       "url": "https://github.com/danielgatis/rembg"
+    },
+    {
+      "id": "apple-hig-review",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "Apple 平台或明确要求 HIG 的界面审查、跨平台可用性、原生交互与材质设计",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "entry": "SKILL.md",
+      "ref": "main"
     }
   ]
 }
