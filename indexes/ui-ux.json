@@ -99,7 +99,9 @@
       "type": "catalog",
       "stage": "verify",
       "use": "界面规范与无障碍",
-      "url": "https://github.com/vercel-labs/agent-skills"
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "entry": "skills/web-design-guidelines/SKILL.md",
+      "ref": "main"
     },
     {
       "id": "impeccable",
@@ -634,6 +636,46 @@
       "stage": "plan",
       "use": "已有 Stitch 环境且明确需要 UI 生成、变体、设计系统同步，或按需提取现有网页 DESIGN.md",
       "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "id": "superdesign-legacy",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "research",
+      "use": "历史 IDE 内并排 UI 草案与分支迭代的设计方法参考",
+      "url": "https://github.com/superdesigndev/superdesign"
+    },
+    {
+      "id": "superdesign-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "确需多方案视觉探索、共享画布、现有设计系统提取或跨会话草案迭代",
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "entry": "skills/superdesign/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "21st-mcp",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "确需外部组件搜索/取码或用户指定 21st MCP；现有组件不足时调用",
+      "url": "https://github.com/21st-dev/magic-mcp"
+    },
+    {
+      "id": "vercel-react-view-transitions",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "React 路由、共享元素、状态变化及列表重排需要有意义的原生过渡",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "entry": "skills/react-view-transitions/SKILL.md",
+      "ref": "main"
     }
   ]
 }
