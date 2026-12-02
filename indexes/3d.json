@@ -173,6 +173,15 @@
       "url": "https://github.com/oso95/scroll-world",
       "entry": "skills/scroll-world/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "webgl-fluid",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "有明确液体、烟雾或墨水流动视觉需求时参考 GPU 模拟与渲染",
+      "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"
     }
   ]
 }
