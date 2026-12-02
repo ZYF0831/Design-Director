@@ -49,4 +49,6 @@
 
 - 独立设计工作室清单：18项中9项重复、9项新增（google-design-md、astryx、figma-context-mcp、excalidraw、leonardo、tldraw、webgl-fluid、roughjs、rembg）；逐项核对 README、重点规范/源码及 LICENSE。tldraw SDK 默认许可禁止生产部署，rembg 权重及云端服务另核；Google DESIGN.md alpha 规范与品牌案例目录区分。正式资源 186、研究映射 251；保持 v0.8，不执行上游。
 
+- 新增 Apple HIG Review（dickwu/apple-design-skill）：主入口、重点参考、许可正文核对，123个HIG网页+1份策划指南而非官方128页PDF；与已有 Emil apple-design 同名区别，平台专属规则按需，HIG原文不在MIT范围。正式资源 187、研究映射 252；v0.8、默认任务卡不变，未运行。
+
 后续维护：新日期有实际变动才新增日期章节；当天有后续变动则合并到已有章节，不重复创建版本。
