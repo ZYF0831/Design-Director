@@ -728,6 +728,33 @@
       "url": "https://github.com/dickwu/apple-design-skill",
       "entry": "SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "w3c-css-color4",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "OKLCH、色彩空间和色域",
+      "url": "https://www.w3.org/TR/2026/CRD-css-color-4-20261103/"
+    },
+    {
+      "id": "wcag22",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "网页无障碍成功准则",
+      "url": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "w3c-clreq",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "中文禁则、标点、版心、竖排与混排",
+      "url": "https://www.w3.org/TR/clreq/"
     }
   ]
 }

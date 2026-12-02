@@ -37,6 +37,42 @@
       "stage": "research",
       "use": "按任务查 manifest、INDEX、ATTRIBUTION 与隔离记录，再定位原作者仓库。",
       "url": "https://github.com/gptnius/skills-library"
+    },
+    {
+      "id": "music-theory-lessons",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "乐理、音程、节拍、调式、和弦与声部",
+      "url": "https://www.musictheory.net/lessons"
+    },
+    {
+      "id": "ableton-learning-music",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "音乐创作节奏、旋律、五声、段落与配器基础",
+      "url": "https://learningmusic.ableton.com/"
+    },
+    {
+      "id": "ableton-learning-synths",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "合成器振荡器、包络、滤波及调制",
+      "url": "https://learningsynths.ableton.com/en/get-started"
+    },
+    {
+      "id": "audacity-loudness",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "响度标准化与音轨一致性",
+      "url": "https://www.audacityteam.org/manual/effects/volume-and-compression/loudness-normalisation/"
     }
   ]
 }

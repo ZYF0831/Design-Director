@@ -187,6 +187,42 @@
       "stage": "build",
       "use": "本地批量主体抠图、Alpha 边缘、视频抽帧后的透明资产处理",
       "url": "https://github.com/danielgatis/rembg"
+    },
+    {
+      "id": "icc-color-management",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "色彩管理与ICC配置",
+      "url": "https://www.color.org/faqs/"
+    },
+    {
+      "id": "audacity-loudness",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "响度标准化与音轨一致性",
+      "url": "https://www.audacityteam.org/manual/effects/volume-and-compression/loudness-normalisation/"
+    },
+    {
+      "id": "adobe-photo-exposure",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "摄影曝光、光圈、快门与感光设定",
+      "url": "https://www.adobe.com/creativecloud/photography/hub/guides/camera-exposure-camera-settings.html"
+    },
+    {
+      "id": "depauw-film-analysis",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "场面调度、摄影、剪辑、声音分析",
+      "url": "https://libguides.depauw.edu/c.php?g=1302554&p=9691261"
     }
   ]
 }

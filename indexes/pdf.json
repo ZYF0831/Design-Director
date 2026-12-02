@@ -322,6 +322,51 @@
       "stage": "plan",
       "use": "技术与事实性文档的写作规则",
       "url": "https://github.com/yzhao062/agent-style"
+    },
+    {
+      "id": "icc-color-management",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "色彩管理与ICC配置",
+      "url": "https://www.color.org/faqs/"
+    },
+    {
+      "id": "icc-profile-registry",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "标准印刷条件与ICC配置查找",
+      "url": "https://registry.color.org/profile-registry/"
+    },
+    {
+      "id": "adobe-print-bleed",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "出血、裁切与套准标记",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/add-printers-marks-and-bleeds.html"
+    },
+    {
+      "id": "adobe-pdf-output",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "PDF出血、标记与输出颜色",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
+    },
+    {
+      "id": "w3c-clreq",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "中文禁则、标点、版心、竖排与混排",
+      "url": "https://www.w3.org/TR/clreq/"
     }
   ]
 }

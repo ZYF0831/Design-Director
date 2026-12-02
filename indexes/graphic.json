@@ -568,6 +568,159 @@
       "stage": "research",
       "use": "内容生产系统与排版工作流参考",
       "url": "https://github.com/iniwap/AIWriteX"
+    },
+    {
+      "id": "openstax-gestalt",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "分组、图底、连续性与知觉语境",
+      "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception"
+    },
+    {
+      "id": "getty-design-principles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "构成、均衡、比例、重复和节奏",
+      "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+    },
+    {
+      "id": "w3c-css-color4",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "OKLCH、色彩空间和色域",
+      "url": "https://www.w3.org/TR/2026/CRD-css-color-4-20261103/"
+    },
+    {
+      "id": "icc-color-management",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "色彩管理与ICC配置",
+      "url": "https://www.color.org/faqs/"
+    },
+    {
+      "id": "smarthistory-visual-analysis",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "形式分析、构图与空间",
+      "url": "https://smarthistory.org/introduction-to-art-historical-analysis"
+    },
+    {
+      "id": "smarthistory-iconography",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "图像志、文化符号与语境",
+      "url": "https://smarthistory.org/introduction-iconographic-analysis/"
+    },
+    {
+      "id": "met-art-timeline",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "按年代地域与主题的艺术史查证",
+      "url": "https://www.metmuseum.org/met-publications/heilbrunn-timeline-of-art-history"
+    },
+    {
+      "id": "vam-arts-crafts",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "工艺美术运动的制造与社会背景",
+      "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction"
+    },
+    {
+      "id": "vam-art-nouveau",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "新艺术跨地域形态与结构装饰",
+      "url": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style"
+    },
+    {
+      "id": "adobe-print-bleed",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "出血、裁切与套准标记",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/add-printers-marks-and-bleeds.html"
+    },
+    {
+      "id": "adobe-pdf-output",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "PDF出血、标记与输出颜色",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
+    },
+    {
+      "id": "gs1-barcode-quality",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "条码尺寸静区、印刷对比与扫描",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes"
+    },
+    {
+      "id": "w3c-clreq",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "中文禁则、标点、版心、竖排与混排",
+      "url": "https://www.w3.org/TR/clreq/"
+    },
+    {
+      "id": "fontforge-tutorial",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "轮廓、字形、度量与字体工程",
+      "url": "https://fontforge.org/docs/tutorial.html"
+    },
+    {
+      "id": "institute-of-making-materials",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "日常材料、触感与CMF参考",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/selections/everyday"
+    },
+    {
+      "id": "cpsc-toy-safety",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "毛绒与儿童玩具安全核查",
+      "url": "https://www.cpsc.gov/FAQ/Toy-Safety"
+    },
+    {
+      "id": "adobe-photo-exposure",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "摄影曝光、光圈、快门与感光设定",
+      "url": "https://www.adobe.com/creativecloud/photography/hub/guides/camera-exposure-camera-settings.html"
     }
   ]
 }

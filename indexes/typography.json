@@ -149,6 +149,33 @@
       "url": "https://github.com/dickwu/apple-design-skill",
       "entry": "SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "getty-design-principles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "构成、均衡、比例、重复和节奏",
+      "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+    },
+    {
+      "id": "w3c-clreq",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "中文禁则、标点、版心、竖排与混排",
+      "url": "https://www.w3.org/TR/clreq/"
+    },
+    {
+      "id": "fontforge-tutorial",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "轮廓、字形、度量与字体工程",
+      "url": "https://fontforge.org/docs/tutorial.html"
     }
   ]
 }

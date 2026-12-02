@@ -11,3 +11,12 @@ DON'T：禁无目的混用字体、紧贴行距、假粗体。
 TOOL：需字体搭配参考 -> fonts-in-use
 备选（非同时加载）：noto-cjk
 深化：research/editorial.md
+
+## chinese-type
+关键词：中文字体设计、汉字字体、字形设计、字体制作、汉字字形
+DO：先字面、中宫、重心、笔画与部件语法；混排对齐光学高度，按地区处理禁则。
+DON'T：禁拉伸汉字、缺字、乱拆标点数字。
+硬检：检查字形映射、轮廓、嵌入与许可。
+自检：长文、复杂字、标题小尺寸试排。
+备选（非同时加载）：w3c-clreq
+深化：research/foundations/chinese-type.md

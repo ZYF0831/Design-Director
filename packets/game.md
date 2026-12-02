@@ -69,4 +69,14 @@ DON'T：禁循环爆音、效果遮盖交互、无音量选项。
 硬检：引擎/音频工具查削波、分组、循环点。
 自检：实机试听转场、音量与静音。
 TOOL：需 Unity 音频混音 -> unity-audio-mixer
-深化：research/game/production.md
+深化：research/foundations/audio.md
+
+## game-level
+关键词：关卡设计、谜题设计、解谜机制、关卡拓扑、关卡白盒
+DO：按机制与学习目标组织教学、练习、组合；先画拓扑和谜题状态，再实参白盒。
+DON'T：禁不可达、软锁及无意义支路。
+硬检：引擎测跳距、重置、检查点及可解性。
+自检：新手实玩查引导、节奏与反馈。
+TOOL：需完整关卡空间方法 -> level-design-book
+备选（非同时加载）：gamedev-puzzle
+深化：research/foundations/game-level.md

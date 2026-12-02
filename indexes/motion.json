@@ -532,6 +532,15 @@
       "url": "https://github.com/dickwu/apple-design-skill",
       "entry": "SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "depauw-film-analysis",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "场面调度、摄影、剪辑、声音分析",
+      "url": "https://libguides.depauw.edu/c.php?g=1302554&p=9691261"
     }
   ]
 }

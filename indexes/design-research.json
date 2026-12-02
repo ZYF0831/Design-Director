@@ -1,0 +1,125 @@
+{
+  "domain": "design-research",
+  "label": "设计调研",
+  "resources": [
+    {
+      "id": "wcag22",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "网页无障碍成功准则",
+      "url": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "design-council-diamond",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "发散收敛与设计验证",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "govuk-user-research",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "招募、观察、访谈与可用性研究",
+      "url": "https://www.gov.uk/service-manual/user-research"
+    },
+    {
+      "id": "umn-human-dimensioning",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "人体测量与包容性产品设计",
+      "url": "https://design.umn.edu/human-dimensioning-lab"
+    },
+    {
+      "id": "smithsonian-exhibition-access",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "可达展览与现场验证",
+      "url": "https://www.wbdg.org/ffc/smithsonian-guidelines-for-accessible-exhibition-design"
+    },
+    {
+      "id": "openstax-positioning",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "市场细分、受众与定位陈述",
+      "url": "https://openstax.org/books/principles-marketing/pages/5-6-product-positioning"
+    },
+    {
+      "id": "wilke-dataviz",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "统计图形选型、量值与不确定性",
+      "url": "https://clauswilke.com/dataviz/"
+    },
+    {
+      "id": "excalidraw",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "plan",
+      "use": "早期线框图、关卡路线、脑图、流程图与可编辑手绘白板",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "id": "tldraw",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "需要自定义交互画布应用、节点工具、协作或画布 Agent 时参考",
+      "url": "https://github.com/tldraw/tldraw"
+    },
+    {
+      "id": "penpot",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "prototype",
+      "use": "独立原型和设计协作",
+      "url": "https://github.com/penpot/penpot"
+    },
+    {
+      "id": "playwright",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "verify",
+      "use": "浏览器验收与交互测试",
+      "url": "https://github.com/microsoft/playwright"
+    },
+    {
+      "id": "owl-inclusive-design",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "在任务涉及复杂信息、错误反馈、辅助设置时选择具体主题；以真实用户任务和平台测试检验。",
+      "url": "https://github.com/Owl-Listener/inclusive-design-skills"
+    },
+    {
+      "id": "diagram-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "编辑设计风信息图与出版级关系图",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "entry": "skills/diagram-design/SKILL.md",
+      "ref": "main"
+    }
+  ]
+}

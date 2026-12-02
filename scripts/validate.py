@@ -96,7 +96,7 @@ def main():
         local_file("scripts/qa.py")
         local_file("workflows/hard-checks.md")
         check_routes(data)
-        test = load(ROOT / "tests" / "routing-holdout.json")["cases"]
+        test = load(ROOT / "tests" / "routing-holdout.json")["cases"] + load(ROOT / "tests" / "foundations-routing.json")["cases"]
         failures = []
         lengths = []
         for prompt, expected in test:

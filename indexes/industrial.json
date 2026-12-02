@@ -1,0 +1,136 @@
+{
+  "domain": "industrial",
+  "label": "工业与实体产品设计",
+  "resources": [
+    {
+      "id": "icc-color-management",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "色彩管理与ICC配置",
+      "url": "https://www.color.org/faqs/"
+    },
+    {
+      "id": "vam-arts-crafts",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "工艺美术运动的制造与社会背景",
+      "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction"
+    },
+    {
+      "id": "design-council-diamond",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "发散收敛与设计验证",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "govuk-user-research",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "招募、观察、访谈与可用性研究",
+      "url": "https://www.gov.uk/service-manual/user-research"
+    },
+    {
+      "id": "fefco-box-code",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "瓦楞包装结构分类和代码",
+      "url": "https://www.fefco.org/technical-information/fefco-code"
+    },
+    {
+      "id": "umn-human-dimensioning",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "人体测量与包容性产品设计",
+      "url": "https://design.umn.edu/human-dimensioning-lab"
+    },
+    {
+      "id": "freecad-features",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "参数化CAD、约束草图、真实单位与输出",
+      "url": "https://www.freecad.org/features"
+    },
+    {
+      "id": "institute-of-making-materials",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "日常材料、触感与CMF参考",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/selections/everyday"
+    },
+    {
+      "id": "cpsc-toy-safety",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "毛绒与儿童玩具安全核查",
+      "url": "https://www.cpsc.gov/FAQ/Toy-Safety"
+    },
+    {
+      "id": "blender-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "3d",
+      "use": "Blender 建模、材质、骨骼、动画、导出；从 blender-core 路由",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "entry": "skills/blender-core/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "blender-mcp",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "3d",
+      "use": "经授权控制 Blender；需要本地 Blender 和 MCP 服务，禁止未经审阅执行远程脚本",
+      "url": "https://github.com/ahujasid/mcp-for-blender"
+    },
+    {
+      "id": "anatomy",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "3d",
+      "use": "技术结构、等距 SVG 插画及可交互拆解演示",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "spline",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "web-tool",
+      "stage": "3d",
+      "use": "浏览器交互式三维场景、网页三维视觉和动画",
+      "url": "https://spline.design/"
+    },
+    {
+      "id": "excalidraw",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "plan",
+      "use": "早期线框图、关卡路线、脑图、流程图与可编辑手绘白板",
+      "url": "https://github.com/excalidraw/excalidraw"
+    }
+  ]
+}

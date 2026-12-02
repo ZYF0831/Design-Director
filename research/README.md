@@ -69,3 +69,6 @@ ID / 关联资源 / 适用任务 / 来源 URL / 核查日期 / 证据类型 / �
 
 ## 动画艺术与 AI 视频生成（2026-12-02）
 [game/animation-theory.md](game/animation-theory.md) 将传统动画原则、动作周期、节拍、随动与 AI 视频生成/抽帧连通；[resources/animation-theory.md](resources/animation-theory.md) 保存 11 项独立来源报告。游戏动画默认只读浓缩卡，动作设计缺口才展开理论。书籍、文章、摘要与实际测试证据分开。
+
+## 设计学科基础层（2026-12-03）
+[20份基础模块](foundations/README.md)；[34项独立来源报告](resources/design-foundations.md)。从实际任务卡 L2 的 detail 路径读对应模块，禁止默认全读。覆盖本轮明确列出的能力缺口；章节深度、法规适用、专业生产和实际作品验证按需继续。

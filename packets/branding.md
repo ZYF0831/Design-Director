@@ -21,3 +21,12 @@ DON'T：禁缩小不可辨、仅靠色彩、无关细节。
 TOOL：需 SVG 标志探索 -> logo-designer
 备选（非同时加载）：canvas-design
 深化：research/editorial.md
+
+## brand-strategy
+关键词：品牌策略、品牌定位、品牌命名、品牌架构、品牌传播
+DO：从受众、品类、利益、差异及可信证据定义定位；建立语气、架构和跨媒介识别。
+DON'T：禁只做Logo、虚构领先和商标保证。
+硬检：核对证据、命名与权利。
+自检：实样辨识及用户理解。
+备选（非同时加载）：openstax-positioning
+深化：research/foundations/brand-strategy.md

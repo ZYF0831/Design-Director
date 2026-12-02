@@ -11,3 +11,12 @@ DON'T：禁网页卡片化、孤行、贴边正文。
 TOOL：缺少 PDF 排版引擎 -> typst
 备选（非同时加载）：the-grid-system
 深化：research/editorial.md
+
+## print-editorial
+关键词：印前检查、印刷设计、书籍装帧、印刷工艺、出版设计
+DO：问印厂成品、纸张、装订、ICC、出血与PDF要求；网格试排，独立工艺版。
+DON'T：禁统一出血假设、盲转CMYK、低清图。
+硬检：预检页盒/字体/有效PPI/分色与叠印。
+自检：逐页和实际样张检查。
+备选（非同时加载）：adobe-pdf-output
+深化：research/foundations/print-editorial.md

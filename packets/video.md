@@ -11,3 +11,12 @@ DON'T：禁无叙事目的的快切、特效堆砌、遮挡字幕。
 TOOL：需镜头规划 -> video-shotcraft
 备选（非同时加载）：hyperframes
 深化：workflows/media.md
+
+## photography-film
+关键词：摄影、摄影布光、影视美学、电影镜头、镜头语言
+DO：确定事件、景别、视点与光色；先曝光/白平衡，再按叙事节拍剪辑和声音。
+DON'T：禁无意跳轴、过曝、色彩漂移及特效堆叠。
+硬检：核查分辨率、帧率、色彩空间和音轨。
+自检：实际播放查连续性及音画。
+备选（非同时加载）：adobe-photo-exposure
+深化：research/foundations/photography-film.md

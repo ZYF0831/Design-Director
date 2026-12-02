@@ -1,0 +1,177 @@
+{
+  "domain": "foundation",
+  "label": "设计基础理论",
+  "resources": [
+    {
+      "id": "openstax-gestalt",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "分组、图底、连续性与知觉语境",
+      "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception"
+    },
+    {
+      "id": "getty-design-principles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "构成、均衡、比例、重复和节奏",
+      "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+    },
+    {
+      "id": "w3c-css-color4",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "OKLCH、色彩空间和色域",
+      "url": "https://www.w3.org/TR/2026/CRD-css-color-4-20261103/"
+    },
+    {
+      "id": "icc-color-management",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "色彩管理与ICC配置",
+      "url": "https://www.color.org/faqs/"
+    },
+    {
+      "id": "icc-profile-registry",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "标准印刷条件与ICC配置查找",
+      "url": "https://registry.color.org/profile-registry/"
+    },
+    {
+      "id": "wcag22",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "网页无障碍成功准则",
+      "url": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "smarthistory-visual-analysis",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "形式分析、构图与空间",
+      "url": "https://smarthistory.org/introduction-to-art-historical-analysis"
+    },
+    {
+      "id": "smarthistory-iconography",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "图像志、文化符号与语境",
+      "url": "https://smarthistory.org/introduction-iconographic-analysis/"
+    },
+    {
+      "id": "sep-peirce-signs",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "符号学的像似、指示、象征",
+      "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+    },
+    {
+      "id": "met-art-timeline",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "按年代地域与主题的艺术史查证",
+      "url": "https://www.metmuseum.org/met-publications/heilbrunn-timeline-of-art-history"
+    },
+    {
+      "id": "vam-arts-crafts",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "工艺美术运动的制造与社会背景",
+      "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction"
+    },
+    {
+      "id": "vam-art-nouveau",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "新艺术跨地域形态与结构装饰",
+      "url": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style"
+    },
+    {
+      "id": "design-council-diamond",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "发散收敛与设计验证",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "govuk-user-research",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "招募、观察、访谈与可用性研究",
+      "url": "https://www.gov.uk/service-manual/user-research"
+    },
+    {
+      "id": "the-grid-system",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "网格、基线、版式组织的文章、教程与资料",
+      "url": "https://www.thegridsystem.org/archive/"
+    },
+    {
+      "id": "fonts-in-use",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "真实书籍、杂志、海报和品牌字体应用；优先参考字体搭配与信息层级",
+      "url": "https://fontsinuse.com/"
+    },
+    {
+      "id": "design-reviewed",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "历史平面设计档案、瑞士风格、海报与出版物",
+      "url": "https://designreviewed.com/"
+    },
+    {
+      "id": "oklch-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "感知均匀的色彩体系",
+      "url": "https://github.com/jakubkrehel/oklch-skill"
+    },
+    {
+      "id": "leonardo",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "plan",
+      "use": "按目标对比度生成自适应色阶、浅深主题与语义色",
+      "url": "https://github.com/adobe/leonardo"
+    }
+  ]
+}

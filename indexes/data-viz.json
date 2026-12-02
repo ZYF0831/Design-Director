@@ -166,6 +166,24 @@
       "stage": "build",
       "use": "程序化手绘线条、草图图标和可控纹理轮廓",
       "url": "https://github.com/rough-stuff/rough"
+    },
+    {
+      "id": "wcag22",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "网页无障碍成功准则",
+      "url": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "wilke-dataviz",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "统计图形选型、量值与不确定性",
+      "url": "https://clauswilke.com/dataviz/"
     }
   ]
 }

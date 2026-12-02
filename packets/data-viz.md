@@ -10,4 +10,4 @@ DON'T：禁截断柱图零基线、无意义三维、双轴误导。
 自检：图形关系和重点清晰，不只靠颜色编码。
 TOOL：需 React 图表实现 -> recharts
 备选（非同时加载）：the-grid-system
-深化：research/editorial.md
+深化：research/foundations/data-viz.md

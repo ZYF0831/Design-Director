@@ -1,5 +1,5 @@
 // Design Director feedback v1; no third-party runtime dependencies.
-const CARDS=["web","ui-ux","pdf","presentation","graphic","branding","typography","motion","video","3d","game","audio","data-viz","game-animation","game-environment","game-feel","game-art","game-unity","game-audio","logo","web-scroll","web-react","procedural-art","none"];
+const CARDS=["web","ui-ux","pdf","presentation","graphic","branding","typography","motion","video","3d","game","audio","data-viz","game-animation","game-environment","game-feel","game-art","game-unity","game-audio","logo","web-scroll","web-react","procedural-art","foundation","visual-perception","color-theory","composition-theory","visual-semiotics","design-history","packaging","industrial","spatial","design-research","writing","illustration","ip-merch","chinese-type","photography-film","print-editorial","brand-strategy","game-level","none"];
 const CODES=["route","missing","conflict","access","license","tool","visual","function","cost","other"];
 function valid(d){
   if(!d||typeof d!=="object"||Array.isArray(d))return false;

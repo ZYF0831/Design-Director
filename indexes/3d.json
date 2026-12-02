@@ -182,6 +182,15 @@
       "stage": "build",
       "use": "有明确液体、烟雾或墨水流动视觉需求时参考 GPU 模拟与渲染",
       "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"
+    },
+    {
+      "id": "freecad-features",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "参数化CAD、约束草图、真实单位与输出",
+      "url": "https://www.freecad.org/features"
     }
   ]
 }

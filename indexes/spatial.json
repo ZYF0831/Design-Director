@@ -1,0 +1,127 @@
+{
+  "domain": "spatial",
+  "label": "空间、展陈与导视",
+  "resources": [
+    {
+      "id": "openstax-gestalt",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "分组、图底、连续性与知觉语境",
+      "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception"
+    },
+    {
+      "id": "getty-design-principles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "构成、均衡、比例、重复和节奏",
+      "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+    },
+    {
+      "id": "vam-arts-crafts",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "工艺美术运动的制造与社会背景",
+      "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction"
+    },
+    {
+      "id": "vam-art-nouveau",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "新艺术跨地域形态与结构装饰",
+      "url": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style"
+    },
+    {
+      "id": "design-council-diamond",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "发散收敛与设计验证",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "govuk-user-research",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "招募、观察、访谈与可用性研究",
+      "url": "https://www.gov.uk/service-manual/user-research"
+    },
+    {
+      "id": "institute-of-making-materials",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "日常材料、触感与CMF参考",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/selections/everyday"
+    },
+    {
+      "id": "smithsonian-exhibition-access",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "可达展览与现场验证",
+      "url": "https://www.wbdg.org/ffc/smithsonian-guidelines-for-accessible-exhibition-design"
+    },
+    {
+      "id": "blender-skills",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "3d",
+      "use": "Blender 建模、材质、骨骼、动画、导出；从 blender-core 路由",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "entry": "skills/blender-core/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "modular-kit-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "先做核心模块、确定尺寸占地和拼接规则，测试环路、堆叠、缺口及碰撞，再制作美术变体。",
+      "url": "https://book.leveldesignbook.com/process/blockout/metrics/modular"
+    },
+    {
+      "id": "excalidraw",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "plan",
+      "use": "早期线框图、关卡路线、脑图、流程图与可编辑手绘白板",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "id": "the-grid-system",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "plan",
+      "use": "网格、基线、版式组织的文章、教程与资料",
+      "url": "https://www.thegridsystem.org/archive/"
+    },
+    {
+      "id": "diagram-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "编辑设计风信息图与出版级关系图",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "entry": "skills/diagram-design/SKILL.md",
+      "ref": "main"
+    }
+  ]
+}

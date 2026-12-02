@@ -332,6 +332,15 @@
       "stage": "plan",
       "use": "技术与事实性文档的写作规则",
       "url": "https://github.com/yzhao062/agent-style"
+    },
+    {
+      "id": "wilke-dataviz",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "统计图形选型、量值与不确定性",
+      "url": "https://clauswilke.com/dataviz/"
     }
   ]
 }

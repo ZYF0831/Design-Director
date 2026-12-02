@@ -417,6 +417,96 @@
       "stage": "plan",
       "use": "技术与事实性文档的写作规则",
       "url": "https://github.com/yzhao062/agent-style"
+    },
+    {
+      "id": "getty-design-principles",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "构成、均衡、比例、重复和节奏",
+      "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+    },
+    {
+      "id": "w3c-css-color4",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "OKLCH、色彩空间和色域",
+      "url": "https://www.w3.org/TR/2026/CRD-css-color-4-20261103/"
+    },
+    {
+      "id": "smarthistory-iconography",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "图像志、文化符号与语境",
+      "url": "https://smarthistory.org/introduction-iconographic-analysis/"
+    },
+    {
+      "id": "sep-peirce-signs",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "符号学的像似、指示、象征",
+      "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+    },
+    {
+      "id": "met-art-timeline",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "按年代地域与主题的艺术史查证",
+      "url": "https://www.metmuseum.org/met-publications/heilbrunn-timeline-of-art-history"
+    },
+    {
+      "id": "vam-art-nouveau",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "新艺术跨地域形态与结构装饰",
+      "url": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style"
+    },
+    {
+      "id": "design-council-diamond",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "发散收敛与设计验证",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "fontforge-tutorial",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "轮廓、字形、度量与字体工程",
+      "url": "https://fontforge.org/docs/tutorial.html"
+    },
+    {
+      "id": "openstax-positioning",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "市场细分、受众与定位陈述",
+      "url": "https://openstax.org/books/principles-marketing/pages/5-6-product-positioning"
+    },
+    {
+      "id": "openstax-branding",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "品牌利益、价值、命名与发展",
+      "url": "https://openstax.org/books/principles-marketing/pages/9-5-branding-and-brand-development"
     }
   ]
 }

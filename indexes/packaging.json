@@ -1,0 +1,136 @@
+{
+  "domain": "packaging",
+  "label": "包装设计",
+  "resources": [
+    {
+      "id": "icc-color-management",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "色彩管理与ICC配置",
+      "url": "https://www.color.org/faqs/"
+    },
+    {
+      "id": "icc-profile-registry",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "标准印刷条件与ICC配置查找",
+      "url": "https://registry.color.org/profile-registry/"
+    },
+    {
+      "id": "design-council-diamond",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "发散收敛与设计验证",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/"
+    },
+    {
+      "id": "fefco-box-code",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "瓦楞包装结构分类和代码",
+      "url": "https://www.fefco.org/technical-information/fefco-code"
+    },
+    {
+      "id": "adobe-print-bleed",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "出血、裁切与套准标记",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/add-printers-marks-and-bleeds.html"
+    },
+    {
+      "id": "adobe-pdf-output",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "PDF出血、标记与输出颜色",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
+    },
+    {
+      "id": "gs1-barcode-quality",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "条码尺寸静区、印刷对比与扫描",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes"
+    },
+    {
+      "id": "freecad-features",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "参数化CAD、约束草图、真实单位与输出",
+      "url": "https://www.freecad.org/features"
+    },
+    {
+      "id": "institute-of-making-materials",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "日常材料、触感与CMF参考",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/selections/everyday"
+    },
+    {
+      "id": "cpsc-toy-safety",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "research",
+      "use": "毛绒与儿童玩具安全核查",
+      "url": "https://www.cpsc.gov/FAQ/Toy-Safety"
+    },
+    {
+      "id": "canvas-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "平面设计、原创视觉作品",
+      "url": "https://github.com/anthropics/skills",
+      "entry": "skills/canvas-design/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "typst",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "长文档、论文、报告、书籍的自动分页、交叉引用及 PDF 导出",
+      "url": "https://typst.app/docs/"
+    },
+    {
+      "id": "logo-designer",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "先定义品牌、用途及识别约束，比较少量有差异的形状/字标方案，再测试单色、小尺寸及导出。",
+      "url": "https://github.com/neonwatty/logo-designer-skill",
+      "entry": "skills/logo-designer/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "the-brand-identity",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "inspiration",
+      "stage": "research",
+      "use": "品牌视觉、出版物、品牌手册与提案视觉系统",
+      "url": "https://the-brandidentity.com/"
+    }
+  ]
+}
