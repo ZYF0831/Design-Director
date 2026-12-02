@@ -1454,6 +1454,60 @@
       "heading": "vercel-react-view-transitions",
       "evidence": "官方 README 与具体 SKILL.md 正文；Skill blob 665db73fe55b2504d1123857f14606472cdefd0a",
       "source": "https://github.com/vercel-labs/agent-skills"
+    },
+    "google-design-md": {
+      "file": "research/resources/design-studio.md",
+      "heading": "google-design-md",
+      "evidence": "README、docs/spec.md、LICENSE 正文；spec blob fd9ba1d140a789f1e82230b286e4b539cc2ce679",
+      "source": "https://github.com/google-labs-code/design.md"
+    },
+    "astryx": {
+      "file": "research/resources/design-studio.md",
+      "heading": "astryx",
+      "evidence": "README、packages/core/README.md、LICENSE 正文；README blob 8dbd1010e751f17398d4fdbb1139016669937900",
+      "source": "https://github.com/meta/astryx"
+    },
+    "figma-context-mcp": {
+      "file": "research/resources/design-studio.md",
+      "heading": "figma-context-mcp",
+      "evidence": "README、LICENSE 正文；README blob 9cdbf3d390182517966f54aa5033413f23aebc50",
+      "source": "https://github.com/GLips/Figma-Context-MCP"
+    },
+    "excalidraw": {
+      "file": "research/resources/design-studio.md",
+      "heading": "excalidraw",
+      "evidence": "README、LICENSE 正文；README blob e2fc9d03d37e9e33e9dad8b735761541517c3d91",
+      "source": "https://github.com/excalidraw/excalidraw"
+    },
+    "leonardo": {
+      "file": "research/resources/design-studio.md",
+      "heading": "leonardo",
+      "evidence": "README、packages/contrast-colors/README.md、LICENSE 正文；包文档 blob 21f31386083f829d1ada5f47f8c200a21ceed7a5",
+      "source": "https://github.com/adobe/leonardo"
+    },
+    "tldraw": {
+      "file": "research/resources/design-studio.md",
+      "heading": "tldraw",
+      "evidence": "README、LICENSE.md 正文；许可 blob 346511b1cc5338abdca005a4c5cb49eec183f483",
+      "source": "https://github.com/tldraw/tldraw"
+    },
+    "webgl-fluid": {
+      "file": "research/resources/design-studio.md",
+      "heading": "webgl-fluid",
+      "evidence": "README、script.js、LICENSE 正文；源码 blob d0db5af6bac342d9eb00205435d8b8997ebee815",
+      "source": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"
+    },
+    "roughjs": {
+      "file": "research/resources/design-studio.md",
+      "heading": "roughjs",
+      "evidence": "README、src/core.ts、LICENSE 正文；源码 blob 3c4d6cbb03488f62db69526e95fa4f1dee40bf6e",
+      "source": "https://github.com/rough-stuff/rough"
+    },
+    "rembg": {
+      "file": "research/resources/design-studio.md",
+      "heading": "rembg",
+      "evidence": "README、LICENSE.txt 正文；README blob 3967403693ff11e146a68208ffd0fb2bccac32be",
+      "source": "https://github.com/danielgatis/rembg"
     }
   }
 }
