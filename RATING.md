@@ -43,3 +43,6 @@ S/A/B 初始路由标签可保留；完成 E2 后，按同类实测分数建议�
 ```json
 {"id":"taste","upstream_commit":null,"date":null,"task_type":"creative-web","baseline":null,"artifact":null,"scores":{"visual_quality":null,"task_fit":null,"usability_accessibility":null,"reliability":null,"cost_efficiency":null},"quality_score":null,"tokens":null,"elapsed_seconds":null,"tool_calls":null,"user_feedback":null,"evidence_level":"E0","notes":""}
 ```
+
+## v0.9 社区反馈
+FEEDBACK.md 的简短观察记录与受控实测证据分开。按资源版本、宿主、任务卡分组，统计实际样本数、验收结果、返工和问题码；未知值不计分，不把 Agent 自评当用户评分。至少10条才考虑公开聚合，不自动更改评级或证据等级；同一任务多资源仅相关性，需独立对照测试验证。仅保存经授权的脱敏数据。
