@@ -167,6 +167,17 @@
       "stage": "build",
       "use": "先选完整动作周期再按设计节奏抽帧；需要时做透明背景和去溢色，对照原参考修正边缘。",
       "url": "https://www.ffmpeg.org/ffmpeg-filters.html"
+    },
+    {
+      "id": "scroll-world",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "明确需要滚动驱动的连续镜头穿越、预渲染场景串联与沉浸式落地页",
+      "url": "https://github.com/oso95/scroll-world",
+      "entry": "skills/scroll-world/SKILL.md",
+      "ref": "main"
     }
   ]
 }
