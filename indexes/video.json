@@ -178,6 +178,15 @@
       "url": "https://github.com/oso95/scroll-world",
       "entry": "skills/scroll-world/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "rembg",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "本地批量主体抠图、Alpha 边缘、视频抽帧后的透明资产处理",
+      "url": "https://github.com/danielgatis/rembg"
     }
   ]
 }
