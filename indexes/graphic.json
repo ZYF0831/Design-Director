@@ -263,6 +263,17 @@
       "stage": "plan",
       "use": "先解决剪影、表演目标、重量和关键姿势，次要运动支持主动作；夸张服从画风。",
       "url": "https://www.animationmentor.com/blog/tutorial-12-principles-of-animation/"
+    },
+    {
+      "id": "diagram-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "编辑设计风信息图与出版级关系图",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "entry": "skills/diagram-design/SKILL.md",
+      "ref": "main"
     }
   ]
 }
