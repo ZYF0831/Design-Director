@@ -30,7 +30,8 @@
         "cost_band": "unknown"
       },
       "exclusive_group": "primary-visual-planning",
-      "capability": "product-design"
+      "capability": "product-design",
+      "source_check": "具体 SKILL.md 正文；blob 64366d50b96911a3d9f29d898371fa4b29d28c3e"
     },
     {
       "id": "taste",
@@ -53,7 +54,9 @@
         "cost_band": "unknown"
       },
       "exclusive_group": "primary-visual-planning",
-      "capability": "creative-web"
+      "capability": "creative-web",
+      "source_check": "具体 SKILL.md 正文；blob 7dc7a9fed097364515581a28ec45ef955620eede",
+      "conditions": "；新版含 Stop hook，未经审阅不得启用。"
     },
     {
       "id": "impeccable",
@@ -75,7 +78,9 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       },
-      "capability": "visual-review"
+      "capability": "visual-review",
+      "source_check": "具体 SKILL.md 正文；blob 21ade0b11d8cef9f3bd03fcb8f02846e527a7a03",
+      "conditions": "；新版 launcher 可能下载执行二进制，须先审阅授权。"
     },
     {
       "id": "emil",
@@ -101,7 +106,8 @@
       "capability": "motion-design",
       "additional_sources": [
         "motion-video-batch-2026-12-02"
-      ]
+      ],
+      "source_check": "具体 SKILL.md 正文；blob 5155a4bf33e99028645dbdad4c049a3d209b1f21"
     },
     {
       "id": "penpot",
@@ -3072,7 +3078,7 @@
         "typography"
       ],
       "source": "peer-curation-2026-12-02",
-      "source_check": "官方 README 检索摘要",
+      "source_check": "README 正文；blob dbaa687886f117cc665a08502ead71099af783ae",
       "source_urls": [
         "https://github.com/VoltAgent/awesome-design-md"
       ],
@@ -3842,6 +3848,159 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "archify",
+      "name": "archify",
+      "type": "skill",
+      "repository": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "path": "archify",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "交互架构图、流程图、时序图、单页解释",
+      "conditions": "非仪表盘；Node/浏览器依赖按需确认；声明 Apache-2.0，完整许可及依赖待核。未经授权不执行或上传。",
+      "domains": [
+        "web",
+        "data-viz",
+        "presentation"
+      ],
+      "source": "top-design-skills-2026-12-02",
+      "source_check": "具体 SKILL.md 正文；blob 9053729e9befecd45c40eb34d342953435c4fdfb",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项能力与原库互补；入口已核，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "diagram-design",
+      "name": "diagram-design",
+      "type": "skill",
+      "repository": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "path": "skills/diagram-design",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "编辑设计风信息图与出版级关系图",
+      "conditions": "静态编辑风优先本项，代码证据或交互浏览优先 Archify。项目 token 优先；无阴影不是绝对禁令。声明 MIT；字体、图标、导出依赖另核。",
+      "domains": [
+        "data-viz",
+        "graphic",
+        "presentation",
+        "pdf",
+        "web"
+      ],
+      "source": "top-design-skills-2026-12-02",
+      "source_check": "具体 SKILL.md 正文；blob 60be386b67ed6a72e9685a5c9cf76b344e501317",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项能力与原库互补；入口已核，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "hallmark",
+      "name": "hallmark",
+      "type": "skill",
+      "repository": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "path": "skills/hallmark",
+      "ref": "main",
+      "stage": "plan",
+      "trigger": "新落地页的差异化艺术方向或指定 Hallmark 审查/重设计",
+      "conditions": "同 Taste/Frontend Design/Impeccable 重叠，主方向只选一个；现有设计须授权修改。不可机械禁止所有渐变、小标签或用 overflow-x:clip 掩盖溢出。README 标 MIT，附属参考和外部服务待核。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "branding"
+      ],
+      "source": "top-design-skills-2026-12-02",
+      "source_check": "具体 SKILL.md 正文；blob d27771723e827baa5e2b34d01492783a42df9174",
+      "auto_execute": false,
+      "exclusive_group": "primary-visual-planning",
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项能力与原库互补；入口已核，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "website-cloner",
+      "name": "ai-website-cloner-template",
+      "type": "skill",
+      "repository": "JCodesMore/ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "path": ".agents/skills/clone-website",
+      "ref": "master",
+      "stage": "build",
+      "trigger": "经授权的网页迁移、响应式重建或视觉结构研究",
+      "conditions": "仅授权页面与素材；参考研究提炼原创布局，不复制受限素材或仿冒登录。模板需 Next.js/Node，避免无必要迁移；联网、浏览器与对照测试有成本。README 声明 MIT 不等于第三方资产授权。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "motion"
+      ],
+      "source": "top-design-skills-2026-12-02",
+      "source_check": "具体 SKILL.md 正文；blob 20d3332dcd10b6e99f9aeac777f5f59d35d7321c",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "专项能力与原库互补；入口已核，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "frontend-slides",
+      "name": "frontend-slides",
+      "type": "skill",
+      "repository": "zarazhangrui/frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "entry_file": "SKILL.md",
+      "ref": "main",
+      "stage": "build",
+      "trigger": "HTML 网页幻灯片、离线网页演示或 PPT 转网页",
+      "conditions": "仅 HTML，不冒充可编辑 PPTX；项目比例优先。离线需检查字体媒体内嵌，PPT提取/PDF导出另核工具；部署须授权。README 标 MIT，模板/字体/素材另核。",
+      "domains": [
+        "presentation",
+        "web",
+        "motion"
+      ],
+      "source": "top-design-skills-2026-12-02",
+      "source_check": "具体 SKILL.md 正文；blob 9b8374bf128db6d5c18921d170bdc6a230808f82",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "专项能力与原库互补；入口已核，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
@@ -4552,6 +4711,23 @@
         "ffmpeg-animation-frames"
       ],
       "notes": "Animation art theory, biomechanics, AI motion generation and extraction; evidence-limited source research."
+    },
+    "top_design_skills_2026_12_02": {
+      "resource_ids": [
+        "archify",
+        "diagram-design",
+        "hallmark",
+        "website-cloner",
+        "frontend-slides"
+      ],
+      "rechecked": [
+        "ui-ux-pro-max",
+        "taste",
+        "impeccable",
+        "emil",
+        "awesome-design-md"
+      ],
+      "notes": "5新增、5复核；不以星数作质量评分"
     }
   }
 }
