@@ -66,7 +66,7 @@
     "web-design-guidelines": {
       "file": "research/resources/design-skills.md",
       "heading": "web-design-guidelines",
-      "evidence": "官方技能集合及精选目录",
+      "evidence": "具体 SKILL 与内置规则正文",
       "source": "https://github.com/vercel-labs/agent-skills"
     },
     "prototype": {
@@ -258,7 +258,7 @@
     "21st-dev": {
       "file": "research/resources/frontend-tools.md",
       "heading": "21st-dev",
-      "evidence": "官方首页",
+      "evidence": "官方首页及 MCP README 正文",
       "source": "https://21st.dev/"
     },
     "aceternity-ui": {
@@ -270,7 +270,7 @@
     "magic-ui": {
       "file": "research/resources/frontend-tools.md",
       "heading": "magic-ui",
-      "evidence": "官方首页",
+      "evidence": "README、LICENSE、单个组件源码正文",
       "source": "https://magicui.design/"
     },
     "react-bits": {
@@ -1308,7 +1308,7 @@
     "anthropic-pptx": {
       "file": "research/resources/peer-curation.md",
       "heading": "anthropic-pptx",
-      "evidence": "具体 SKILL 文本检索摘要",
+      "evidence": "具体 SKILL、LICENSE 正文",
       "source": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md"
     },
     "slidev-skill": {
@@ -1430,6 +1430,30 @@
       "heading": "stitch-skills",
       "evidence": "README、generate-design/SKILL.md、extract-design-md/SKILL.md、LICENSE 正文",
       "source": "https://github.com/google-labs-code/stitch-skills"
+    },
+    "superdesign-legacy": {
+      "file": "research/resources/design-stack.md",
+      "heading": "superdesign-legacy",
+      "evidence": "README、LICENSE 正文；README blob 74cd5acd7f9e8b076dab75b4a93adda56d25c042",
+      "source": "https://github.com/superdesigndev/superdesign"
+    },
+    "superdesign-skill": {
+      "file": "research/resources/design-stack.md",
+      "heading": "superdesign-skill",
+      "evidence": "README、具体 SKILL.md、LICENSE 正文；Skill blob d9d65059140bd526c52f084c7309ff6c4bd367d4",
+      "source": "https://github.com/superdesigndev/superdesign-skill"
+    },
+    "21st-mcp": {
+      "file": "research/resources/design-stack.md",
+      "heading": "21st-mcp",
+      "evidence": "README、LICENSE 正文；README blob 529db2a5c43ce3003d03f3b0f2c353dde7bb3785",
+      "source": "https://github.com/21st-dev/magic-mcp"
+    },
+    "vercel-react-view-transitions": {
+      "file": "research/resources/design-stack.md",
+      "heading": "vercel-react-view-transitions",
+      "evidence": "官方 README 与具体 SKILL.md 正文；Skill blob 665db73fe55b2504d1123857f14606472cdefd0a",
+      "source": "https://github.com/vercel-labs/agent-skills"
     }
   }
 }
