@@ -88,7 +88,10 @@
         "tldraw",
         "webgl-fluid",
         "roughjs",
-        "apple-hig-review"
+        "apple-hig-review",
+        "w3c-css-color4",
+        "wcag22",
+        "w3c-clreq"
       ]
     },
     {
@@ -181,7 +184,12 @@
         "excalidraw",
         "leonardo",
         "tldraw",
-        "apple-hig-review"
+        "apple-hig-review",
+        "openstax-gestalt",
+        "w3c-css-color4",
+        "wcag22",
+        "govuk-user-research",
+        "w3c-clreq"
       ]
     },
     {
@@ -230,7 +238,12 @@
         "qu-ai-wei",
         "anti-slop-writing",
         "writing-style-skill",
-        "agent-style"
+        "agent-style",
+        "icc-color-management",
+        "icc-profile-registry",
+        "adobe-print-bleed",
+        "adobe-pdf-output",
+        "w3c-clreq"
       ]
     },
     {
@@ -277,7 +290,8 @@
         "qu-ai-wei",
         "anti-slop-writing",
         "writing-style-skill",
-        "agent-style"
+        "agent-style",
+        "wilke-dataviz"
       ]
     },
     {
@@ -352,7 +366,24 @@
         "writing-style-skill",
         "agent-style",
         "oh-story-claudecode",
-        "aiwritex"
+        "aiwritex",
+        "openstax-gestalt",
+        "getty-design-principles",
+        "w3c-css-color4",
+        "icc-color-management",
+        "smarthistory-visual-analysis",
+        "smarthistory-iconography",
+        "met-art-timeline",
+        "vam-arts-crafts",
+        "vam-art-nouveau",
+        "adobe-print-bleed",
+        "adobe-pdf-output",
+        "gs1-barcode-quality",
+        "w3c-clreq",
+        "fontforge-tutorial",
+        "institute-of-making-materials",
+        "cpsc-toy-safety",
+        "adobe-photo-exposure"
       ]
     },
     {
@@ -409,7 +440,17 @@
         "qu-ai-wei",
         "anti-slop-writing",
         "writing-style-skill",
-        "agent-style"
+        "agent-style",
+        "getty-design-principles",
+        "w3c-css-color4",
+        "smarthistory-iconography",
+        "sep-peirce-signs",
+        "met-art-timeline",
+        "vam-art-nouveau",
+        "design-council-diamond",
+        "fontforge-tutorial",
+        "openstax-positioning",
+        "openstax-branding"
       ]
     },
     {
@@ -438,7 +479,10 @@
         "jakub-interface-skills",
         "stitch-skills",
         "google-design-md",
-        "apple-hig-review"
+        "apple-hig-review",
+        "getty-design-principles",
+        "w3c-clreq",
+        "fontforge-tutorial"
       ]
     },
     {
@@ -508,7 +552,8 @@
         "vercel-react-view-transitions",
         "webgl-fluid",
         "rembg",
-        "apple-hig-review"
+        "apple-hig-review",
+        "depauw-film-analysis"
       ]
     },
     {
@@ -542,7 +587,11 @@
         "google-flow-video",
         "ffmpeg-animation-frames",
         "scroll-world",
-        "rembg"
+        "rembg",
+        "icc-color-management",
+        "audacity-loudness",
+        "adobe-photo-exposure",
+        "depauw-film-analysis"
       ]
     },
     {
@@ -577,7 +626,8 @@
         "gptnius-skills-library",
         "mengto-skills",
         "scroll-world",
-        "webgl-fluid"
+        "webgl-fluid",
+        "freecad-features"
       ]
     },
     {
@@ -663,7 +713,17 @@
         "roughjs",
         "rembg",
         "apple-hig-review",
-        "oh-story-claudecode"
+        "oh-story-claudecode",
+        "openstax-gestalt",
+        "getty-design-principles",
+        "smarthistory-visual-analysis",
+        "smarthistory-iconography",
+        "sep-peirce-signs",
+        "music-theory-lessons",
+        "ableton-learning-music",
+        "ableton-learning-synths",
+        "audacity-loudness",
+        "depauw-film-analysis"
       ]
     },
     {
@@ -681,7 +741,11 @@
         "tone-js",
         "gemini-api-cli",
         "unity-audio-mixer",
-        "gptnius-skills-library"
+        "gptnius-skills-library",
+        "music-theory-lessons",
+        "ableton-learning-music",
+        "ableton-learning-synths",
+        "audacity-loudness"
       ]
     },
     {
@@ -712,7 +776,170 @@
         "excalidraw",
         "leonardo",
         "tldraw",
-        "roughjs"
+        "roughjs",
+        "wcag22",
+        "wilke-dataviz"
+      ]
+    },
+    {
+      "id": "foundation",
+      "label": "设计基础理论",
+      "aliases": [
+        "设计理论",
+        "基础理论",
+        "构成"
+      ],
+      "resources": [
+        "openstax-gestalt",
+        "getty-design-principles",
+        "w3c-css-color4",
+        "icc-color-management",
+        "icc-profile-registry",
+        "wcag22",
+        "smarthistory-visual-analysis",
+        "smarthistory-iconography",
+        "sep-peirce-signs",
+        "met-art-timeline",
+        "vam-arts-crafts",
+        "vam-art-nouveau",
+        "design-council-diamond",
+        "govuk-user-research",
+        "the-grid-system",
+        "fonts-in-use",
+        "design-reviewed",
+        "oklch-skill",
+        "leonardo"
+      ]
+    },
+    {
+      "id": "packaging",
+      "label": "包装设计",
+      "aliases": [
+        "包装",
+        "刀版",
+        "packaging"
+      ],
+      "resources": [
+        "icc-color-management",
+        "icc-profile-registry",
+        "design-council-diamond",
+        "fefco-box-code",
+        "adobe-print-bleed",
+        "adobe-pdf-output",
+        "gs1-barcode-quality",
+        "freecad-features",
+        "institute-of-making-materials",
+        "cpsc-toy-safety",
+        "canvas-design",
+        "typst",
+        "logo-designer",
+        "the-brand-identity"
+      ]
+    },
+    {
+      "id": "industrial",
+      "label": "工业与实体产品设计",
+      "aliases": [
+        "工业设计",
+        "产品造型",
+        "industrial design"
+      ],
+      "resources": [
+        "icc-color-management",
+        "vam-arts-crafts",
+        "design-council-diamond",
+        "govuk-user-research",
+        "fefco-box-code",
+        "umn-human-dimensioning",
+        "freecad-features",
+        "institute-of-making-materials",
+        "cpsc-toy-safety",
+        "blender-skills",
+        "blender-mcp",
+        "anatomy",
+        "spline",
+        "excalidraw"
+      ]
+    },
+    {
+      "id": "spatial",
+      "label": "空间、展陈与导视",
+      "aliases": [
+        "空间设计",
+        "展陈",
+        "导视"
+      ],
+      "resources": [
+        "openstax-gestalt",
+        "getty-design-principles",
+        "vam-arts-crafts",
+        "vam-art-nouveau",
+        "design-council-diamond",
+        "govuk-user-research",
+        "institute-of-making-materials",
+        "smithsonian-exhibition-access",
+        "blender-skills",
+        "modular-kit-design",
+        "excalidraw",
+        "the-grid-system",
+        "diagram-design"
+      ]
+    },
+    {
+      "id": "design-research",
+      "label": "设计调研",
+      "aliases": [
+        "设计调研",
+        "用户研究",
+        "design research"
+      ],
+      "resources": [
+        "wcag22",
+        "design-council-diamond",
+        "govuk-user-research",
+        "umn-human-dimensioning",
+        "smithsonian-exhibition-access",
+        "openstax-positioning",
+        "wilke-dataviz",
+        "excalidraw",
+        "tldraw",
+        "penpot",
+        "playwright",
+        "owl-inclusive-design",
+        "diagram-design"
+      ]
+    },
+    {
+      "id": "writing",
+      "label": "写作与设计文案",
+      "aliases": [
+        "写作",
+        "文案",
+        "writing"
+      ],
+      "resources": [
+        "openstax-branding",
+        "humanizer",
+        "humanizer-zh",
+        "stop-slop",
+        "ai-flavor-remover",
+        "shuorenhua",
+        "nuwa-skill",
+        "writing-agent",
+        "chatgpt-comparison-detection",
+        "de-ai-prompt-enhancer",
+        "aigc-text-detector",
+        "openai-detector",
+        "stop-slop-zh",
+        "writing-md",
+        "humanize-mba-text",
+        "qu-ai-wei",
+        "anti-slop-writing",
+        "humanize-text",
+        "writing-style-skill",
+        "agent-style",
+        "oh-story-claudecode",
+        "aiwritex"
       ]
     }
   ]
