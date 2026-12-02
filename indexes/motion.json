@@ -503,6 +503,24 @@
       "url": "https://github.com/vercel-labs/agent-skills",
       "entry": "skills/react-view-transitions/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "webgl-fluid",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "有明确液体、烟雾或墨水流动视觉需求时参考 GPU 模拟与渲染",
+      "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"
+    },
+    {
+      "id": "rembg",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "本地批量主体抠图、Alpha 边缘、视频抽帧后的透明资产处理",
+      "url": "https://github.com/danielgatis/rembg"
     }
   ]
 }
