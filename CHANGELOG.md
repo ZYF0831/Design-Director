@@ -47,4 +47,6 @@
 
 - 设计工具链清单：新增 superdesign-legacy（旧扩展停止维护）、superdesign-skill（现行独立入口）、21st-mcp（Magic MCP 现行迁移记录）、vercel-react-view-transitions；复核 web-design-guidelines、anthropic-pptx、magic-ui 与 21st-dev，保留其余已调研条目。正式资源 177、研究映射 242。未运行第三方工具，保留 v0.8 与默认任务卡；服务费用与隐私须单独核对。
 
+- 独立设计工作室清单：18项中9项重复、9项新增（google-design-md、astryx、figma-context-mcp、excalidraw、leonardo、tldraw、webgl-fluid、roughjs、rembg）；逐项核对 README、重点规范/源码及 LICENSE。tldraw SDK 默认许可禁止生产部署，rembg 权重及云端服务另核；Google DESIGN.md alpha 规范与品牌案例目录区分。正式资源 186、研究映射 251；保持 v0.8，不执行上游。
+
 后续维护：新日期有实际变动才新增日期章节；当天有后续变动则合并到已有章节，不重复创建版本。
