@@ -232,6 +232,18 @@
       "url": "https://github.com/anthropics/skills",
       "entry": "skills/theme-factory/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "hallmark",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "新落地页的差异化艺术方向或指定 Hallmark 审查/重设计",
+      "url": "https://github.com/Nutlope/hallmark",
+      "exclusive_group": "primary-visual-planning",
+      "entry": "skills/hallmark/SKILL.md",
+      "ref": "main"
     }
   ]
 }
