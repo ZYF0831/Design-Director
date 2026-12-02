@@ -111,6 +111,24 @@
       "stage": "research",
       "use": "面向东亚产品时对照文字密度、韩文排版和本地视觉表达；中文需重新测试字体与换行。",
       "url": "https://github.com/CaesiumY/ko-design-md"
+    },
+    {
+      "id": "jakub-interface-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "界面精修、光学对齐、组件状态、分领域可用性审查；按缺口选 better-ui 等子技能",
+      "url": "https://github.com/jakubkrehel/skills"
+    },
+    {
+      "id": "stitch-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "plan",
+      "use": "已有 Stitch 环境且明确需要 UI 生成、变体、设计系统同步，或按需提取现有网页 DESIGN.md",
+      "url": "https://github.com/google-labs-code/stitch-skills"
     }
   ]
 }
