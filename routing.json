@@ -68,7 +68,12 @@
         "lottiefiles-motion-design",
         "algorithmic-art",
         "theme-factory",
-        "slidev-skill"
+        "slidev-skill",
+        "archify",
+        "diagram-design",
+        "hallmark",
+        "website-cloner",
+        "frontend-slides"
       ]
     },
     {
@@ -146,7 +151,9 @@
         "mengto-skills",
         "owl-inclusive-design",
         "ko-design-md",
-        "lottiefiles-motion-design"
+        "lottiefiles-motion-design",
+        "hallmark",
+        "website-cloner"
       ]
     },
     {
@@ -182,7 +189,8 @@
         "its-nice-that",
         "podo-design-agent-skills",
         "owl-inclusive-design",
-        "theme-factory"
+        "theme-factory",
+        "diagram-design"
       ]
     },
     {
@@ -213,7 +221,10 @@
         "owl-inclusive-design",
         "theme-factory",
         "anthropic-pptx",
-        "slidev-skill"
+        "slidev-skill",
+        "archify",
+        "diagram-design",
+        "frontend-slides"
       ]
     },
     {
@@ -257,7 +268,8 @@
         "logo-designer",
         "algorithmic-art",
         "theme-factory",
-        "animation-mentor-principles"
+        "animation-mentor-principles",
+        "diagram-design"
       ]
     },
     {
@@ -296,7 +308,8 @@
         "ko-design-md",
         "ai-graphic-design",
         "logo-designer",
-        "theme-factory"
+        "theme-factory",
+        "hallmark"
       ]
     },
     {
@@ -383,7 +396,9 @@
         "running-biomechanics",
         "prok-sprite-animation",
         "google-flow-video",
-        "ffmpeg-animation-frames"
+        "ffmpeg-animation-frames",
+        "website-cloner",
+        "frontend-slides"
       ]
     },
     {
@@ -571,7 +586,9 @@
         "dithercn",
         "web-design-guidelines",
         "podo-design-agent-skills",
-        "owl-designer-skills"
+        "owl-designer-skills",
+        "archify",
+        "diagram-design"
       ]
     }
   ]
