@@ -676,6 +676,60 @@
       "url": "https://github.com/vercel-labs/agent-skills",
       "entry": "skills/react-view-transitions/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "google-design-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "plan",
+      "use": "跨 Agent 设计规范、结构化 token 与设计理由、版本差异及规范校验",
+      "url": "https://github.com/google-labs-code/design.md"
+    },
+    {
+      "id": "astryx",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "明确采用 React 19+ 的新项目设计系统或组件主题参考",
+      "url": "https://github.com/meta/astryx"
+    },
+    {
+      "id": "figma-context-mcp",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "build",
+      "use": "经授权读取指定 Figma 文件、frame 或 group 的布局及样式上下文",
+      "url": "https://github.com/GLips/Figma-Context-MCP"
+    },
+    {
+      "id": "excalidraw",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "plan",
+      "use": "早期线框图、关卡路线、脑图、流程图与可编辑手绘白板",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "id": "leonardo",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "plan",
+      "use": "按目标对比度生成自适应色阶、浅深主题与语义色",
+      "url": "https://github.com/adobe/leonardo"
+    },
+    {
+      "id": "tldraw",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "需要自定义交互画布应用、节点工具、协作或画布 Agent 时参考",
+      "url": "https://github.com/tldraw/tldraw"
     }
   ]
 }
