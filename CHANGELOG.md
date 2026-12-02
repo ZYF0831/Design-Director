@@ -43,4 +43,8 @@
 
 - 后续设计 Skill 清单：7项复用同日已核报告；新增 Jakub Krehel Interface Skills（目录）、Scroll World（单项 Skill）、Google Stitch Design Skills（目录），三份独立报告并核查 MIT/Apache-2.0 LICENSE。保留默认任务卡，按需检索；付费视频生成及 Stitch 云端调用须授权。正式资源 173、研究映射 238；未执行，v0.8 不变。
 
+## 2026-12-03（北京时间）
+
+- 设计工具链清单：新增 superdesign-legacy（旧扩展停止维护）、superdesign-skill（现行独立入口）、21st-mcp（Magic MCP 现行迁移记录）、vercel-react-view-transitions；复核 web-design-guidelines、anthropic-pptx、magic-ui 与 21st-dev，保留其余已调研条目。正式资源 177、研究映射 242。未运行第三方工具，保留 v0.8 与默认任务卡；服务费用与隐私须单独核对。
+
 后续维护：新日期有实际变动才新增日期章节；当天有后续变动则合并到已有章节，不重复创建版本。
