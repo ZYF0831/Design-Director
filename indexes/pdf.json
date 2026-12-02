@@ -196,6 +196,132 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "entry": "skills/diagram-design/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "humanizer",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "英文事实保真编辑",
+      "url": "https://github.com/blader/humanizer",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "humanizer-zh",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "中文文章与文档保真润色",
+      "url": "https://github.com/op7418/Humanizer-zh",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "stop-slop",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "英文简洁表达与节奏检查",
+      "url": "https://github.com/hardikpandya/stop-slop",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "shuorenhua",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "短文、工作说明、产品文案最小改动",
+      "url": "https://github.com/MrGeDiao/shuorenhua",
+      "entry": "skills/shuorenhua/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "writing-agent",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "plan",
+      "use": "中文文章共创和稿件版本管理",
+      "url": "https://github.com/dongbeixiaohuo/writing-agent"
+    },
+    {
+      "id": "de-ai-prompt-enhancer",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "中文长文按结构、句法、语体分层编辑",
+      "url": "https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
+      "entry": "de-AI-writing/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "stop-slop-zh",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "中文名词化、重复排比、空泛收束自查",
+      "url": "https://github.com/VincentOld/stop-slop-zh",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "writing-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "plan",
+      "use": "按媒介、任务和证据管理写作规则",
+      "url": "https://github.com/Anbeeld/WRITING.md"
+    },
+    {
+      "id": "qu-ai-wei",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "简体中文长文信息架构重写",
+      "url": "https://github.com/LifelongLazyLearner/qu-ai-wei",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "anti-slop-writing",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "演示文案、技术文档、论证衔接",
+      "url": "https://github.com/adewale/anti-slop-writing",
+      "entry": "skills/anti-slop-writing/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "writing-style-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "从用户批准的原稿和修改稿归纳个人风格",
+      "url": "https://github.com/jzOcb/writing-style-skill",
+      "entry": "SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "agent-style",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "plan",
+      "use": "技术与事实性文档的写作规则",
+      "url": "https://github.com/yzhao062/agent-style"
     }
   ]
 }
