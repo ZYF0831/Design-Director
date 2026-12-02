@@ -1508,6 +1508,12 @@
       "heading": "rembg",
       "evidence": "README、LICENSE.txt 正文；README blob 3967403693ff11e146a68208ffd0fb2bccac32be",
       "source": "https://github.com/danielgatis/rembg"
+    },
+    "apple-hig-review": {
+      "file": "research/resources/apple-hig-review.md",
+      "heading": "apple-hig-review",
+      "evidence": "README、SKILL.md、LICENSE、8个重点引用文件正文；SKILL blob 433da56a5683ca10e06f97d09d2caa3c861e1f1b",
+      "source": "https://github.com/dickwu/apple-design-skill"
     }
   }
 }
