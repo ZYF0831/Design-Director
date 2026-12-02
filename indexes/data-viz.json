@@ -106,6 +106,28 @@
       "stage": "plan",
       "use": "根据阶段挑选 design-brief、layout-grid、typography-scale、illustration-style、critique-composition 等专题；先核对具体入口。",
       "url": "https://github.com/Owl-Listener/designer-skills"
+    },
+    {
+      "id": "archify",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "交互架构图、流程图、时序图、单页解释",
+      "url": "https://github.com/tt-a1i/archify",
+      "entry": "archify/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "diagram-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "编辑设计风信息图与出版级关系图",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "entry": "skills/diagram-design/SKILL.md",
+      "ref": "main"
     }
   ]
 }
