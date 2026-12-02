@@ -39,4 +39,6 @@
 
 - 动画艺术专项：新增 11 项来源及独立报告，覆盖十二原则、动作周期、Timing/Spacing、随动、奔跑生物力学、Flow 与 FFmpeg；新增 animation-theory.md 原创综合及动作事件表，更新 game-animation 浓缩卡和四类索引。165 个正式资源、166 个可检索入口、230 条研究映射；保持 v0.8，未生成视频、实机播放或核验完整教材。
 
+- 高星设计 Skill 批次：5 新增（archify、diagram-design、hallmark、website-cloner、frontend-slides），5 旧条目复核具体入口或 README 并补写报告。Taste Stop hook 与 Impeccable launcher 需先审阅。正式资源 170、研究映射 235；保持 v0.8，未执行或实测。
+
 后续维护：新日期有实际变动才新增日期章节；当天有后续变动则合并到已有章节，不重复创建版本。
