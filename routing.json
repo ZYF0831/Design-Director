@@ -73,7 +73,10 @@
         "diagram-design",
         "hallmark",
         "website-cloner",
-        "frontend-slides"
+        "frontend-slides",
+        "jakub-interface-skills",
+        "scroll-world",
+        "stitch-skills"
       ]
     },
     {
@@ -153,7 +156,9 @@
         "ko-design-md",
         "lottiefiles-motion-design",
         "hallmark",
-        "website-cloner"
+        "website-cloner",
+        "jakub-interface-skills",
+        "stitch-skills"
       ]
     },
     {
@@ -309,7 +314,8 @@
         "ai-graphic-design",
         "logo-designer",
         "theme-factory",
-        "hallmark"
+        "hallmark",
+        "stitch-skills"
       ]
     },
     {
@@ -334,7 +340,9 @@
         "owl-designer-skills",
         "oh-my-design",
         "awesome-design-md",
-        "ko-design-md"
+        "ko-design-md",
+        "jakub-interface-skills",
+        "stitch-skills"
       ]
     },
     {
@@ -398,7 +406,9 @@
         "google-flow-video",
         "ffmpeg-animation-frames",
         "website-cloner",
-        "frontend-slides"
+        "frontend-slides",
+        "jakub-interface-skills",
+        "scroll-world"
       ]
     },
     {
@@ -430,7 +440,8 @@
         "gptnius-skills-library",
         "mengto-skills",
         "google-flow-video",
-        "ffmpeg-animation-frames"
+        "ffmpeg-animation-frames",
+        "scroll-world"
       ]
     },
     {
@@ -463,7 +474,8 @@
         "modular-kit-design",
         "unity-mcp-coplay",
         "gptnius-skills-library",
-        "mengto-skills"
+        "mengto-skills",
+        "scroll-world"
       ]
     },
     {
