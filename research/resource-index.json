@@ -6,25 +6,25 @@
     "ui-ux-pro-max": {
       "file": "research/resources/design-skills.md",
       "heading": "ui-ux-pro-max",
-      "evidence": "官方仓库",
+      "evidence": "具体 SKILL.md 正文；blob 64366d50b96911a3d9f29d898371fa4b29d28c3e",
       "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     "taste": {
       "file": "research/resources/design-skills.md",
       "heading": "taste",
-      "evidence": "官方仓库",
+      "evidence": "具体 SKILL.md 正文；blob 7dc7a9fed097364515581a28ec45ef955620eede",
       "source": "https://github.com/Leonxlnx/taste-skill"
     },
     "impeccable": {
       "file": "research/resources/design-skills.md",
       "heading": "impeccable",
-      "evidence": "官方仓库命令说明",
+      "evidence": "具体 SKILL.md 正文；blob 21ade0b11d8cef9f3bd03fcb8f02846e527a7a03",
       "source": "https://github.com/pbakaus/impeccable"
     },
     "emil": {
       "file": "research/resources/design-skills.md",
       "heading": "emil",
-      "evidence": "官方仓库目录",
+      "evidence": "具体 SKILL.md 正文；blob 5155a4bf33e99028645dbdad4c049a3d209b1f21",
       "source": "https://github.com/emilkowalski/skills"
     },
     "canvas-design": {
@@ -1242,7 +1242,7 @@
     "awesome-design-md": {
       "file": "research/resources/peer-curation.md",
       "heading": "awesome-design-md",
-      "evidence": "官方 README 检索摘要",
+      "evidence": "README 正文；blob dbaa687886f117cc665a08502ead71099af783ae",
       "source": "https://github.com/VoltAgent/awesome-design-md"
     },
     "official-design-md": {
@@ -1382,6 +1382,36 @@
       "heading": "ffmpeg-animation-frames",
       "evidence": "官方滤镜文档检索摘要",
       "source": "https://www.ffmpeg.org/ffmpeg-filters.html"
+    },
+    "archify": {
+      "file": "research/resources/top-design-skills.md",
+      "heading": "archify",
+      "evidence": "具体 SKILL.md 正文；blob 9053729e9befecd45c40eb34d342953435c4fdfb",
+      "source": "https://github.com/tt-a1i/archify"
+    },
+    "diagram-design": {
+      "file": "research/resources/top-design-skills.md",
+      "heading": "diagram-design",
+      "evidence": "具体 SKILL.md 正文；blob 60be386b67ed6a72e9685a5c9cf76b344e501317",
+      "source": "https://github.com/cathrynlavery/diagram-design"
+    },
+    "hallmark": {
+      "file": "research/resources/top-design-skills.md",
+      "heading": "hallmark",
+      "evidence": "具体 SKILL.md 正文；blob d27771723e827baa5e2b34d01492783a42df9174",
+      "source": "https://github.com/Nutlope/hallmark"
+    },
+    "website-cloner": {
+      "file": "research/resources/top-design-skills.md",
+      "heading": "website-cloner",
+      "evidence": "具体 SKILL.md 正文；blob 20d3332dcd10b6e99f9aeac777f5f59d35d7321c",
+      "source": "https://github.com/JCodesMore/ai-website-cloner-template"
+    },
+    "frontend-slides": {
+      "file": "research/resources/top-design-skills.md",
+      "heading": "frontend-slides",
+      "evidence": "具体 SKILL.md 正文；blob 9b8374bf128db6d5c18921d170bdc6a230808f82",
+      "source": "https://github.com/zarazhangrui/frontend-slides"
     }
   }
 }
