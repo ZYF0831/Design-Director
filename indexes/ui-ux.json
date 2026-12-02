@@ -593,6 +593,29 @@
       "url": "https://github.com/LottieFiles/motion-design-skill",
       "entry": "skills/motion-design/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "hallmark",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "新落地页的差异化艺术方向或指定 Hallmark 审查/重设计",
+      "url": "https://github.com/Nutlope/hallmark",
+      "exclusive_group": "primary-visual-planning",
+      "entry": "skills/hallmark/SKILL.md",
+      "ref": "main"
+    },
+    {
+      "id": "website-cloner",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "经授权的网页迁移、响应式重建或视觉结构研究",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "entry": ".agents/skills/clone-website/SKILL.md",
+      "ref": "master"
     }
   ]
 }
