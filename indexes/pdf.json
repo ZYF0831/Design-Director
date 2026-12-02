@@ -185,6 +185,17 @@
       "url": "https://github.com/anthropics/skills",
       "entry": "skills/theme-factory/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "diagram-design",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "编辑设计风信息图与出版级关系图",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "entry": "skills/diagram-design/SKILL.md",
+      "ref": "main"
     }
   ]
 }
