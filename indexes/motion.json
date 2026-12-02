@@ -492,6 +492,17 @@
       "url": "https://github.com/oso95/scroll-world",
       "entry": "skills/scroll-world/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "vercel-react-view-transitions",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "React 路由、共享元素、状态变化及列表重排需要有意义的原生过渡",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "entry": "skills/react-view-transitions/SKILL.md",
+      "ref": "main"
     }
   ]
 }
