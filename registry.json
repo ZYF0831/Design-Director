@@ -248,7 +248,8 @@
       "website": "https://magicui.design/",
       "additional_sources": [
         "user-design-engineering-2026-12-02"
-      ]
+      ],
+      "source_check": "README、LICENSE、单个组件源码正文"
     },
     {
       "id": "floating-ui",
@@ -1230,7 +1231,7 @@
       "trigger": "社区 React 与 Next.js UI 组件目录及市场",
       "conditions": "检查组件作者、许可证、依赖、付费及 MCP 授权；审查代码。",
       "source": "user-design-engineering-2026-12-02",
-      "source_check": "official_site_or_docs_checked_2026-12-02",
+      "source_check": "官方首页及 MCP README 正文",
       "auto_execute": false,
       "rating": {
         "tier": "A",
@@ -3439,7 +3440,7 @@
         "presentation"
       ],
       "source": "peer-curation-2026-12-02",
-      "source_check": "具体 SKILL 文本检索摘要",
+      "source_check": "具体 SKILL、LICENSE 正文",
       "source_urls": [
         "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md"
       ],
@@ -4090,6 +4091,124 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "superdesign-legacy",
+      "name": "Superdesign legacy IDE extension",
+      "repository": "superdesigndev/superdesign",
+      "url": "https://github.com/superdesigndev/superdesign",
+      "type": "tool",
+      "stage": "research",
+      "trigger": "历史 IDE 内并排 UI 草案与分支迭代的设计方法参考",
+      "conditions": "原仓库 README 明确停止积极维护；不要新装旧扩展。AGPLv3 与 Enterprise 商业文件混合许可，不能概括为全 MIT 或全部免费商用。现行入口 superdesign-skill。",
+      "domains": [
+        "web",
+        "ui-ux"
+      ],
+      "related_to": "superdesign-skill",
+      "source": "design-stack-2026-12-03",
+      "source_check": "README、LICENSE 正文；README blob 74cd5acd7f9e8b076dab75b4a93adda56d25c042",
+      "auto_execute": false,
+      "rating": {
+        "tier": "B",
+        "status": "provisional",
+        "reason": "现行专项适用性或历史参考；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
+    },
+    {
+      "id": "superdesign-skill",
+      "name": "Superdesign Skill",
+      "repository": "superdesigndev/superdesign-skill",
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "type": "skill",
+      "stage": "plan",
+      "trigger": "确需多方案视觉探索、共享画布、现有设计系统提取或跨会话草案迭代",
+      "conditions": "仅明确需要 Superdesign 且已有授权时加载；CLI、账号、云端生成及源代码上下文可能涉及费用与外发，先核对实际传输范围、凭据和余额。Skill MIT 不等于服务免费。禁止自动 npx/latest、登录或上传。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "presentation",
+        "graphic",
+        "branding"
+      ],
+      "path": "skills/superdesign",
+      "ref": "main",
+      "source": "design-stack-2026-12-03",
+      "source_check": "README、具体 SKILL.md、LICENSE 正文；Skill blob d9d65059140bd526c52f084c7309ff6c4bd367d4",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "现行专项适用性或历史参考；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "21st-mcp",
+      "name": "21st MCP (Magic MCP successor)",
+      "repository": "21st-dev/magic-mcp",
+      "url": "https://github.com/21st-dev/magic-mcp",
+      "type": "tool",
+      "stage": "build",
+      "trigger": "确需外部组件搜索/取码或用户指定 21st MCP；现有组件不足时调用",
+      "conditions": "Magic MCP 旧包已为统一 21st MCP 的兼容代理，旧密钥已重置（官方 README 所述）。现行 https://21st.dev/mcp，HTTP MCP 需新密钥。搜索/取码与托管 AI 生成权限、费用不同；不自动登录、安装、上传或消费；组件许可另核。",
+      "domains": [
+        "web",
+        "ui-ux"
+      ],
+      "related_to": "21st-dev",
+      "source": "design-stack-2026-12-03",
+      "source_check": "README、LICENSE 正文；README blob 529db2a5c43ce3003d03f3b0f2c353dde7bb3785",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "现行专项适用性或历史参考；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "variable"
+      }
+    },
+    {
+      "id": "vercel-react-view-transitions",
+      "name": "Vercel React View Transitions",
+      "repository": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "type": "skill",
+      "stage": "build",
+      "trigger": "React 路由、共享元素、状态变化及列表重排需要有意义的原生过渡",
+      "conditions": "按本地 React/Next.js、浏览器版本核验 API，旧栈不自动升级；按适用场景选择过渡，不强制动画所有页面；保留 reduced motion 和不支持时的功能降级。Skill frontmatter MIT；仓库 LICENSE 文件未取得。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "motion"
+      ],
+      "path": "skills/react-view-transitions",
+      "ref": "main",
+      "source": "design-stack-2026-12-03",
+      "source_check": "官方 README 与具体 SKILL.md 正文；Skill blob 665db73fe55b2504d1123857f14606472cdefd0a",
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "现行专项适用性或历史参考；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
@@ -4213,7 +4332,6 @@
         "url": "https://github.com/vercel-labs/agent-skills",
         "stage": "verify",
         "trigger": "界面规范与无障碍",
-        "path_status": "resolve_upstream_before_download",
         "auto_execute": false,
         "rating": {
           "tier": "S",
@@ -4225,7 +4343,10 @@
           "verification": "not_tested",
           "cost_band": "unknown"
         },
-        "capability": "accessibility-review"
+        "capability": "accessibility-review",
+        "source_check": "具体 SKILL 与内置规则正文",
+        "path": "skills/web-design-guidelines",
+        "ref": "main"
       },
       {
         "id": "prototype",
@@ -4834,6 +4955,29 @@
         "frontend-slides"
       ],
       "notes": "7项沿用同日已核报告；3项新增。集合子项仅研究所列具体入口，不单独登记。"
+    },
+    "design_stack_2026_12_03": {
+      "resource_ids": [
+        "superdesign-legacy",
+        "superdesign-skill",
+        "21st-mcp",
+        "vercel-react-view-transitions"
+      ],
+      "rechecked": [
+        "web-design-guidelines",
+        "anthropic-pptx",
+        "magic-ui",
+        "21st-dev"
+      ],
+      "reused": [
+        "frontend-design",
+        "ui-ux-pro-max",
+        "awesome-design-md",
+        "taste",
+        "impeccable",
+        "stitch-skills"
+      ],
+      "notes": "10个榜单仓库去重：2个新仓库方向，补现行Superdesign Skill及Vercel子技能；旧 Superdesign仅历史参考。"
     }
   }
 }
