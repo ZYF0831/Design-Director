@@ -450,6 +450,28 @@
       "stage": "build",
       "use": "先选完整动作周期再按设计节奏抽帧；需要时做透明背景和去溢色，对照原参考修正边缘。",
       "url": "https://www.ffmpeg.org/ffmpeg-filters.html"
+    },
+    {
+      "id": "website-cloner",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "经授权的网页迁移、响应式重建或视觉结构研究",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "entry": ".agents/skills/clone-website/SKILL.md",
+      "ref": "master"
+    },
+    {
+      "id": "frontend-slides",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "HTML 网页幻灯片、离线网页演示或 PPT 转网页",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "entry": "SKILL.md",
+      "ref": "main"
     }
   ]
 }
