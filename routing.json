@@ -80,7 +80,14 @@
         "superdesign-legacy",
         "superdesign-skill",
         "21st-mcp",
-        "vercel-react-view-transitions"
+        "vercel-react-view-transitions",
+        "google-design-md",
+        "astryx",
+        "figma-context-mcp",
+        "leonardo",
+        "tldraw",
+        "webgl-fluid",
+        "roughjs"
       ]
     },
     {
@@ -166,7 +173,13 @@
         "superdesign-legacy",
         "superdesign-skill",
         "21st-mcp",
-        "vercel-react-view-transitions"
+        "vercel-react-view-transitions",
+        "google-design-md",
+        "astryx",
+        "figma-context-mcp",
+        "excalidraw",
+        "leonardo",
+        "tldraw"
       ]
     },
     {
@@ -284,7 +297,14 @@
         "theme-factory",
         "animation-mentor-principles",
         "diagram-design",
-        "superdesign-skill"
+        "superdesign-skill",
+        "figma-context-mcp",
+        "excalidraw",
+        "leonardo",
+        "tldraw",
+        "webgl-fluid",
+        "roughjs",
+        "rembg"
       ]
     },
     {
@@ -326,7 +346,10 @@
         "theme-factory",
         "hallmark",
         "stitch-skills",
-        "superdesign-skill"
+        "superdesign-skill",
+        "google-design-md",
+        "astryx",
+        "leonardo"
       ]
     },
     {
@@ -353,7 +376,8 @@
         "awesome-design-md",
         "ko-design-md",
         "jakub-interface-skills",
-        "stitch-skills"
+        "stitch-skills",
+        "google-design-md"
       ]
     },
     {
@@ -420,7 +444,9 @@
         "frontend-slides",
         "jakub-interface-skills",
         "scroll-world",
-        "vercel-react-view-transitions"
+        "vercel-react-view-transitions",
+        "webgl-fluid",
+        "rembg"
       ]
     },
     {
@@ -453,7 +479,8 @@
         "mengto-skills",
         "google-flow-video",
         "ffmpeg-animation-frames",
-        "scroll-world"
+        "scroll-world",
+        "rembg"
       ]
     },
     {
@@ -487,7 +514,8 @@
         "unity-mcp-coplay",
         "gptnius-skills-library",
         "mengto-skills",
-        "scroll-world"
+        "scroll-world",
+        "webgl-fluid"
       ]
     },
     {
@@ -567,7 +595,11 @@
         "running-biomechanics",
         "prok-sprite-animation",
         "google-flow-video",
-        "ffmpeg-animation-frames"
+        "ffmpeg-animation-frames",
+        "excalidraw",
+        "webgl-fluid",
+        "roughjs",
+        "rembg"
       ]
     },
     {
@@ -612,7 +644,11 @@
         "podo-design-agent-skills",
         "owl-designer-skills",
         "archify",
-        "diagram-design"
+        "diagram-design",
+        "excalidraw",
+        "leonardo",
+        "tldraw",
+        "roughjs"
       ]
     }
   ]
