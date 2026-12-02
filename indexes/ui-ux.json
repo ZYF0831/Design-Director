@@ -730,6 +730,17 @@
       "stage": "build",
       "use": "需要自定义交互画布应用、节点工具、协作或画布 Agent 时参考",
       "url": "https://github.com/tldraw/tldraw"
+    },
+    {
+      "id": "apple-hig-review",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "review",
+      "use": "Apple 平台或明确要求 HIG 的界面审查、跨平台可用性、原生交互与材质设计",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "entry": "SKILL.md",
+      "ref": "main"
     }
   ]
 }
