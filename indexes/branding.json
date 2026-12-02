@@ -264,6 +264,33 @@
       "url": "https://github.com/superdesigndev/superdesign-skill",
       "entry": "skills/superdesign/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "google-design-md",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "plan",
+      "use": "跨 Agent 设计规范、结构化 token 与设计理由、版本差异及规范校验",
+      "url": "https://github.com/google-labs-code/design.md"
+    },
+    {
+      "id": "astryx",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "明确采用 React 19+ 的新项目设计系统或组件主题参考",
+      "url": "https://github.com/meta/astryx"
+    },
+    {
+      "id": "leonardo",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "plan",
+      "use": "按目标对比度生成自适应色阶、浅深主题与语义色",
+      "url": "https://github.com/adobe/leonardo"
     }
   ]
 }
