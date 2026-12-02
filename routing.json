@@ -76,7 +76,11 @@
         "frontend-slides",
         "jakub-interface-skills",
         "scroll-world",
-        "stitch-skills"
+        "stitch-skills",
+        "superdesign-legacy",
+        "superdesign-skill",
+        "21st-mcp",
+        "vercel-react-view-transitions"
       ]
     },
     {
@@ -158,7 +162,11 @@
         "hallmark",
         "website-cloner",
         "jakub-interface-skills",
-        "stitch-skills"
+        "stitch-skills",
+        "superdesign-legacy",
+        "superdesign-skill",
+        "21st-mcp",
+        "vercel-react-view-transitions"
       ]
     },
     {
@@ -229,7 +237,8 @@
         "slidev-skill",
         "archify",
         "diagram-design",
-        "frontend-slides"
+        "frontend-slides",
+        "superdesign-skill"
       ]
     },
     {
@@ -274,7 +283,8 @@
         "algorithmic-art",
         "theme-factory",
         "animation-mentor-principles",
-        "diagram-design"
+        "diagram-design",
+        "superdesign-skill"
       ]
     },
     {
@@ -315,7 +325,8 @@
         "logo-designer",
         "theme-factory",
         "hallmark",
-        "stitch-skills"
+        "stitch-skills",
+        "superdesign-skill"
       ]
     },
     {
@@ -408,7 +419,8 @@
         "website-cloner",
         "frontend-slides",
         "jakub-interface-skills",
-        "scroll-world"
+        "scroll-world",
+        "vercel-react-view-transitions"
       ]
     },
     {
