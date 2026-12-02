@@ -162,6 +162,17 @@
       "stage": "research",
       "use": "优先按任务浏览 SCREENSHOTS 与具体技能说明；游戏任务从 game-development 分类找，不把网页着色器直接用于 Unity。",
       "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "id": "scroll-world",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "明确需要滚动驱动的连续镜头穿越、预渲染场景串联与沉浸式落地页",
+      "url": "https://github.com/oso95/scroll-world",
+      "entry": "skills/scroll-world/SKILL.md",
+      "ref": "main"
     }
   ]
 }
