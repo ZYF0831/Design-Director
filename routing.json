@@ -218,7 +218,19 @@
         "podo-design-agent-skills",
         "owl-inclusive-design",
         "theme-factory",
-        "diagram-design"
+        "diagram-design",
+        "humanizer",
+        "humanizer-zh",
+        "stop-slop",
+        "shuorenhua",
+        "writing-agent",
+        "de-ai-prompt-enhancer",
+        "stop-slop-zh",
+        "writing-md",
+        "qu-ai-wei",
+        "anti-slop-writing",
+        "writing-style-skill",
+        "agent-style"
       ]
     },
     {
@@ -253,7 +265,19 @@
         "archify",
         "diagram-design",
         "frontend-slides",
-        "superdesign-skill"
+        "superdesign-skill",
+        "humanizer",
+        "humanizer-zh",
+        "stop-slop",
+        "shuorenhua",
+        "writing-agent",
+        "de-ai-prompt-enhancer",
+        "stop-slop-zh",
+        "writing-md",
+        "qu-ai-wei",
+        "anti-slop-writing",
+        "writing-style-skill",
+        "agent-style"
       ]
     },
     {
@@ -307,7 +331,28 @@
         "webgl-fluid",
         "roughjs",
         "rembg",
-        "apple-hig-review"
+        "apple-hig-review",
+        "humanizer",
+        "humanizer-zh",
+        "stop-slop",
+        "ai-flavor-remover",
+        "shuorenhua",
+        "nuwa-skill",
+        "writing-agent",
+        "chatgpt-comparison-detection",
+        "de-ai-prompt-enhancer",
+        "aigc-text-detector",
+        "openai-detector",
+        "stop-slop-zh",
+        "writing-md",
+        "humanize-mba-text",
+        "qu-ai-wei",
+        "anti-slop-writing",
+        "humanize-text",
+        "writing-style-skill",
+        "agent-style",
+        "oh-story-claudecode",
+        "aiwritex"
       ]
     },
     {
@@ -352,7 +397,19 @@
         "superdesign-skill",
         "google-design-md",
         "astryx",
-        "leonardo"
+        "leonardo",
+        "humanizer",
+        "humanizer-zh",
+        "stop-slop",
+        "shuorenhua",
+        "writing-agent",
+        "de-ai-prompt-enhancer",
+        "stop-slop-zh",
+        "writing-md",
+        "qu-ai-wei",
+        "anti-slop-writing",
+        "writing-style-skill",
+        "agent-style"
       ]
     },
     {
@@ -605,7 +662,8 @@
         "webgl-fluid",
         "roughjs",
         "rembg",
-        "apple-hig-review"
+        "apple-hig-review",
+        "oh-story-claudecode"
       ]
     },
     {
