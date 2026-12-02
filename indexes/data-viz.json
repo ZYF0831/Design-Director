@@ -87,7 +87,9 @@
       "type": "catalog",
       "stage": "verify",
       "use": "界面规范与无障碍",
-      "url": "https://github.com/vercel-labs/agent-skills"
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "entry": "skills/web-design-guidelines/SKILL.md",
+      "ref": "main"
     },
     {
       "id": "podo-design-agent-skills",
