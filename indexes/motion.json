@@ -472,6 +472,26 @@
       "url": "https://github.com/zarazhangrui/frontend-slides",
       "entry": "SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "jakub-interface-skills",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "catalog",
+      "stage": "review",
+      "use": "界面精修、光学对齐、组件状态、分领域可用性审查；按缺口选 better-ui 等子技能",
+      "url": "https://github.com/jakubkrehel/skills"
+    },
+    {
+      "id": "scroll-world",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "build",
+      "use": "明确需要滚动驱动的连续镜头穿越、预渲染场景串联与沉浸式落地页",
+      "url": "https://github.com/oso95/scroll-world",
+      "entry": "skills/scroll-world/SKILL.md",
+      "ref": "main"
     }
   ]
 }
