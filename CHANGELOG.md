@@ -41,4 +41,6 @@
 
 - 高星设计 Skill 批次：5 新增（archify、diagram-design、hallmark、website-cloner、frontend-slides），5 旧条目复核具体入口或 README 并补写报告。Taste Stop hook 与 Impeccable launcher 需先审阅。正式资源 170、研究映射 235；保持 v0.8，未执行或实测。
 
+- 后续设计 Skill 清单：7项复用同日已核报告；新增 Jakub Krehel Interface Skills（目录）、Scroll World（单项 Skill）、Google Stitch Design Skills（目录），三份独立报告并核查 MIT/Apache-2.0 LICENSE。保留默认任务卡，按需检索；付费视频生成及 Stitch 云端调用须授权。正式资源 173、研究映射 238；未执行，v0.8 不变。
+
 后续维护：新日期有实际变动才新增日期章节；当天有后续变动则合并到已有章节，不重复创建版本。
