@@ -195,6 +195,17 @@
       "url": "https://github.com/zarazhangrui/frontend-slides",
       "entry": "SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "superdesign-skill",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "skill",
+      "stage": "plan",
+      "use": "确需多方案视觉探索、共享画布、现有设计系统提取或跨会话草案迭代",
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "entry": "skills/superdesign/SKILL.md",
+      "ref": "main"
     }
   ]
 }
