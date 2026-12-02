@@ -4470,6 +4470,39 @@
         "verification": "not_tested",
         "cost_band": "variable"
       }
+    },
+    {
+      "id": "apple-hig-review",
+      "name": "Apple HIG Review (dickwu)",
+      "type": "skill",
+      "repository": "dickwu/apple-design-skill",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "entry_file": "SKILL.md",
+      "ref": "main",
+      "stage": "review",
+      "trigger": "Apple 平台或明确要求 HIG 的界面审查、跨平台可用性、原生交互与材质设计",
+      "conditions": "非 Apple 官方 Skill；与 emilkowalski 的 apple-design 名称冲突，不同时安装。只按问题取重点引用，不默认全量8–12文件；Apple 专有规范不强制跨平台。项目代码 MIT，HIG 原文不在 MIT 许可范围；不复制原文或自动执行抓取脚本。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "graphic",
+        "typography",
+        "motion",
+        "game"
+      ],
+      "source": "user-design-skill-2026-12-03",
+      "source_check": "README、SKILL.md、LICENSE、8个重点引用文件正文；SKILL blob 433da56a5683ca10e06f97d09d2caa3c861e1f1b",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "明确 Apple 平台审查缺口；入口及重点规则已核，未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {
