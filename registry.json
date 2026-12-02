@@ -5114,6 +5114,937 @@
         "verification": "not_tested",
         "cost_band": "unknown"
       }
+    },
+    {
+      "id": "openstax-gestalt",
+      "name": "OpenStax Psychology 2e: Gestalt",
+      "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "分组、图底、连续性与知觉语境",
+      "conditions": "教材不是特定界面实验；不以固定阅读路径预测用户。",
+      "domains": [
+        "foundation",
+        "graphic",
+        "ui-ux",
+        "game",
+        "spatial"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "教材§5.6正文检索结果",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "getty-design-principles",
+      "name": "Getty Principles of Design",
+      "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "构成、均衡、比例、重复和节奏",
+      "conditions": "馆方版权；仅原创方法摘要，不转载图表。",
+      "domains": [
+        "foundation",
+        "graphic",
+        "branding",
+        "typography",
+        "spatial",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "单页PDF文本与截图均核",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "w3c-css-color4",
+      "name": "W3C CSS Color 4",
+      "url": "https://www.w3.org/TR/2026/CRD-css-color-4-20261103/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "OKLCH、色彩空间和色域",
+      "conditions": "草案非最终固定标准；不用于推断印刷专色或物理样品。",
+      "domains": [
+        "foundation",
+        "web",
+        "ui-ux",
+        "graphic",
+        "branding"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "2026-11-03候选推荐草案 §9.2检索正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "icc-color-management",
+      "name": "ICC color management FAQ",
+      "url": "https://www.color.org/faqs/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "色彩管理与ICC配置",
+      "conditions": "不同工厂设备与纸张配置不同，需实际测量。",
+      "domains": [
+        "foundation",
+        "graphic",
+        "pdf",
+        "packaging",
+        "industrial",
+        "video"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "ICC FAQ检索正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "icc-profile-registry",
+      "name": "ICC Profile Registry",
+      "url": "https://registry.color.org/profile-registry/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "标准印刷条件与ICC配置查找",
+      "conditions": "不下载全部配置，不擅自指定TAC或CMYK。",
+      "domains": [
+        "pdf",
+        "packaging",
+        "foundation"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "注册表正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "wcag22",
+      "name": "WCAG 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "网页无障碍成功准则",
+      "conditions": "不是印刷/建筑全部无障碍规范；不能仅凭自动扫描称合规。",
+      "domains": [
+        "foundation",
+        "ui-ux",
+        "web",
+        "data-viz",
+        "design-research"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方2024-12-12推荐正文入口",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "smarthistory-visual-analysis",
+      "name": "Smarthistory art historical analysis",
+      "url": "https://smarthistory.org/introduction-to-art-historical-analysis",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "形式分析、构图与空间",
+      "conditions": "审美判断有语境，不冒称实际看过全部作品。",
+      "domains": [
+        "foundation",
+        "graphic",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "教育文章正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "smarthistory-iconography",
+      "name": "Smarthistory iconography",
+      "url": "https://smarthistory.org/introduction-iconographic-analysis/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "图像志、文化符号与语境",
+      "conditions": "图像志不等于全部符号学，具体文化出处另核。",
+      "domains": [
+        "foundation",
+        "graphic",
+        "branding",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "教育文章正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "sep-peirce-signs",
+      "name": "Stanford Encyclopedia: Peirce signs",
+      "url": "https://plato.stanford.edu/entries/peirce-semiotics/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "符号学的像似、指示、象征",
+      "conditions": "哲学术语不是设计心理实测，不复制条目。",
+      "domains": [
+        "foundation",
+        "branding",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "百科第3.4节及2024归档相关段落检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "met-art-timeline",
+      "name": "Met Heilbrunn Timeline",
+      "url": "https://www.metmuseum.org/met-publications/heilbrunn-timeline-of-art-history",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "按年代地域与主题的艺术史查证",
+      "conditions": "未逐篇阅读或审阅馆藏；作品图像权利单核。",
+      "domains": [
+        "foundation",
+        "graphic",
+        "branding"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "博物馆项目介绍正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "vam-arts-crafts",
+      "name": "V&A Arts and Crafts",
+      "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "工艺美术运动的制造与社会背景",
+      "conditions": "文章图像有权利限制；不以单一案例概括所有地域。",
+      "domains": [
+        "foundation",
+        "industrial",
+        "graphic",
+        "spatial"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "博物馆2026-12-01文章检索正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "vam-art-nouveau",
+      "name": "V&A Art Nouveau",
+      "url": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "新艺术跨地域形态与结构装饰",
+      "conditions": "不把新艺术压成固定模板；原作品版权另查。",
+      "domains": [
+        "foundation",
+        "graphic",
+        "branding",
+        "spatial"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "博物馆2025-02-25文章检索正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "design-council-diamond",
+      "name": "Design Council Double Diamond",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "发散收敛与设计验证",
+      "conditions": "图示CC BY 4.0；本文原创方法摘要，非僵化四步。",
+      "domains": [
+        "foundation",
+        "design-research",
+        "industrial",
+        "packaging",
+        "spatial",
+        "branding"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方页面 Discover/Define/Develop/Deliver 段落",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "govuk-user-research",
+      "name": "GOV.UK User research",
+      "url": "https://www.gov.uk/service-manual/user-research",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "招募、观察、访谈与可用性研究",
+      "conditions": "各方法详细子页按任务再读；不虚构研究结果。",
+      "domains": [
+        "design-research",
+        "foundation",
+        "ui-ux",
+        "industrial",
+        "spatial"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方手册章节目录及方法说明",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "fefco-box-code",
+      "name": "FEFCO corrugated packaging code",
+      "url": "https://www.fefco.org/technical-information/fefco-code",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "瓦楞包装结构分类和代码",
+      "conditions": "未通读12版PDF；不是所有折叠纸盒标准，实际刀模需工厂确认。",
+      "domains": [
+        "packaging",
+        "industrial"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方代码介绍及12版说明",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "adobe-print-bleed",
+      "name": "Adobe Illustrator printer marks and bleeds",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/add-printers-marks-and-bleeds.html",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "出血、裁切与套准标记",
+      "conditions": "不把Adobe示例值当统一印厂规定；未实际导出。",
+      "domains": [
+        "packaging",
+        "pdf",
+        "graphic"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方2026-10-25文档正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "adobe-pdf-output",
+      "name": "Adobe PDF print output",
+      "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "PDF出血、标记与输出颜色",
+      "conditions": "并未核查具体工厂或全部PDF/X条款。",
+      "domains": [
+        "pdf",
+        "packaging",
+        "graphic"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方2026-10-25文档正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "gs1-barcode-quality",
+      "name": "GS1 barcode quality guidance",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "条码尺寸静区、印刷对比与扫描",
+      "conditions": "具体码制、尺寸、位置按当期标准；不生成虚假商品编码。",
+      "domains": [
+        "packaging",
+        "graphic"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方2024-08-30说明",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "music-theory-lessons",
+      "name": "musictheory.net",
+      "url": "https://www.musictheory.net/lessons",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "乐理、音程、节拍、调式、和弦与声部",
+      "conditions": "未听练习或通读每课；不复制示例音乐。",
+      "domains": [
+        "audio",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "公开课程目录正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "ableton-learning-music",
+      "name": "Ableton Learning Music",
+      "url": "https://learningmusic.ableton.com/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "音乐创作节奏、旋律、五声、段落与配器基础",
+      "conditions": "互动课程未实播，不复用非授权音频。",
+      "domains": [
+        "audio",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方课程目录及入门正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "ableton-learning-synths",
+      "name": "Ableton Learning Synths",
+      "url": "https://learningsynths.ableton.com/en/get-started",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "合成器振荡器、包络、滤波及调制",
+      "conditions": "未运行合成器；不承诺指定音色。",
+      "domains": [
+        "audio",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方课目与配方检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "audacity-loudness",
+      "name": "Audacity Loudness Normalisation",
+      "url": "https://www.audacityteam.org/manual/effects/volume-and-compression/loudness-normalisation/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "响度标准化与音轨一致性",
+      "conditions": "工具未安装；版本及真实试听待核。",
+      "domains": [
+        "audio",
+        "video",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方手册正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "w3c-clreq",
+      "name": "W3C 中文排版需求",
+      "url": "https://www.w3.org/TR/clreq/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "中文禁则、标点、版心、竖排与混排",
+      "conditions": "文档描述多种地域实践；非任意固定数值通用。",
+      "domains": [
+        "typography",
+        "pdf",
+        "graphic",
+        "web",
+        "ui-ux"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方§6、§7相关正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "fontforge-tutorial",
+      "name": "FontForge tutorial",
+      "url": "https://fontforge.org/docs/tutorial.html",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "轮廓、字形、度量与字体工程",
+      "conditions": "技术教程非汉字美学；未运行软件或审计许可。",
+      "domains": [
+        "typography",
+        "graphic",
+        "branding"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方教程目录与字形创建正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "umn-human-dimensioning",
+      "name": "UMN Human Dimensioning Lab",
+      "url": "https://design.umn.edu/human-dimensioning-lab",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "人体测量与包容性产品设计",
+      "conditions": "无具体人体数据库授权或尺寸标准，不编造人体参数。",
+      "domains": [
+        "industrial",
+        "design-research"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "大学实验室研究范围正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "freecad-features",
+      "name": "FreeCAD features",
+      "url": "https://www.freecad.org/features",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "参数化CAD、约束草图、真实单位与输出",
+      "conditions": "软件未运行、具体许可/插件未核；不以CAD证明结构安全。",
+      "domains": [
+        "industrial",
+        "3d",
+        "packaging"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方功能页面正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "institute-of-making-materials",
+      "name": "Institute of Making Materials Library",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/selections/everyday",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "日常材料、触感与CMF参考",
+      "conditions": "未查看每个材料技术数据；具体物性及安全另测。",
+      "domains": [
+        "industrial",
+        "packaging",
+        "spatial",
+        "graphic"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "材料集合页面正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "cpsc-toy-safety",
+      "name": "CPSC Toy Safety FAQ",
+      "url": "https://www.cpsc.gov/FAQ/Toy-Safety",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "毛绒与儿童玩具安全核查",
+      "conditions": "美国适用，实际法规版本和目标市场单核，不作认证结论。",
+      "domains": [
+        "industrial",
+        "graphic",
+        "packaging"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方FAQ含填充玩具条款及小零件要求",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "adobe-photo-exposure",
+      "name": "Adobe exposure settings",
+      "url": "https://www.adobe.com/creativecloud/photography/hub/guides/camera-exposure-camera-settings.html",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "摄影曝光、光圈、快门与感光设定",
+      "conditions": "未拍摄实测，ISO不等于实际进光量。",
+      "domains": [
+        "video",
+        "graphic"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "官方指南正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "depauw-film-analysis",
+      "name": "DePauw film analysis guide",
+      "url": "https://libguides.depauw.edu/c.php?g=1302554&p=9691261",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "场面调度、摄影、剪辑、声音分析",
+      "conditions": "Yale原入口未取得，不宣称通读原教材或观看影片。",
+      "domains": [
+        "video",
+        "motion",
+        "game"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "大学图书馆对Yale六部分术语的说明",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "smithsonian-exhibition-access",
+      "name": "Smithsonian accessible exhibition guide",
+      "url": "https://www.wbdg.org/ffc/smithsonian-guidelines-for-accessible-exhibition-design",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "可达展览与现场验证",
+      "conditions": "未读取整份指南，不替代当地建筑消防和无障碍规范。",
+      "domains": [
+        "spatial",
+        "design-research"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "WBDG官方指南入口及适用范围",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "openstax-positioning",
+      "name": "OpenStax Product Positioning",
+      "url": "https://openstax.org/books/principles-marketing/pages/5-6-product-positioning",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "市场细分、受众与定位陈述",
+      "conditions": "不把品牌形象直接等同市场业绩。",
+      "domains": [
+        "branding",
+        "design-research"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "教材§5.6正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "openstax-branding",
+      "name": "OpenStax Branding and Brand Development",
+      "url": "https://openstax.org/books/principles-marketing/pages/9-5-branding-and-brand-development",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "品牌利益、价值、命名与发展",
+      "conditions": "教材示例非本项目调研；命名需要商标核查。",
+      "domains": [
+        "branding",
+        "writing"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "教材§9.5正文检索",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
+    },
+    {
+      "id": "wilke-dataviz",
+      "name": "Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/",
+      "type": "reference",
+      "stage": "research",
+      "trigger": "统计图形选型、量值与不确定性",
+      "conditions": "手稿CC BY-NC-ND 4.0，不复刻图文或再分发改编；未逐章阅读。",
+      "domains": [
+        "data-viz",
+        "design-research",
+        "presentation"
+      ],
+      "source": "design-foundations-2026-12-03",
+      "source_check": "作者手稿主页、量值与不确定性章节正文",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "学科基础或权威规范入口，适用时优先；未实测",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
     }
   ],
   "recent_design": {
@@ -5937,6 +6868,67 @@
         "taste"
       ],
       "notes": "22个去重名称；21个候选新增，部分同名匹配待确认；检测器仅研究背景，按实际语体与授权择一编辑。"
+    },
+    "design_foundations_2026_12_03": {
+      "resource_ids": [
+        "openstax-gestalt",
+        "getty-design-principles",
+        "w3c-css-color4",
+        "icc-color-management",
+        "icc-profile-registry",
+        "wcag22",
+        "smarthistory-visual-analysis",
+        "smarthistory-iconography",
+        "sep-peirce-signs",
+        "met-art-timeline",
+        "vam-arts-crafts",
+        "vam-art-nouveau",
+        "design-council-diamond",
+        "govuk-user-research",
+        "fefco-box-code",
+        "adobe-print-bleed",
+        "adobe-pdf-output",
+        "gs1-barcode-quality",
+        "music-theory-lessons",
+        "ableton-learning-music",
+        "ableton-learning-synths",
+        "audacity-loudness",
+        "w3c-clreq",
+        "fontforge-tutorial",
+        "umn-human-dimensioning",
+        "freecad-features",
+        "institute-of-making-materials",
+        "cpsc-toy-safety",
+        "adobe-photo-exposure",
+        "depauw-film-analysis",
+        "smithsonian-exhibition-access",
+        "openstax-positioning",
+        "openstax-branding",
+        "wilke-dataviz"
+      ],
+      "modules": [
+        "perception",
+        "color",
+        "composition",
+        "semiotics",
+        "history",
+        "method",
+        "packaging",
+        "illustration",
+        "audio",
+        "chinese-type",
+        "industrial",
+        "ip-merch",
+        "photography-film",
+        "spatial",
+        "print-editorial",
+        "design-research",
+        "brand-strategy",
+        "data-viz",
+        "writing",
+        "game-level"
+      ],
+      "notes": "基础知识补全与专项路由，非全教材通读和实际成品测试"
     }
   }
 }
