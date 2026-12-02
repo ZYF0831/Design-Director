@@ -86,6 +86,7 @@
 用途：UI 规范审查  
 可复用规则：核查交互语义、键盘、焦点、文本和响应式；实际执行测试而非仅阅读代码。  
 限制：当前具体技能名与路径需核对。
+复核（2026-12-03）：官方 Skill v1.1.0 与附属 references/command.md 正文已取得，blob 6e67f6e080d104973fe89a7903464c74d980edca / 3eb3a212b7b89493922ea418489d4c6f67ae8bd5。新入口 skills/web-design-guidelines/SKILL.md。内置固定规则快照，不必每次联网。按实际文件/行号定位语义控件、焦点、表单、动效、性能、i18n 问题；源码检查不等于实际视觉通过。避免对同一缺陷重复审查；原生控件优先。README 声明 MIT，仓库 LICENSE 未取得；未执行。
 
 ## prototype
 来源：https://github.com/emilkowalski/skills  
