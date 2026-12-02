@@ -1412,6 +1412,24 @@
       "heading": "frontend-slides",
       "evidence": "具体 SKILL.md 正文；blob 9b8374bf128db6d5c18921d170bdc6a230808f82",
       "source": "https://github.com/zarazhangrui/frontend-slides"
+    },
+    "jakub-interface-skills": {
+      "file": "research/resources/design-skills-followup.md",
+      "heading": "jakub-interface-skills",
+      "evidence": "README、better-interface/SKILL.md、better-ui/SKILL.md、LICENSE 正文",
+      "source": "https://github.com/jakubkrehel/skills"
+    },
+    "scroll-world": {
+      "file": "research/resources/design-skills-followup.md",
+      "heading": "scroll-world",
+      "evidence": "README、skills/scroll-world/SKILL.md、LICENSE 正文；blob b4c97cdb7a63d993d45adf87c30cb49eea59a854",
+      "source": "https://github.com/oso95/scroll-world"
+    },
+    "stitch-skills": {
+      "file": "research/resources/design-skills-followup.md",
+      "heading": "stitch-skills",
+      "evidence": "README、generate-design/SKILL.md、extract-design-md/SKILL.md、LICENSE 正文",
+      "source": "https://github.com/google-labs-code/stitch-skills"
     }
   }
 }
