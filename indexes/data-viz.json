@@ -130,6 +130,42 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "entry": "skills/diagram-design/SKILL.md",
       "ref": "main"
+    },
+    {
+      "id": "excalidraw",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "tool",
+      "stage": "plan",
+      "use": "早期线框图、关卡路线、脑图、流程图与可编辑手绘白板",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "id": "leonardo",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "plan",
+      "use": "按目标对比度生成自适应色阶、浅深主题与语义色",
+      "url": "https://github.com/adobe/leonardo"
+    },
+    {
+      "id": "tldraw",
+      "tier": "B",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "需要自定义交互画布应用、节点工具、协作或画布 Agent 时参考",
+      "url": "https://github.com/tldraw/tldraw"
+    },
+    {
+      "id": "roughjs",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "build",
+      "use": "程序化手绘线条、草图图标和可控纹理轮廓",
+      "url": "https://github.com/rough-stuff/rough"
     }
   ]
 }
