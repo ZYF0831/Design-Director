@@ -1514,6 +1514,132 @@
       "heading": "apple-hig-review",
       "evidence": "README、SKILL.md、LICENSE、8个重点引用文件正文；SKILL blob 433da56a5683ca10e06f97d09d2caa3c861e1f1b",
       "source": "https://github.com/dickwu/apple-design-skill"
+    },
+    "humanizer": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "humanizer",
+      "evidence": "SKILL.md bc51a89764e96c0178c707a2a7158d8dca4e6920；MIT LICENSE 正文",
+      "source": "https://github.com/blader/humanizer"
+    },
+    "humanizer-zh": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "humanizer-zh",
+      "evidence": "SKILL.md ef07b54da21a41d4a7e4fe0b0afb928f597eb684；MIT LICENSE 正文",
+      "source": "https://github.com/op7418/Humanizer-zh"
+    },
+    "stop-slop": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "stop-slop",
+      "evidence": "SKILL.md 83f2032fde406e97492ec48ee05ebe46f6403109；MIT LICENSE 正文",
+      "source": "https://github.com/hardikpandya/stop-slop"
+    },
+    "ai-flavor-remover": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "ai-flavor-remover",
+      "evidence": "README e1b98a70194b5442ec9f7dcdc572b94d89b66807",
+      "source": "https://github.com/hylarucoder/ai-flavor-remover"
+    },
+    "shuorenhua": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "shuorenhua",
+      "evidence": "README 81c9be348a622ab53a7194a43226df54bfc685c7；SKILL.md ebfa40f7f1bf4437a4bd0c4950ec2678c53df4cf",
+      "source": "https://github.com/MrGeDiao/shuorenhua"
+    },
+    "nuwa-skill": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "nuwa-skill",
+      "evidence": "README a89dee6d4c3504ecb9d264e90770745c9238c8e7；SKILL.md a0daae1ce2b0e329ff8d2b689668c87f653a828f",
+      "source": "https://github.com/alchaincyf/nuwa-skill"
+    },
+    "writing-agent": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "writing-agent",
+      "evidence": "README 84e8c7fa428acf24da5727bd1121eb8d0dad6a81",
+      "source": "https://github.com/dongbeixiaohuo/writing-agent"
+    },
+    "chatgpt-comparison-detection": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "chatgpt-comparison-detection",
+      "evidence": "README 217b1921e490fb2fb974c2dd70e7208f31d58711",
+      "source": "https://github.com/Hello-SimpleAI/chatgpt-comparison-detection"
+    },
+    "de-ai-prompt-enhancer": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "de-ai-prompt-enhancer",
+      "evidence": "README ffd214e9da39f6b534e4fd1af5e1423d5264cf30；SKILL.md 7879271b99710445946c1e22f29a7d2070a685fc",
+      "source": "https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL"
+    },
+    "aigc-text-detector": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "aigc-text-detector",
+      "evidence": "README 7096b3d0744abe8184411502814dad5089308682",
+      "source": "https://github.com/YuchuanTian/AIGC_text_detector"
+    },
+    "openai-detector": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "openai-detector",
+      "evidence": "README 0bda9c55ac4e67769dedc126cf8e94ae614c22e6",
+      "source": "https://github.com/promptslab/openai-detector"
+    },
+    "stop-slop-zh": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "stop-slop-zh",
+      "evidence": "SKILL.md 33c1a7b7f56457ef53121811aea845127d804ed1",
+      "source": "https://github.com/VincentOld/stop-slop-zh"
+    },
+    "writing-md": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "writing-md",
+      "evidence": "README cf1c20d0e880c03c8ee079553378482e938e25a1；WRITING.md dde45975fa91067fc6c175c74bd16705d497f89f",
+      "source": "https://github.com/Anbeeld/WRITING.md"
+    },
+    "humanize-mba-text": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "humanize-mba-text",
+      "evidence": "SKILL.md 0a4ada41ebbfbf196e965c3463cb002293570bf4",
+      "source": "https://github.com/stephenlzc/humanize-mba-text-skill"
+    },
+    "qu-ai-wei": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "qu-ai-wei",
+      "evidence": "SKILL.md 2ae34cb2dcf6c9bc39c44634c32181389b75684a；MIT LICENSE 正文",
+      "source": "https://github.com/LifelongLazyLearner/qu-ai-wei"
+    },
+    "anti-slop-writing": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "anti-slop-writing",
+      "evidence": "README aecc796259163e71b23d8eaec99d23c771d46ed9；SKILL.md 7bd4d9cb25c6ec1ac37ba0dbebab77d84a65e40d",
+      "source": "https://github.com/adewale/anti-slop-writing"
+    },
+    "humanize-text": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "humanize-text",
+      "evidence": "README d2aeedbcc04230b9512b91a593c464c672554b12",
+      "source": "https://github.com/lynote-ai/humanize-text"
+    },
+    "writing-style-skill": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "writing-style-skill",
+      "evidence": "README 1ef85ef4b8be51633d9593c64a0a88bf5520f125；SKILL.md fa3ab6fb461b4d934beb68d58ced90ce20c04caa",
+      "source": "https://github.com/jzOcb/writing-style-skill"
+    },
+    "agent-style": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "agent-style",
+      "evidence": "README 7307da6ca2ed58357c56979ce887bd627b81a8a7",
+      "source": "https://github.com/yzhao062/agent-style"
+    },
+    "oh-story-claudecode": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "oh-story-claudecode",
+      "evidence": "README 12cdfe5ddf822360087390e14399bf6967a127ba",
+      "source": "https://github.com/zenstory-ai/oh-story-claudecode"
+    },
+    "aiwritex": {
+      "file": "research/resources/writing-quality.md",
+      "heading": "aiwritex",
+      "evidence": "README 16da49bb98e7fbea7a7eefee03ec79f78fdffa93",
+      "source": "https://github.com/iniwap/AIWriteX"
     }
   }
 }
