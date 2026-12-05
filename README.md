@@ -1,6 +1,8 @@
 # Design Director v0.9
 面向 AI Agent 的跨媒介设计知识库，提供轻量知识调度、设计指导、Skill/MCP/插件按需获取、质量验收及交付前的匿名化使用反馈。242 个正式资源 + 独立参考入口，307 条研究映射，41 张任务卡覆盖 19 领域。
 
+维护本仓库先读 [AGENTS.md](AGENTS.md) 与 [STATE.md](STATE.md)；日常设计只按本分支 [SKILL.md](SKILL.md) 执行，不加载维护上下文。
+
 ## 使用（只读总控）
 读取 [SKILL.md](SKILL.md) 并遵循。支持 Codex、Claude Code、Antigravity 等具备终端的 Agent；无终端或不能运行 Python 时，读取 packets/ 对应领域 Markdown 的相关一节。不默认读取整个注册表、研究报告或 Skill。
 ```bash
