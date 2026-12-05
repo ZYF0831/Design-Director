@@ -1,5 +1,7 @@
 # Personal Adaptive Skill Distillation · v1.0 experimental
 单人、本地、默认零注入。目标是在不修改模型权重下，筛选并压缩真正改善个人任务质量的执行策略。不是无限制 RSI。
+> 当前阶段以 [PILOT.md](PILOT.md) 为准：仅本地经验采集；下述固定灰测和浮点权重为历史原型，已冻结，不运行、不晋级。新的双路径探索、配额及状态式生命周期尚待真实样本验证。
+
 ## 结构
 - 旧 registry/research/packets 保留为离线研究层，默认不加载；原 scripts/qa.py 保留。
 - 新资料依旧按 MAINTENANCE.md 去重、调研、入库；任何可执行策略先进入候选池，不自动获得执行权。
