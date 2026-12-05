@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "experimental": true,
+  "default_enabled": false,
+  "gray_rate": 0.05,
+  "control_rate": 0.1,
+  "active_cap_per_engine_version": 20,
+  "max_injected": 1,
+  "max_patch_chars": 40,
+  "max_weight_step": 0.05,
+  "weight_min": 0.1,
+  "weight_max": 0.9,
+  "auto_promote": false,
+  "external_feedback": false,
+  "extra_generation_default": false
+}
