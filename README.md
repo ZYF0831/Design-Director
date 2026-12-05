@@ -1,6 +1,8 @@
 # Design Director v1.0 实验分支
 单人私有、自适应 Skill 蒸馏；默认直接执行，原知识库保留但不进入日常执行链。[实验架构、灰测与参考研究](evolution/README.md)。当前只进行 [20–30次真实任务采集试点](evolution/PILOT.md)，本地 `scripts/log_exp.py`，明确授权后才记录。旧状态机冻结，不运行灰测或调权；不宣称收益。
 
+维护本仓库先读 [AGENTS.md](AGENTS.md) 与 [STATE.md](STATE.md)；日常设计只按本分支 [SKILL.md](SKILL.md) 执行，不加载维护上下文。
+
 以下 v0.9 说明为离线研究与兼容入口，不是本分支默认运行流程。
 
 # Design Director v0.9
