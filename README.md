@@ -1,5 +1,5 @@
 # Design Director v1.0 实验分支
-单人私有、自适应 Skill 蒸馏；默认直接执行，原知识库保留但不进入日常执行链。[实验架构、灰测与参考研究](evolution/README.md)。运行 `python scripts/personal_evolve.py selftest` 进行合成状态机自检。真实生图对照、评判器与宿主接入尚未完成，不宣称收益。
+单人私有、自适应 Skill 蒸馏；默认直接执行，原知识库保留但不进入日常执行链。[实验架构、灰测与参考研究](evolution/README.md)。当前只进行 [20–30次真实任务采集试点](evolution/PILOT.md)，本地 `scripts/log_exp.py`，明确授权后才记录。旧状态机冻结，不运行灰测或调权；不宣称收益。
 
 以下 v0.9 说明为离线研究与兼容入口，不是本分支默认运行流程。
 
