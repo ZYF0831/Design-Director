@@ -3,7 +3,7 @@
 所有 AI 默认读取根目录 [SKILL.md](SKILL.md)，再遵循 [v1.0-experiment 权威规则](https://github.com/ZYF0831/Design-Director/blob/rsi-v1-experiment/SKILL.md)。默认直出、按实际缺口查资料；不默认运行 v0.9 的任务卡调度。main 保留研究库，实验代码仍在独立分支，未经验证不宣称提升。
 
 ## v0.9 离线研究与兼容说明（非默认执行流程）
-面向 AI Agent 的跨媒介设计知识库，提供轻量知识调度、设计指导、Skill/MCP/插件按需获取、质量验收及交付前的匿名化使用反馈。220 个正式资源 + 独立参考入口，308 条研究映射，41 张任务卡覆盖 19 领域。
+面向 AI Agent 的跨媒介设计知识库，提供轻量知识调度、设计指导、Skill/MCP/插件按需获取、质量验收及交付前的匿名化使用反馈。243 个正式资源（其中 220 个 registry.resources 直接条目，23 个独立目录条目）+ 1 个独立参考入口，308 条研究映射，41 张任务卡覆盖 19 领域。
 
 维护本仓库先读 [AGENTS.md](AGENTS.md) 与 [STATE.md](STATE.md)；日常设计按根目录 [SKILL.md](SKILL.md) 转入 v1.0 默认试点，不加载维护上下文。
 
