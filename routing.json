@@ -568,6 +568,7 @@
         "成片"
       ],
       "resources": [
+        "seedance-2-5-prompt-guide",
         "video-shotcraft",
         "openmotion",
         "hyperframes",

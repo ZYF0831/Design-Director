@@ -3,6 +3,15 @@
   "label": "视频与影视",
   "resources": [
     {
+      "id": "seedance-2-5-prompt-guide",
+      "tier": "S",
+      "evidence": "E0",
+      "type": "reference",
+      "stage": "video",
+      "use": "Seedance 2.5 视频生成提示词、分镜时间轴、多模态参考、编辑、延长及音画控制",
+      "url": "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide?lang=zh"
+    },
+    {
       "id": "video-shotcraft",
       "tier": "S",
       "evidence": "E0",

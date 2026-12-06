@@ -6045,6 +6045,31 @@
         "verification": "not_tested",
         "cost_band": "free"
       }
+    },
+    {
+      "id": "seedance-2-5-prompt-guide",
+      "name": "Doubao-Seedance-2.5 官方提示词指南与模板入口",
+      "url": "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide?lang=zh",
+      "type": "reference",
+      "stage": "video",
+      "trigger": "Seedance 2.5 视频生成提示词、分镜时间轴、多模态参考、编辑、延长及音画控制",
+      "conditions": "仅在明确使用 Seedance 2.5 或有对应提示词知识缺口时优先读取；模板入口、Markdown 直链未取得正文；不自动生成、上传素材、安装 Skill 或调用付费 API。",
+      "domains": [
+        "video"
+      ],
+      "source": "official-volcengine-2026-12-06",
+      "source_check": "官方火山方舟指南及教程搜索索引正文摘录；直接访问失败，飞书模板正文待核",
+      "auto_execute": false,
+      "rating": {
+        "tier": "S",
+        "status": "provisional",
+        "reason": "用户指定高优先级；模型专属官方提示词规范，匹配任务优先，非通用默认加载或实测结论",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "free"
+      }
     }
   ],
   "recent_design": {
