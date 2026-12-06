@@ -1,15 +1,13 @@
 ---
 name: design-director
-description: Low-cost design direction, task routing and visual QA across media.
+description: Default entry to Design Director v1.0 experimental zero-injection execution; legacy research remains available.
 ---
-# Design Director v0.9
-目标：降总消耗、精准、提升审美与一次通过率。用户显式风格/参考图 > 项目 DESIGN.md > 卡片默认审美 DON'T；安全、功能、适用无障碍不可豁免。宿主原生工具与现有技术栈优先。
-- L0 小改：沿用规范，只验收，不检索。
-- L1 默认：`python scripts/task.py "任务原文"`，只读主卡；明确复合任务最多补一张约束卡，不启动第二套流程。冲突用 `--domain ID`。
-- L2 卡片不足才用 `--level 2`，按缺口读一项知识或备选；L3 新风格/精品才补查案例。禁止默认全库/报告/Skill 阅读。
-- 无终端：读 `packets/<domain>.md` 相关一节，复合才读 packets/composites.md。领域用 `search.py --domains` 或 packets/ 文件名定位。
-- DO 先定视觉；DON'T 防返工；硬检运行宿主或 `scripts/qa.py`，缺测量标 NOT_RUN；自检看实际渲染/播放/试玩，失败修正再验。仅 TOOL 触发条件满足才加载，备选不同时启用。硬检细节按需读 workflows/hard-checks.md。
-- 未命中：`python scripts/search.py --task ID --query 关键词 --limit 1`；详情 --show ID，研究 --research ID。必要时读 workflows/operating.md。
-- E0 非实测，D 禁用。第三方不自动安装/执行/上传/购买；核对入口、许可、权限、兼容性。授权后才公开脱敏数据。
-- 交付前按 FEEDBACK.md 生成≤512B实际反馈；已有授权且接收端有效则自动发送一次，拒绝则跳过；不重复告知或询问，不阻塞交付。
-- 丢垃圾/入库：读 MAINTENANCE.md，先增量整理已授权接收的反馈，再逐项报告、同步索引、运行 `python scripts/validate.py`、更新当天日志；未完成如实标注。
+# Design Director v1.0-experiment · 默认执行入口
+
+- 所有 Agent（含直接读取 main 或裸仓库 URL 的宿主）默认先读 [v1.0 唯一权威执行规则](https://github.com/ZYF0831/Design-Director/blob/rsi-v1-experiment/SKILL.md)，以其最新内容为准；不要默认执行 v0.9 或加载旧任务卡。
+- 若无法访问实验分支，按下列最小规则直接执行；不因此退回 v0.9 的默认知识注入。
+- 用户显式意图、参考图与项目规范优先；安全、功能、权限和适用无障碍不可豁免。
+- 日常任务默认用宿主工具直出；不默认读 registry/research/packets，不增加思考、工具调用或生成次数。仅实际知识缺口或明确研究任务，才按 [v0.9 离线研究规则](workflows/legacy-v0.9-skill.md) 检索。
+- 验收实际产出，未实测标 NOT_RUN。当前仅进行 20–30 次真实任务采集试点，不主动灰测、调权、晋级或调用旧 personal_evolve.py。仅在所有者授权、具备持久私有写入权限且实验分支采集脚本可用时，按实验分支 evolution/PILOT.md 调用 scripts/log_exp.py；无权限或不可执行则正常交付，不假装记录。沉默不算满意，同任务复用 ID。不外发、不提交私人数据。
+- 资源维护仍按 MAINTENANCE.md；不自动安装、执行或购买外部工具，不自动合并实验代码。默认无公共反馈、额外生成或后台任务。
+- 这是所有者指定的默认试点入口，不代表 v1.0 已正式发布或性能已验证。旧资源与 v0.9 研究系统完整保留。

@@ -1,10 +1,14 @@
-# Design Director v0.9
+# Design Director · v1.0 默认试点入口
+
+所有 AI 默认读取根目录 [SKILL.md](SKILL.md)，再遵循 [v1.0-experiment 权威规则](https://github.com/ZYF0831/Design-Director/blob/rsi-v1-experiment/SKILL.md)。默认直出、按实际缺口查资料；不默认运行 v0.9 的任务卡调度。main 保留研究库，实验代码仍在独立分支，未经验证不宣称提升。
+
+## v0.9 离线研究与兼容说明（非默认执行流程）
 面向 AI Agent 的跨媒介设计知识库，提供轻量知识调度、设计指导、Skill/MCP/插件按需获取、质量验收及交付前的匿名化使用反馈。242 个正式资源 + 独立参考入口，307 条研究映射，41 张任务卡覆盖 19 领域。
 
-维护本仓库先读 [AGENTS.md](AGENTS.md) 与 [STATE.md](STATE.md)；日常设计只按本分支 [SKILL.md](SKILL.md) 执行，不加载维护上下文。
+维护本仓库先读 [AGENTS.md](AGENTS.md) 与 [STATE.md](STATE.md)；日常设计按根目录 [SKILL.md](SKILL.md) 转入 v1.0 默认试点，不加载维护上下文。
 
-## 使用（只读总控）
-读取 [SKILL.md](SKILL.md) 并遵循。支持 Codex、Claude Code、Antigravity 等具备终端的 Agent；无终端或不能运行 Python 时，读取 packets/ 对应领域 Markdown 的相关一节。不默认读取整个注册表、研究报告或 Skill。
+## 按需离线研究（v0.9）
+仅有实际知识缺口或明确研究任务时，读取 [v0.9 研究规则](workflows/legacy-v0.9-skill.md)。支持 Codex、Claude Code、Antigravity 等具备终端的 Agent；无终端或不能运行 Python 时，读取 packets/ 对应领域 Markdown 的相关一节。不默认读取整个注册表、研究报告或 Skill。
 ```bash
 python scripts/task.py "二维手绘游戏角色跑步动画"
 python scripts/task.py "给游戏做展示官网"
