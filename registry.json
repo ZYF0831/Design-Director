@@ -6070,6 +6070,42 @@
         "verification": "not_tested",
         "cost_band": "free"
       }
+    },
+    {
+      "id": "animejs",
+      "name": "Anime.js",
+      "type": "library",
+      "repository": "juliangarnier/anime",
+      "url": "https://github.com/juliangarnier/anime",
+      "website": "https://animejs.com/",
+      "stage": "motion",
+      "trigger": "网页与 UI 微交互、弹窗错峰入场、磁吸悬浮、弹性回弹、SVG 和时间轴编排；复杂状态或多元素联动时按需调用。",
+      "conditions": "优先现有动画栈或 CSS/WAAPI；核对安装版本与 v4 API、可取消动画、React 清理、减少动态效果和触屏降级。不自动安装。",
+      "domains": [
+        "web",
+        "ui-ux",
+        "motion"
+      ],
+      "source": "user-curated-2026-12-19",
+      "source_check": "官方 README（MIT 标记）、Engine 文档、Animation、Timeline、React 指南；未运行",
+      "source_urls": [
+        "https://animejs.com/documentation/",
+        "https://animejs.com/documentation/animation/",
+        "https://animejs.com/documentation/timeline/",
+        "https://animejs.com/documentation/getting-started/using-with-react/",
+        "https://github.com/juliangarnier/anime"
+      ],
+      "auto_execute": false,
+      "rating": {
+        "tier": "A",
+        "status": "provisional",
+        "reason": "明确复杂微交互与动画编排专项价值；未独立运行或比较",
+        "quality_score": null,
+        "evidence_level": "E0",
+        "verified_runs": 0,
+        "verification": "not_tested",
+        "cost_band": "unknown"
+      }
     }
   ],
   "recent_design": {

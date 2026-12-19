@@ -44,6 +44,15 @@
       "url": "https://github.com/motiondivision/motion"
     },
     {
+      "id": "animejs",
+      "tier": "A",
+      "evidence": "E0",
+      "type": "library",
+      "stage": "motion",
+      "use": "网页与 UI 微交互、弹窗错峰入场、磁吸悬浮、弹性回弹、SVG 和时间轴编排；复杂状态或多元素联动时按需调用。",
+      "url": "https://github.com/juliangarnier/anime"
+    },
+    {
       "id": "codrops",
       "tier": "S",
       "evidence": "E0",

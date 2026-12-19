@@ -1850,6 +1850,12 @@
       "heading": "seedance-2-5-prompt-guide",
       "evidence": "官方火山方舟指南及教程搜索索引正文摘录；直接访问失败，飞书模板正文待核",
       "source": "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide?lang=zh"
+    },
+    "animejs": {
+      "file": "research/resources/motion-media.md",
+      "heading": "animejs",
+      "evidence": "官方 README、Engine/Animation/Timeline/React 文档文本；未运行",
+      "source": "https://animejs.com/documentation/"
     }
   }
 }

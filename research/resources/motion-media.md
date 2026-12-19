@@ -141,3 +141,17 @@
 用途：浏览器互动音乐及合成器  
 可复用规则：用 transport 管理统一时间线、事件与音色，控制音量和停止行为。  
 限制：需用户触发音频；游戏引擎原生声音优先；不复制受保护音乐。
+
+## animejs
+名称：Anime.js（动画引擎，与已有 animejs-easing-editor 区分）
+调研日期：2026-12-19（UTC+8）
+来源：https://github.com/juliangarnier/anime （README 与 MIT 标记）；https://animejs.com/documentation/ ；https://animejs.com/documentation/animation/ ；https://animejs.com/documentation/timeline/ ；https://animejs.com/documentation/getting-started/using-with-react/
+证据与状态：已核查官方仓库与上述文档文本、API 目录；未安装、运行或播放交互案例；未取得原抖音视频；许可证全文与依赖审计未执行。
+资源类型与设计领域：JavaScript 动画引擎；web、ui-ux、motion；不是 UI 组件库。
+核心用途及能力：对 DOM、CSS 属性与变换、SVG 属性、JS 对象进行插值；时间轴编排、stagger() 错峰、弹簧与自定义缓动、播放/暂停/取消/回退；官方文档亦提供 WAAPI、React 集成与滚动相关模块。
+调研发现：以 animate、时间轴、stagger 和缓动分别控制单元素响应、顺序、相位差与速度变化。设计推论：弹窗优先让容器出现，再短间隔呈现内容；退出保持可中断且恢复焦点。磁吸悬浮应由指针相对中心的受限位移驱动、离开时回弹，不移动实际命中区域；触屏改用普通按压反馈。按钮反馈短而及时，装饰动效不阻塞操作。优先 transform/opacity，避免高频布局重排；减少动态效果偏好时关闭非必要位移/弹跳，保留状态变化与可读性。
+推荐调用场景：多元素入场、可取消状态切换、弹性/跟手反馈、SVG 或时间轴叙事；先查项目依赖版本，再看 Animation / Timeline / Utilities / Easings；React 查 Scope 与清理指南，组件卸载时回退或取消动画并移除事件监听。使用 v4 风格时核对 animate、createTimeline、stagger 的实际导入及参数，不混用 v3 API。
+不适用与替代方案：普通 hover 或单一淡入使用 CSS transition 即可；已有 Motion/GSAP 时不为同一功能叠加运行时；Easing Editor 只用于设计曲线，不替代引擎。避免所有卡片无意义弹跳、长时间阻塞界面、滚动劫持。
+成本、许可、安全与兼容性：官方仓库标注 MIT；核心库开源，编辑器/付费服务不默认包含在核心授权内。安装、依赖版本、构建体积、浏览器支持按项目核对；禁止未经授权安装或执行上游代码。保留键盘焦点、可访问名称与 prefers-reduced-motion 降级。
+推荐评级及理由：A / provisional / E0；专项价值明确，未运行不赋质量分，不晋级默认能力。
+待验证项：具体项目锁定版本、React 严格模式清理、重复触发及动画取消、移动端/低性能设备帧率、键盘及减少动态效果体验；原视频示例与真实视觉效果 NOT_RUN。
